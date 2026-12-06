@@ -1,0 +1,3475 @@
+{
+"updated": "2026-12-06T21:24:07Z",
+"source": "Wikidata (CC0); currency converted at open.er-api.com rates",
+"items": {
+"TSMC": {
+"qid": "Q713418",
+"label": "TSMC",
+"desc": "semiconductor foundry company headquartered in Taiwan",
+"revenue": {
+"v": 1587415037000.0,
+"cur": "TWD",
+"usd": 48088259478,
+"year": 2021
+},
+"netIncome": {
+"v": 597073134000.0,
+"cur": "TWD",
+"usd": 18087398145,
+"year": 2021
+},
+"mcap": {
+"v": 2068000000000.0,
+"cur": "USD",
+"usd": 2068000000000,
+"year": 2026
+},
+"employees": {
+"v": 65152,
+"year": 2021
+},
+"ticker": "TSM",
+"exchange": "New York Stock Exchange",
+"website": "https://www.tsmc.com/",
+"wiki": "https://en.wikipedia.org/wiki/TSMC"
+},
+"Nvidia": {
+"qid": "Q182477",
+"label": "Nvidia",
+"desc": "American multinational technology company",
+"revenue": {
+"v": 215938000000.0,
+"cur": "USD",
+"usd": 215938000000,
+"year": 2025
+},
+"netIncome": {
+"v": 120067000000.0,
+"cur": "USD",
+"usd": 120067000000,
+"year": 2025
+},
+"mcap": {
+"v": 3634000000000.0,
+"cur": "USD",
+"usd": 3634000000000,
+"year": 2026
+},
+"employees": {
+"v": 42000,
+"year": 2026
+},
+"ticker": "NVDA",
+"exchange": "Nasdaq",
+"website": "https://www.nvidia.com/",
+"wiki": "https://en.wikipedia.org/wiki/Nvidia"
+},
+"Samsung Electronics": {
+"qid": "Q20718",
+"label": "Samsung Electronics",
+"desc": "South Korean multinational electronics corporation",
+"revenue": {
+"v": 333605938000000.0,
+"cur": "KRW",
+"usd": 252951427908,
+"year": 2025
+},
+"netIncome": {
+"v": 45206805000000.0,
+"cur": "KRW",
+"usd": 34277345135,
+"year": 2025
+},
+"employees": {
+"v": 109541,
+"year": 2021
+},
+"ticker": "SMSN",
+"exchange": "London Stock Exchange",
+"website": "https://samsung.com/",
+"wiki": "https://en.wikipedia.org/wiki/Samsung_Electronics"
+},
+"SK hynix": {
+"qid": "Q370719",
+"label": "SK Hynix",
+"desc": "South Korean memory semiconductor supplier",
+"revenue": {
+"v": 97146675000000.0,
+"cur": "KRW",
+"usd": 73659930351,
+"year": 2025
+},
+"netIncome": {
+"v": 42947902000000.0,
+"cur": "KRW",
+"usd": 32564567650,
+"year": 2025
+},
+"employees": {
+"v": 17130,
+"year": null
+},
+"ticker": "000660",
+"exchange": "Korean Stock Exchange",
+"website": "https://www.skhynix.com/",
+"wiki": "https://en.wikipedia.org/wiki/SK_Hynix"
+},
+"Intel": {
+"qid": "Q248",
+"label": "Intel",
+"desc": "American multinational technology company",
+"revenue": {
+"v": 52853000000.0,
+"cur": "USD",
+"usd": 52853000000,
+"year": 2025
+},
+"netIncome": {
+"v": -267000000.0,
+"cur": "USD",
+"usd": -267000000,
+"year": 2025
+},
+"mcap": {
+"v": 272553000000.0,
+"cur": "USD",
+"usd": 272553000000,
+"year": 2026
+},
+"employees": {
+"v": 121100,
+"year": 2021
+},
+"ticker": "INTC",
+"exchange": "Nasdaq",
+"website": "https://www.intel.com",
+"wiki": "https://en.wikipedia.org/wiki/Intel"
+},
+"AMD": {
+"qid": "Q128896",
+"label": "AMD",
+"desc": "American multinational semiconductor company",
+"revenue": {
+"v": 34639000000.0,
+"cur": "USD",
+"usd": 34639000000,
+"year": 2025
+},
+"netIncome": {
+"v": 4335000000.0,
+"cur": "USD",
+"usd": 4335000000,
+"year": 2025
+},
+"mcap": {
+"v": 702393000000.0,
+"cur": "USD",
+"usd": 702393000000,
+"year": 2026
+},
+"employees": {
+"v": 15500,
+"year": 2021
+},
+"ticker": "AMD",
+"exchange": "New York Stock Exchange",
+"website": "https://www.amd.com/",
+"wiki": "https://en.wikipedia.org/wiki/AMD"
+},
+"Broadcom": {
+"qid": "Q555925",
+"label": "Broadcom",
+"desc": "A subsidiary of Broadcom Inc.",
+"mcap": {
+"v": 1874000000000.0,
+"cur": "USD",
+"usd": 1874000000000,
+"year": 2026
+},
+"ticker": "AVGO",
+"exchange": "Nasdaq",
+"website": "https://www.broadcom.com/",
+"wiki": "https://en.wikipedia.org/wiki/Broadcom_Corporation"
+},
+"Qualcomm": {
+"qid": "Q544847",
+"label": "Qualcomm",
+"desc": "American global semiconductor company",
+"revenue": {
+"v": 44284000000.0,
+"cur": "USD",
+"usd": 44284000000,
+"year": 2025
+},
+"netIncome": {
+"v": 5541000000.0,
+"cur": "USD",
+"usd": 5541000000,
+"year": 2025
+},
+"mcap": {
+"v": 184543000000.0,
+"cur": "USD",
+"usd": 184543000000,
+"year": 2026
+},
+"employees": {
+"v": 45000,
+"year": 2021
+},
+"ticker": "QCOM",
+"exchange": "Nasdaq",
+"website": "https://www.qualcomm.com/",
+"wiki": "https://en.wikipedia.org/wiki/Qualcomm"
+},
+"Micron": {
+"qid": "Q1197548",
+"label": "Micron Technology",
+"desc": "American multinational corporation based in Boise, Idaho",
+"revenue": {
+"v": 30758000000.0,
+"cur": "USD",
+"usd": 30758000000,
+"year": 2022
+},
+"netIncome": {
+"v": 8687000000.0,
+"cur": "USD",
+"usd": 8687000000,
+"year": 2022
+},
+"employees": {
+"v": 48000,
+"year": 2024
+},
+"ticker": "MU",
+"exchange": "Nasdaq",
+"website": "https://www.micron.com/",
+"wiki": "https://en.wikipedia.org/wiki/Micron_Technology"
+},
+"ASML": {
+"qid": "Q297879",
+"label": "ASML Holding",
+"desc": "Dutch company and supplier of photolithography systems",
+"revenue": {
+"v": 32667300000.0,
+"cur": "EUR",
+"usd": 35359922758,
+"year": 2025
+},
+"netIncome": {
+"v": 9609400000.0,
+"cur": "EUR",
+"usd": 10401460842,
+"year": 2025
+},
+"employees": {
+"v": 43520,
+"year": 2026
+},
+"ticker": "ASML",
+"exchange": "Nasdaq",
+"website": "https://www.asml.com/",
+"wiki": "https://en.wikipedia.org/wiki/ASML"
+},
+"Tokyo Electron": {
+"qid": "Q1351484",
+"label": "Tokyo Electron",
+"desc": "Japanese electronics manufacturer",
+"ticker": "TOELF",
+"exchange": "OTC Markets Group",
+"website": "https://www.tel.com/",
+"wiki": "https://en.wikipedia.org/wiki/Tokyo_Electron"
+},
+"Applied Materials": {
+"qid": "Q621610",
+"label": "Applied Materials",
+"desc": "American company",
+"revenue": {
+"v": 27176000000.0,
+"cur": "USD",
+"usd": 27176000000,
+"year": 2024
+},
+"netIncome": {
+"v": 7177000000.0,
+"cur": "USD",
+"usd": 7177000000,
+"year": 2024
+},
+"ticker": "AMAT",
+"exchange": "Nasdaq",
+"website": "https://www.appliedmaterials.com/",
+"wiki": "https://en.wikipedia.org/wiki/Applied_Materials"
+},
+"Infineon": {
+"qid": "Q311394",
+"label": "Infineon Technologies",
+"desc": "German high-tech company",
+"revenue": {
+"v": 11060000000.0,
+"cur": "EUR",
+"usd": 11971627459,
+"year": 2021
+},
+"employees": {
+"v": 46700,
+"year": 2020
+},
+"ticker": "IFX",
+"exchange": "Xetra",
+"website": "https://www.infineon.com/",
+"wiki": "https://en.wikipedia.org/wiki/Infineon_Technologies"
+},
+"Arm": {
+"qid": "Q9219",
+"label": "United States Military Academy",
+"desc": "federal service academy in West Point, New York, United States",
+"employees": {
+"v": 1918,
+"year": 2020
+},
+"website": "https://www.westpoint.edu",
+"wiki": "https://en.wikipedia.org/wiki/United_States_Military_Academy"
+},
+"Texas Instruments": {
+"qid": "Q193412",
+"label": "Texas Instruments",
+"desc": "American multinational semiconductor design and manufacturing company",
+"revenue": {
+"v": 20028000000.0,
+"cur": "USD",
+"usd": 20028000000,
+"year": 2022
+},
+"netIncome": {
+"v": 8749000000.0,
+"cur": "USD",
+"usd": 8749000000,
+"year": 2022
+},
+"mcap": {
+"v": 153992000000.0,
+"cur": "USD",
+"usd": 153992000000,
+"year": 2022
+},
+"employees": {
+"v": 31000,
+"year": 2021
+},
+"ticker": "TXN",
+"exchange": "Nasdaq",
+"website": "https://www.ti.com/",
+"wiki": "https://en.wikipedia.org/wiki/Texas_Instruments"
+},
+"NXP": {
+"qid": "Q1155668",
+"label": "NXP Semiconductors",
+"desc": "Dutch company",
+"revenue": {
+"v": 13205000000.0,
+"cur": "USD",
+"usd": 13205000000,
+"year": 2022
+},
+"netIncome": {
+"v": 2787000000.0,
+"cur": "USD",
+"usd": 2787000000,
+"year": 2022
+},
+"ticker": "NXPI",
+"exchange": "Nasdaq",
+"website": "https://www.nxp.com/",
+"wiki": "https://en.wikipedia.org/wiki/NXP_Semiconductors"
+},
+"OpenAI": {
+"qid": "Q21708200",
+"label": "OpenAI",
+"desc": "American artificial intelligence research organization",
+"revenue": {
+"v": 25000000000.0,
+"cur": "USD",
+"usd": 25000000000,
+"year": 2026
+},
+"employees": {
+"v": 4500,
+"year": 2026
+},
+"website": "https://openai.com/",
+"wiki": "https://en.wikipedia.org/wiki/OpenAI"
+},
+"Anthropic": {
+"qid": "Q116758847",
+"label": "Anthropic",
+"desc": "American artificial intelligence corporation",
+"revenue": {
+"v": 4585000000.0,
+"cur": "USD",
+"usd": 4585000000,
+"year": 2025
+},
+"netIncome": {
+"v": -41465000000.0,
+"cur": "USD",
+"usd": -41465000000,
+"year": 2025
+},
+"mcap": {
+"v": 1188000000000.0,
+"cur": "USD",
+"usd": 1188000000000,
+"year": 2026
+},
+"employees": {
+"v": 5300,
+"year": 2026
+},
+"ticker": "ANT",
+"exchange": "Nasdaq",
+"website": "https://www.anthropic.com/",
+"wiki": "https://en.wikipedia.org/wiki/Anthropic"
+},
+"Google DeepMind": {
+"qid": "Q15733006",
+"label": "Google DeepMind",
+"desc": "artificial intelligence company owned by Google",
+"employees": {
+"v": 10000,
+"year": null
+},
+"website": "https://deepmind.google/",
+"wiki": "https://en.wikipedia.org/wiki/Google_DeepMind"
+},
+"xAI": {
+"qid": "Q120599684",
+"label": "SpaceX Super Intelligence",
+"desc": "American artificial intelligence and social media division of SpaceX",
+"website": "https://x.ai",
+"wiki": "https://en.wikipedia.org/wiki/SpaceXAI"
+},
+"Mistral AI": {
+"qid": "Q119718658",
+"label": "Mistral AI",
+"desc": "French AI company",
+"employees": {
+"v": 1000,
+"year": 2026
+},
+"website": "https://mistral.ai/",
+"wiki": "https://en.wikipedia.org/wiki/Mistral_AI"
+},
+"DeepSeek": {
+"qid": "Q131577453",
+"label": "DeepSeek",
+"desc": "Chinese artificial intelligence company",
+"website": "https://deepseek.com",
+"wiki": "https://en.wikipedia.org/wiki/DeepSeek"
+},
+"Baidu": {
+"qid": "Q14772",
+"label": "Baidu",
+"desc": "Chinese web services company",
+"revenue": {
+"v": 17931000000.0,
+"cur": "USD",
+"usd": 17931000000,
+"year": 2022
+},
+"netIncome": {
+"v": 1096000000.0,
+"cur": "USD",
+"usd": 1096000000,
+"year": 2022
+},
+"employees": {
+"v": 31000,
+"year": 2024
+},
+"ticker": "9888",
+"exchange": "Hong Kong Stock Exchange",
+"website": "https://www.baidu.com/",
+"wiki": "https://en.wikipedia.org/wiki/Baidu"
+},
+"Moonshot AI": {
+"qid": "Q130270266",
+"label": "Moonshot AI",
+"desc": "Chinese multinational artificial intelligence company",
+"website": "https://www.moonshot.ai/",
+"wiki": "https://en.wikipedia.org/wiki/Moonshot_AI"
+},
+"Microsoft": {
+"qid": "Q2283",
+"label": "Microsoft",
+"desc": "American multinational technology corporation",
+"revenue": {
+"v": 331839000000.0,
+"cur": "USD",
+"usd": 331839000000,
+"year": 2026
+},
+"netIncome": {
+"v": 133749000000.0,
+"cur": "USD",
+"usd": 133749000000,
+"year": 2026
+},
+"mcap": {
+"v": 3890000000000.0,
+"cur": "USD",
+"usd": 3890000000000,
+"year": 2026
+},
+"employees": {
+"v": 228000,
+"year": 2024
+},
+"ticker": "MSFT",
+"exchange": "Nasdaq",
+"website": "https://www.microsoft.com/",
+"wiki": "https://en.wikipedia.org/wiki/Microsoft"
+},
+"Alphabet": {
+"qid": "Q20800404",
+"label": "Alphabet Inc.",
+"desc": "American multinational technology conglomerate",
+"revenue": {
+"v": 402836000000.0,
+"cur": "USD",
+"usd": 402836000000,
+"year": 2025
+},
+"netIncome": {
+"v": 132170000000.0,
+"cur": "USD",
+"usd": 132170000000,
+"year": 2025
+},
+"mcap": {
+"v": 3436000000000.0,
+"cur": "USD",
+"usd": 3436000000000,
+"year": 2026
+},
+"employees": {
+"v": 190234,
+"year": 2022
+},
+"ticker": "GOOG",
+"exchange": "Nasdaq",
+"website": "https://abc.xyz/",
+"wiki": "https://en.wikipedia.org/wiki/Alphabet_Inc."
+},
+"Amazon": {
+"qid": "Q3884",
+"label": "Amazon",
+"desc": "American multinational technology company",
+"revenue": {
+"v": 716924000000.0,
+"cur": "USD",
+"usd": 716924000000,
+"year": 2025
+},
+"netIncome": {
+"v": 77670000000.0,
+"cur": "USD",
+"usd": 77670000000,
+"year": 2025
+},
+"mcap": {
+"v": 2883000000000.0,
+"cur": "USD",
+"usd": 2883000000000,
+"year": 2026
+},
+"employees": {
+"v": 1500000,
+"year": 2023
+},
+"ticker": "AMZN",
+"exchange": "Nasdaq",
+"website": "https://www.amazon.com/",
+"wiki": "https://en.wikipedia.org/wiki/Amazon_%28company%29"
+},
+"Meta": {
+"qid": "Q380",
+"label": "Meta Platforms",
+"desc": "American technology company",
+"revenue": {
+"v": 200966000000.0,
+"cur": "USD",
+"usd": 200966000000,
+"year": 2025
+},
+"netIncome": {
+"v": 60458000000.0,
+"cur": "USD",
+"usd": 60458000000,
+"year": 2025
+},
+"mcap": {
+"v": 1445000000000.0,
+"cur": "USD",
+"usd": 1445000000000,
+"year": 2025
+},
+"employees": {
+"v": 58604,
+"year": 2020
+},
+"ticker": "META",
+"exchange": "Nasdaq",
+"website": "https://www.meta.com/",
+"wiki": "https://en.wikipedia.org/wiki/Meta_Platforms"
+},
+"Oracle": {
+"qid": "Q19900",
+"label": "Oracle Corporation",
+"desc": "American multinational computer corporation",
+"revenue": {
+"v": 57399000000.0,
+"cur": "USD",
+"usd": 57399000000,
+"year": 2024
+},
+"netIncome": {
+"v": 12443000000.0,
+"cur": "USD",
+"usd": 12443000000,
+"year": 2024
+},
+"mcap": {
+"v": 304039000000.0,
+"cur": "USD",
+"usd": 304039000000,
+"year": 2026
+},
+"employees": {
+"v": 162000,
+"year": 2025
+},
+"ticker": "ORCL",
+"exchange": "New York Stock Exchange",
+"website": "https://www.oracle.com/",
+"wiki": "https://en.wikipedia.org/wiki/Oracle_Corporation"
+},
+"Salesforce": {
+"qid": "Q941127",
+"label": "Salesforce",
+"desc": "American cloud-based software company",
+"revenue": {
+"v": 37895000000.0,
+"cur": "USD",
+"usd": 37895000000,
+"year": 2024
+},
+"netIncome": {
+"v": 6197000000.0,
+"cur": "USD",
+"usd": 6197000000,
+"year": 2024
+},
+"employees": {
+"v": 35000,
+"year": 2019
+},
+"ticker": "CRM",
+"exchange": "New York Stock Exchange",
+"website": "https://www.salesforce.com",
+"wiki": "https://en.wikipedia.org/wiki/Salesforce"
+},
+"SAP": {
+"qid": "Q552581",
+"label": "SAP",
+"desc": "German software producer",
+"revenue": {
+"v": 31207000000.0,
+"cur": "EUR",
+"usd": 33779256612,
+"year": 2023
+},
+"netIncome": {
+"v": 6139000000.0,
+"cur": "EUR",
+"usd": 6645010938,
+"year": 2023
+},
+"employees": {
+"v": 106043,
+"year": 2023
+},
+"ticker": "SAP",
+"exchange": "New York Stock Exchange",
+"website": "https://www.sap.com/",
+"wiki": "https://en.wikipedia.org/wiki/SAP"
+},
+"Tencent": {
+"qid": "Q860580",
+"label": "Tencent",
+"desc": "Chinese multinational investment holding conglomerate",
+"revenue": {
+"v": 312694000000.0,
+"cur": "CNY",
+"usd": 46769003058,
+"year": 2018
+},
+"netIncome": {
+"v": 1556300000.0,
+"cur": "CNY",
+"usd": 232772613,
+"year": 2017
+},
+"employees": {
+"v": 62885,
+"year": 2019
+},
+"ticker": "700",
+"exchange": "Hong Kong Stock Exchange",
+"website": "https://www.tencent.com/",
+"wiki": "https://en.wikipedia.org/wiki/Tencent"
+},
+"Alibaba": {
+"qid": "Q1359568",
+"label": "Alibaba Group",
+"desc": "Chinese multinational technology company",
+"revenue": {
+"v": 717289000000.0,
+"cur": "CNY",
+"usd": 107283451023,
+"year": 2021
+},
+"netIncome": {
+"v": 143284000000.0,
+"cur": "CNY",
+"usd": 21430695294,
+"year": 2021
+},
+"mcap": {
+"v": 657500000000.0,
+"cur": "USD",
+"usd": 657500000000,
+"year": 2022
+},
+"employees": {
+"v": 251462,
+"year": 2021
+},
+"ticker": "BABA",
+"exchange": "New York Stock Exchange",
+"website": "https://www.alibabagroup.com/",
+"wiki": "https://en.wikipedia.org/wiki/Alibaba_Group"
+},
+"Palantir": {
+"qid": "Q2047336",
+"label": "Palantir Technologies",
+"desc": "American software and services company, specializing in data analysis",
+"revenue": {
+"v": 2865507000.0,
+"cur": "USD",
+"usd": 2865507000,
+"year": 2024
+},
+"netIncome": {
+"v": 462190000.0,
+"cur": "USD",
+"usd": 462190000,
+"year": 2024
+},
+"employees": {
+"v": 4429,
+"year": 2025
+},
+"ticker": "PLTR",
+"exchange": "New York Stock Exchange",
+"website": "https://www.palantir.com/",
+"wiki": "https://en.wikipedia.org/wiki/Palantir"
+},
+"TCS": {
+"qid": "Q13227919",
+"label": "Tata Consultancy Services",
+"desc": "Information technology consulting company",
+"employees": {
+"v": 600000,
+"year": null
+},
+"ticker": "TCS",
+"exchange": "National Stock Exchange of India",
+"website": "https://www.tcs.com/",
+"wiki": "https://en.wikipedia.org/wiki/Tata_Consultancy_Services"
+},
+"Infosys": {
+"qid": "Q26989",
+"label": "Infosys limited",
+"desc": "Indian multinational technology company",
+"employees": {
+"v": 200364,
+"year": 2017
+},
+"ticker": "500209",
+"exchange": "Bombay Stock Exchange",
+"website": "https://www.infosys.com/",
+"wiki": "https://en.wikipedia.org/wiki/Infosys"
+},
+"Dassault Systèmes": {
+"qid": "Q1172038",
+"label": "Dassault Systèmes",
+"desc": "software company headquartered in Vélizy-Villacoublay, France",
+"revenue": {
+"v": 4804891000.0,
+"cur": "EUR",
+"usd": 5200937164,
+"year": 2023
+},
+"netIncome": {
+"v": 693398000.0,
+"cur": "EUR",
+"usd": 750551766,
+"year": 2023
+},
+"ticker": "DASTY",
+"exchange": "OTC Markets Group",
+"website": "https://www.3ds.com/",
+"wiki": "https://en.wikipedia.org/wiki/Dassault_Syst%C3%A8mes"
+},
+"Apple": {
+"qid": "Q312",
+"label": "Apple Inc.",
+"desc": "American multinational technology company based in Cupertino, California",
+"revenue": {
+"v": 416161000000.0,
+"cur": "USD",
+"usd": 416161000000,
+"year": 2025
+},
+"netIncome": {
+"v": 112010000000.0,
+"cur": "USD",
+"usd": 112010000000,
+"year": 2025
+},
+"mcap": {
+"v": 5177000000000.0,
+"cur": "USD",
+"usd": 5177000000000,
+"year": 2026
+},
+"employees": {
+"v": 164000,
+"year": 2022
+},
+"ticker": "AAPL",
+"exchange": "Nasdaq",
+"website": "https://apple.com/at/",
+"wiki": "https://en.wikipedia.org/wiki/Apple_Inc."
+},
+"Foxconn": {
+"qid": "Q463094",
+"label": null,
+"desc": "Taiwanese multinational electronics contract manufacturer",
+"revenue": {
+"v": 205762610315.0,
+"cur": "USD",
+"usd": 205762610315,
+"year": 2021
+},
+"netIncome": {
+"v": 151357164000.0,
+"cur": "TWD",
+"usd": 4585128909,
+"year": 2016
+},
+"employees": {
+"v": 618460,
+"year": 2017
+},
+"ticker": "2317",
+"exchange": "Taiwan Stock Exchange",
+"website": "https://www.foxconn.com/",
+"wiki": "https://en.wikipedia.org/wiki/Foxconn"
+},
+"Dell": {
+"qid": "Q2075464",
+"label": "Dell Publishing",
+"desc": "American publisher of books, magazines and comic books",
+"website": "http://bantam-dell.atrandom.com/",
+"wiki": "https://en.wikipedia.org/wiki/Dell_Publishing"
+},
+"HP Inc.": {
+"qid": "Q21404084",
+"label": "HP Inc.",
+"desc": "American information technology company",
+"revenue": {
+"v": 53559000000.0,
+"cur": "USD",
+"usd": 53559000000,
+"year": 2024
+},
+"netIncome": {
+"v": 2775000000.0,
+"cur": "USD",
+"usd": 2775000000,
+"year": 2024
+},
+"mcap": {
+"v": 29000000000.0,
+"cur": "USD",
+"usd": 29000000000,
+"year": 2017
+},
+"employees": {
+"v": 55000,
+"year": 2025
+},
+"ticker": "HPQ",
+"exchange": "New York Stock Exchange",
+"website": "https://www.hp.com/",
+"wiki": "https://en.wikipedia.org/wiki/HP_Inc."
+},
+"Lenovo": {
+"qid": "Q14799",
+"label": "Lenovo",
+"desc": "Chinese multinational technology company established in 1984",
+"revenue": {
+"v": 50710000000.0,
+"cur": "USD",
+"usd": 50710000000,
+"year": 2020
+},
+"netIncome": {
+"v": 804000000.0,
+"cur": "USD",
+"usd": 804000000,
+"year": 2020
+},
+"mcap": {
+"v": 13367000.0,
+"cur": "USD",
+"usd": 13367000,
+"year": 2021
+},
+"employees": {
+"v": 77000,
+"year": 2023
+},
+"ticker": "992",
+"exchange": "Hong Kong Stock Exchange",
+"website": "https://www.lenovo.com/",
+"wiki": "https://en.wikipedia.org/wiki/Lenovo"
+},
+"Xiaomi": {
+"qid": "Q1636958",
+"label": "Xiaomi",
+"desc": "Chinese electronics company",
+"netIncome": {
+"v": 13478000000.0,
+"cur": null,
+"usd": null,
+"year": 2018
+},
+"employees": {
+"v": 16683,
+"year": 2018
+},
+"ticker": "1810",
+"exchange": "Hong Kong Stock Exchange",
+"website": "https://www.mi.com/",
+"wiki": "https://en.wikipedia.org/wiki/Xiaomi"
+},
+"Huawei": {
+"qid": "Q160120",
+"label": "Huawei",
+"desc": "Chinese multinational technology enterprise",
+"revenue": {
+"v": 721202000000.0,
+"cur": "CNY",
+"usd": 107868710443,
+"year": 2018
+},
+"netIncome": {
+"v": 37052000000.0,
+"cur": "CNY",
+"usd": 5541791980,
+"year": 2016
+},
+"employees": {
+"v": 197000,
+"year": 2021
+},
+"website": "https://www.huawei.com/",
+"wiki": "https://en.wikipedia.org/wiki/Huawei"
+},
+"Sony": {
+"qid": "Q41187",
+"label": "Sony Group",
+"desc": "Japanese multinational conglomerate corporation",
+"revenue": {
+"v": 11260037000000.0,
+"cur": "JPY",
+"usd": 70051295235,
+"year": 2024
+},
+"netIncome": {
+"v": 1159887000000.0,
+"cur": "JPY",
+"usd": 7215925372,
+"year": 2024
+},
+"mcap": {
+"v": 137300000000.0,
+"cur": "USD",
+"usd": 137300000000,
+"year": 2022
+},
+"employees": {
+"v": 112300,
+"year": 2025
+},
+"ticker": "6758",
+"exchange": "Tokyo Stock Exchange",
+"website": "https://www.sony.com/en/",
+"wiki": "https://en.wikipedia.org/wiki/Sony"
+},
+"Cisco": {
+"qid": "Q173395",
+"label": "Cisco",
+"desc": "American multinational technology company",
+"revenue": {
+"v": 56654000000.0,
+"cur": "USD",
+"usd": 56654000000,
+"year": 2025
+},
+"netIncome": {
+"v": 10180000000.0,
+"cur": "USD",
+"usd": 10180000000,
+"year": 2025
+},
+"mcap": {
+"v": 376533000000.0,
+"cur": "USD",
+"usd": 376533000000,
+"year": 2026
+},
+"employees": {
+"v": 86200,
+"year": 2025
+},
+"ticker": "CSCO",
+"exchange": "Nasdaq",
+"website": "https://www.cisco.com/",
+"wiki": "https://en.wikipedia.org/wiki/Cisco"
+},
+"Siemens": {
+"qid": "Q81230",
+"label": "Siemens",
+"desc": "German multinational conglomerate company",
+"revenue": {
+"v": 77769000000.0,
+"cur": "EUR",
+"usd": 84179158760,
+"year": 2023
+},
+"netIncome": {
+"v": 7949000000.0,
+"cur": "EUR",
+"usd": 8604201327,
+"year": 2023
+},
+"mcap": {
+"v": 139800000000.0,
+"cur": "USD",
+"usd": 139800000000,
+"year": 2021
+},
+"employees": {
+"v": 320000,
+"year": 2023
+},
+"ticker": "SIE",
+"exchange": "Frankfurt Stock Exchange",
+"website": "https://www.siemens.com/",
+"wiki": "https://en.wikipedia.org/wiki/Siemens"
+},
+"Saudi Aramco": {
+"qid": "Q679322",
+"label": "Saudi Aramco",
+"desc": "Saudi Arabian state-owned petroleum company",
+"revenue": {
+"v": 1559342000000.0,
+"cur": "SAR",
+"usd": 415824533333,
+"year": 2025
+},
+"netIncome": {
+"v": 350210000000.0,
+"cur": "SAR",
+"usd": 93389333333,
+"year": 2025
+},
+"mcap": {
+"v": 24580000000000.0,
+"cur": "USD",
+"usd": 24580000000000,
+"year": 2020
+},
+"employees": {
+"v": 79000,
+"year": 2019
+},
+"ticker": "2222",
+"exchange": "Saudi Stock Exchange",
+"website": "https://www.aramco.com//",
+"wiki": "https://en.wikipedia.org/wiki/Saudi_Aramco"
+},
+"ExxonMobil": {
+"qid": "Q156238",
+"label": "ExxonMobil",
+"desc": "American multinational oil and gas corporation",
+"revenue": {
+"v": 349585000000.0,
+"cur": "USD",
+"usd": 349585000000,
+"year": 2024
+},
+"netIncome": {
+"v": 33680000000.0,
+"cur": "USD",
+"usd": 33680000000,
+"year": 2024
+},
+"mcap": {
+"v": 695875000000.0,
+"cur": "USD",
+"usd": 695875000000,
+"year": 2026
+},
+"employees": {
+"v": 74900,
+"year": 2019
+},
+"ticker": "XOM",
+"exchange": "New York Stock Exchange",
+"website": "https://corporate.exxonmobil.com/",
+"wiki": "https://en.wikipedia.org/wiki/ExxonMobil"
+},
+"Chevron": {
+"qid": "Q319642",
+"label": "Chevron Corporation",
+"desc": "American multinational energy corporation",
+"revenue": {
+"v": 202792000000.0,
+"cur": "USD",
+"usd": 202792000000,
+"year": 2024
+},
+"netIncome": {
+"v": 17661000000.0,
+"cur": "USD",
+"usd": 17661000000,
+"year": 2024
+},
+"mcap": {
+"v": 429061000000.0,
+"cur": "USD",
+"usd": 429061000000,
+"year": 2026
+},
+"employees": {
+"v": 48600,
+"year": 2018
+},
+"ticker": "CVX",
+"exchange": "New York Stock Exchange",
+"website": "https://www.chevron.com",
+"wiki": "https://en.wikipedia.org/wiki/Chevron_Corporation"
+},
+"ConocoPhillips": {
+"qid": "Q214763",
+"label": "ConocoPhillips",
+"desc": "American oil and gas company",
+"revenue": {
+"v": 54745000000.0,
+"cur": "USD",
+"usd": 54745000000,
+"year": 2024
+},
+"netIncome": {
+"v": 9245000000.0,
+"cur": "USD",
+"usd": 9245000000,
+"year": 2024
+},
+"employees": {
+"v": 10800,
+"year": 2018
+},
+"ticker": "COP",
+"exchange": "New York Stock Exchange",
+"website": "https://www.conocophillips.com/",
+"wiki": "https://en.wikipedia.org/wiki/ConocoPhillips"
+},
+"Shell": {
+"qid": "Q154950",
+"label": "Shell",
+"desc": "British multinational oil and gas company",
+"revenue": {
+"v": 316620000000.0,
+"cur": "USD",
+"usd": 316620000000,
+"year": 2023
+},
+"netIncome": {
+"v": 19638000000.0,
+"cur": "USD",
+"usd": 19638000000,
+"year": 2023
+},
+"employees": {
+"v": 90000,
+"year": 2023
+},
+"ticker": "SHEL",
+"exchange": "London Stock Exchange",
+"website": "https://www.shell.com/",
+"wiki": "https://en.wikipedia.org/wiki/Shell_plc"
+},
+"BP": {
+"qid": "Q152057",
+"label": "BP",
+"desc": "British multinational oil and gas company",
+"revenue": {
+"v": 194630000000.0,
+"cur": "USD",
+"usd": 194630000000,
+"year": 2024
+},
+"netIncome": {
+"v": 27653000000.0,
+"cur": "USD",
+"usd": 27653000000,
+"year": 2022
+},
+"employees": {
+"v": 70100,
+"year": 2019
+},
+"ticker": "BP",
+"exchange": "New York Stock Exchange",
+"website": "https://bp.com",
+"wiki": "https://en.wikipedia.org/wiki/BP"
+},
+"TotalEnergies": {
+"qid": "Q154037",
+"label": "TotalEnergies",
+"desc": "French multinational energy and petroleum company",
+"revenue": {
+"v": 201196000000.0,
+"cur": "USD",
+"usd": 201196000000,
+"year": 2025
+},
+"netIncome": {
+"v": 13357000000.0,
+"cur": "USD",
+"usd": 13357000000,
+"year": 2025
+},
+"mcap": {
+"v": 122700000000.0,
+"cur": "EUR",
+"usd": 132813624708,
+"year": 2025
+},
+"employees": {
+"v": 101513,
+"year": 2025
+},
+"ticker": "FP",
+"exchange": "Euronext Paris",
+"website": "https://www.totalenergies.com/",
+"wiki": "https://en.wikipedia.org/wiki/TotalEnergies"
+},
+"Equinor": {
+"qid": "Q1776022",
+"label": "Equinor ASA",
+"desc": "Norwegian oil and gas company",
+"revenue": {
+"v": 103770000000.0,
+"cur": "USD",
+"usd": 103770000000,
+"year": 2024
+},
+"mcap": {
+"v": 98810000000.0,
+"cur": "USD",
+"usd": 98810000000,
+"year": 2023
+},
+"employees": {
+"v": 20000,
+"year": 2019
+},
+"ticker": "EQNR",
+"exchange": "Oslo Stock Exchange",
+"website": "https://equinor.com",
+"wiki": "https://en.wikipedia.org/wiki/Equinor"
+},
+"PetroChina": {
+"qid": "Q503182",
+"label": "PetroChina Company Limited",
+"desc": "Chinese oil and gas company",
+"revenue": {
+"v": 1725428000000.0,
+"cur": "CNY",
+"usd": 258068742630,
+"year": 2015
+},
+"netIncome": {
+"v": 42098000000.0,
+"cur": "CNY",
+"usd": 6296511896,
+"year": 2015
+},
+"employees": {
+"v": 521566,
+"year": 2015
+},
+"ticker": "0857",
+"exchange": "Hong Kong Stock Exchange",
+"website": "https://www.petrochina.com.cn",
+"wiki": "https://en.wikipedia.org/wiki/PetroChina"
+},
+"Sinopec": {
+"qid": "Q831445",
+"label": "Sinopec",
+"desc": "Chinese oil and gas company",
+"revenue": {
+"v": 2742779810000.0,
+"cur": "CNY",
+"usd": 410231975416,
+"year": 2018
+},
+"employees": {
+"v": 351019,
+"year": 2015
+},
+"ticker": "SNP",
+"exchange": "New York Stock Exchange",
+"website": "http://www.sinopecgroup.com",
+"wiki": "https://en.wikipedia.org/wiki/Sinopec"
+},
+"ADNOC": {
+"qid": "Q166729",
+"label": "Abu Dhabi National Oil Company",
+"desc": "state-owned petroleum company",
+"website": "https://www.adnoc.ae/",
+"wiki": "https://en.wikipedia.org/wiki/Abu_Dhabi_National_Oil_Company"
+},
+"QatarEnergy": {
+"qid": "Q1811692",
+"label": "QatarEnergy",
+"desc": "Qatari state-owned oil company",
+"website": "http://www.qp.com.qa/",
+"wiki": "https://en.wikipedia.org/wiki/QatarEnergy"
+},
+"Kuwait Petroleum": {
+"qid": "Q1634762",
+"label": "Kuwait Petroleum Corporation",
+"desc": "state owned oil corporation in Kuwait",
+"website": "https://www.kpc.com.kw/",
+"wiki": "https://en.wikipedia.org/wiki/Kuwait_Petroleum_Corporation"
+},
+"NIOC": {
+"qid": "Q593733",
+"label": "National Iranian Oil Company",
+"desc": "oil and gas company of Iran",
+"revenue": {
+"v": 51000000000.0,
+"cur": "USD",
+"usd": 51000000000,
+"year": 2007
+},
+"website": "http://en.nioc.ir/Portal/Home/",
+"wiki": "https://en.wikipedia.org/wiki/National_Iranian_Oil_Company"
+},
+"Petrobras": {
+"qid": "Q210047",
+"label": "Petrobras",
+"desc": "Brazilian multinational oil and gas corporation",
+"revenue": {
+"v": 88827000000.0,
+"cur": "USD",
+"usd": 88827000000,
+"year": 2018
+},
+"employees": {
+"v": 52000,
+"year": 2020
+},
+"ticker": "PBR",
+"exchange": "New York Stock Exchange",
+"website": "https://www.petrobras.com.br",
+"wiki": "https://en.wikipedia.org/wiki/Petrobras"
+},
+"Rosneft": {
+"qid": "Q1141123",
+"label": "Rosneft",
+"desc": "Russian energy company",
+"revenue": {
+"v": 8164000000000.0,
+"cur": "RUB",
+"usd": 98573818919,
+"year": 2025
+},
+"netIncome": {
+"v": 544000000000.0,
+"cur": "RUB",
+"usd": 6568368140,
+"year": 2025
+},
+"mcap": {
+"v": 4080000000000.0,
+"cur": "RUB",
+"usd": 49262761047,
+"year": null
+},
+"employees": {
+"v": 334600,
+"year": 2019
+},
+"ticker": "ROSN",
+"exchange": "London Stock Exchange",
+"website": "https://www.rosneft.com/",
+"wiki": "https://en.wikipedia.org/wiki/Rosneft"
+},
+"Gazprom": {
+"qid": "Q102673",
+"label": "Gazprom",
+"desc": "Russian oil and gas company",
+"revenue": {
+"v": 9770671000000.0,
+"cur": "RUB",
+"usd": 117973095771,
+"year": 2025
+},
+"netIncome": {
+"v": 1348397000000.0,
+"cur": "RUB",
+"usd": 16280823335,
+"year": 2025
+},
+"mcap": {
+"v": 3100000000000.0,
+"cur": "RUB",
+"usd": 37430039031,
+"year": 2017
+},
+"employees": {
+"v": 466000,
+"year": 2018
+},
+"ticker": "GAZP",
+"exchange": "Moscow Exchange",
+"website": "https://www.gazprom.ru/",
+"wiki": "https://en.wikipedia.org/wiki/Gazprom"
+},
+"Holcim": {
+"qid": "Q267818",
+"label": "Holcim",
+"desc": "building materials and aggregates company",
+"revenue": {
+"v": 29189000000.0,
+"cur": "CHF",
+"usd": 34241947177,
+"year": 2022
+},
+"netIncome": {
+"v": 3308000000.0,
+"cur": "CHF",
+"usd": 3880652344,
+"year": 2022
+},
+"website": "http://www.holcim.com",
+"wiki": "https://en.wikipedia.org/wiki/Holcim"
+},
+"Heidelberg Materials": {
+"qid": "Q632233",
+"label": "Heidelberg Materials",
+"desc": "German company",
+"revenue": {
+"v": 17605900000.0,
+"cur": "EUR",
+"usd": 19057077386,
+"year": 2020
+},
+"employees": {
+"v": 53122,
+"year": 2020
+},
+"ticker": "HEI",
+"exchange": "Frankfurt Stock Exchange",
+"website": "https://www.heidelbergmaterials.com",
+"wiki": "https://en.wikipedia.org/wiki/Heidelberg_Materials"
+},
+"CNBM": {
+"qid": "Q5099798",
+"label": "China National Building Material Company",
+"desc": "Chinese company",
+"ticker": "3323",
+"exchange": "Hong Kong Stock Exchange",
+"website": "https://www.cnbm.com.cn/",
+"wiki": "https://en.wikipedia.org/wiki/China_National_Building_Material"
+},
+"Anhui Conch": {
+"qid": "Q545565",
+"label": "Anhui Conch Cement Co., Ltd.",
+"desc": "company",
+"ticker": "600585",
+"exchange": "Shanghai Stock Exchange",
+"website": "http://www.conch.cn",
+"wiki": "https://en.wikipedia.org/wiki/Anhui_Conch_Cement"
+},
+"CEMEX": {
+"qid": "Q1053348",
+"label": "Cemex",
+"desc": "Mexican multinational company that manufactures and distributes cement, concrete and aggregates",
+"ticker": "LR",
+"exchange": "New York Stock Exchange",
+"website": "http://www.cemex.com/",
+"wiki": "https://en.wikipedia.org/wiki/Cemex"
+},
+"UltraTech Cement": {
+"qid": "Q7880419",
+"label": "UltraTech Cement",
+"desc": "Indian cement company",
+"ticker": "ULTRACEMCO",
+"exchange": "National Stock Exchange of India",
+"website": "http://www.ultratechcement.com",
+"wiki": "https://en.wikipedia.org/wiki/UltraTech_Cement"
+},
+"CRH": {
+"qid": "Q1053299",
+"label": "CRH",
+"desc": "company",
+"employees": {
+"v": 71000,
+"year": null
+},
+"ticker": "CRH",
+"exchange": "New York Stock Exchange",
+"website": "http://www.crh.com",
+"wiki": "https://en.wikipedia.org/wiki/CRH_plc"
+},
+"Amrize": {
+"qid": "Q135038266",
+"label": "Amrize",
+"desc": "concrete manufacturer split off from Holcim",
+"website": "https://amrize.com/us/en/amrize-homepage.html"
+},
+"Taiwan Cement": {
+"qid": "Q10915565",
+"label": "TCC Group Holdings",
+"desc": "Taiwanese company",
+"ticker": "1101",
+"exchange": "Taiwan Stock Exchange",
+"website": "http://www.taiwancement.com/",
+"wiki": "https://en.wikipedia.org/wiki/Taiwan_Cement"
+},
+"Votorantim Cimentos": {
+"qid": "Q7942209",
+"label": "Votorantim Cimentos",
+"desc": "cement company in Brazil",
+"website": "http://www.vcimentos.com.br",
+"wiki": "https://en.wikipedia.org/wiki/Votorantim_Cimentos"
+},
+"Dangote Cement": {
+"qid": "Q5216192",
+"label": "Dangote Cement",
+"desc": "Nigerian multinational publicly traded cement manufacturer",
+"website": "http://www.dangcem.com",
+"wiki": "https://en.wikipedia.org/wiki/Dangote_Cement"
+},
+"Eli Lilly": {
+"qid": "Q632240",
+"label": "Eli Lilly and Company",
+"desc": "American pharmaceutical company",
+"revenue": {
+"v": 45042700000.0,
+"cur": "USD",
+"usd": 45042700000,
+"year": 2024
+},
+"netIncome": {
+"v": 10590000000.0,
+"cur": "USD",
+"usd": 10590000000,
+"year": 2024
+},
+"mcap": {
+"v": 713093000000.0,
+"cur": "USD",
+"usd": 713093000000,
+"year": 2025
+},
+"employees": {
+"v": 38350,
+"year": 2018
+},
+"ticker": "LLY",
+"exchange": "New York Stock Exchange",
+"website": "https://www.lilly.com/",
+"wiki": "https://en.wikipedia.org/wiki/Eli_Lilly_and_Company"
+},
+"Novo Nordisk": {
+"qid": "Q818846",
+"label": "Novo",
+"desc": "Danish pharmaceutical company",
+"revenue": {
+"v": 309064000000.0,
+"cur": "DKK",
+"usd": 44694941378,
+"year": 2025
+},
+"netIncome": {
+"v": 102434000000.0,
+"cur": "DKK",
+"usd": 14813377246,
+"year": 2025
+},
+"mcap": {
+"v": 1240000000000.0,
+"cur": "DKK",
+"usd": 179321199844,
+"year": 2026
+},
+"employees": {
+"v": 69505,
+"year": 2025
+},
+"ticker": "NVO",
+"exchange": "New York Stock Exchange",
+"website": "https://www.novonordisk.com",
+"wiki": "https://en.wikipedia.org/wiki/Novo_%28company%29"
+},
+"Johnson & Johnson": {
+"qid": "Q333718",
+"label": "Johnson & Johnson",
+"desc": "U.S. multinational manufacturer of pharmaceuticals and medical devices",
+"revenue": {
+"v": 88821000000.0,
+"cur": "USD",
+"usd": 88821000000,
+"year": 2024
+},
+"netIncome": {
+"v": 14066000000.0,
+"cur": "USD",
+"usd": 14066000000,
+"year": 2024
+},
+"mcap": {
+"v": 430880000000.0,
+"cur": "USD",
+"usd": 430880000000,
+"year": 2021
+},
+"employees": {
+"v": 138200,
+"year": 2026
+},
+"ticker": "JNJ",
+"exchange": "New York Stock Exchange",
+"website": "https://www.jnj.com",
+"wiki": "https://en.wikipedia.org/wiki/Johnson_%26_Johnson"
+},
+"Roche": {
+"qid": "Q212646",
+"label": "Hoffmann-La Roche",
+"desc": "Swiss healthcare company",
+"website": "https://www.roche.com/",
+"wiki": "https://en.wikipedia.org/wiki/Roche"
+},
+"Novartis": {
+"qid": "Q507154",
+"label": "Novartis",
+"desc": "Swiss-American multinational pharmaceutical corporation",
+"netIncome": {
+"v": 8200000000.0,
+"cur": "USD",
+"usd": 8200000000,
+"year": 2008
+},
+"mcap": {
+"v": 172750000000.0,
+"cur": "USD",
+"usd": 172750000000,
+"year": 2017
+},
+"employees": {
+"v": 119418,
+"year": null
+},
+"ticker": "NOVN",
+"exchange": "Swiss Stock Exchange",
+"website": "http://www.novartis.com/",
+"wiki": "https://en.wikipedia.org/wiki/Novartis"
+},
+"AstraZeneca": {
+"qid": "Q731938",
+"label": "AstraZeneca",
+"desc": "British-Swedish pharmaceutical company",
+"revenue": {
+"v": 24384000000.0,
+"cur": "USD",
+"usd": 24384000000,
+"year": 2019
+},
+"netIncome": {
+"v": 1227000000.0,
+"cur": "USD",
+"usd": 1227000000,
+"year": 2019
+},
+"employees": {
+"v": 70600,
+"year": 2019
+},
+"ticker": "AZN",
+"exchange": "New York Stock Exchange",
+"website": "http://www.astrazeneca.com/",
+"wiki": "https://en.wikipedia.org/wiki/AstraZeneca"
+},
+"Merck & Co.": {
+"qid": "Q247489",
+"label": "Merck & Co.",
+"desc": "American multinational pharmaceutical company",
+"revenue": {
+"v": 64168000000.0,
+"cur": "USD",
+"usd": 64168000000,
+"year": 2024
+},
+"netIncome": {
+"v": 17117000000.0,
+"cur": "USD",
+"usd": 17117000000,
+"year": 2024
+},
+"mcap": {
+"v": 178400000000.0,
+"cur": "USD",
+"usd": 178400000000,
+"year": 2017
+},
+"employees": {
+"v": 70000,
+"year": 2015
+},
+"ticker": "MRK",
+"exchange": "New York Stock Exchange",
+"website": "https://www.merck.com",
+"wiki": "https://en.wikipedia.org/wiki/Merck_%26_Co."
+},
+"Pfizer": {
+"qid": "Q206921",
+"label": "Pfizer",
+"desc": "American multinational pharmaceutical and biotechnology corporation",
+"revenue": {
+"v": 63627000000.0,
+"cur": "USD",
+"usd": 63627000000,
+"year": 2024
+},
+"netIncome": {
+"v": 8062000000.0,
+"cur": "USD",
+"usd": 8062000000,
+"year": 2024
+},
+"mcap": {
+"v": 239640000000.0,
+"cur": "USD",
+"usd": 239640000000,
+"year": 2021
+},
+"employees": {
+"v": 88300,
+"year": 2019
+},
+"ticker": "PFE",
+"exchange": "New York Stock Exchange",
+"website": "https://www.pfizer.com/",
+"wiki": "https://en.wikipedia.org/wiki/Pfizer"
+},
+"AbbVie": {
+"qid": "Q14662364",
+"label": "AbbVie",
+"desc": "pharmaceutical company",
+"revenue": {
+"v": 58054000000.0,
+"cur": "USD",
+"usd": 58054000000,
+"year": 2022
+},
+"netIncome": {
+"v": 11836000000.0,
+"cur": "USD",
+"usd": 11836000000,
+"year": 2022
+},
+"ticker": "ABBV",
+"exchange": "New York Stock Exchange",
+"website": "http://www.abbvie.com",
+"wiki": "https://en.wikipedia.org/wiki/AbbVie"
+},
+"Sanofi": {
+"qid": "Q158205",
+"label": "Sanofi",
+"desc": "French pharmaceutical company",
+"revenue": {
+"v": 43070000000.0,
+"cur": "EUR",
+"usd": 46620071851,
+"year": 2023
+},
+"netIncome": {
+"v": 5400000000.0,
+"cur": "EUR",
+"usd": 5845098398,
+"year": 2023
+},
+"employees": {
+"v": 106566,
+"year": 2017
+},
+"ticker": "SNY",
+"exchange": "New York Stock Exchange",
+"website": "https://www.sanofi.com/",
+"wiki": "https://en.wikipedia.org/wiki/Sanofi"
+},
+"GSK": {
+"qid": "Q212322",
+"label": "GSK",
+"desc": "British multinational pharmaceutical and biotechnology company",
+"employees": {
+"v": 97921,
+"year": null
+},
+"ticker": "GSK",
+"exchange": "New York Stock Exchange",
+"website": "https://www.gsk.com/",
+"wiki": "https://en.wikipedia.org/wiki/GSK_plc"
+},
+"Bayer": {
+"qid": "Q152051",
+"label": "Bayer",
+"desc": "German multinational pharmaceutical, chemical, and agricultural biotechnology company",
+"revenue": {
+"v": 47637000000.0,
+"cur": "EUR",
+"usd": 51563509700,
+"year": 2023
+},
+"netIncome": {
+"v": -2941000000.0,
+"cur": "EUR",
+"usd": -3183413776,
+"year": 2023
+},
+"employees": {
+"v": 92815,
+"year": 2024
+},
+"ticker": "BAYN",
+"exchange": "Frankfurt Stock Exchange",
+"website": "https://bayer.com",
+"wiki": "https://en.wikipedia.org/wiki/Bayer"
+},
+"Takeda": {
+"qid": "Q899133",
+"label": "Takeda Pharmaceutical Company",
+"desc": "Japanese pharmaceutical company",
+"ticker": "4502",
+"exchange": "Tokyo Stock Exchange",
+"website": "http://www.takeda.co.jp/",
+"wiki": "https://en.wikipedia.org/wiki/Takeda_Pharmaceutical_Company"
+},
+"Sun Pharma": {
+"qid": "Q3291801",
+"label": "Sun Pharmaceutical",
+"desc": "Indian multinational pharmaceutical company",
+"ticker": "524715",
+"exchange": "Bombay Stock Exchange",
+"website": "http://www.sunpharma.com",
+"wiki": "https://en.wikipedia.org/wiki/Sun_Pharma"
+},
+"Jiangsu Hengrui": {
+"qid": "Q24838676",
+"label": "Jiangsu Hengrui Medicine",
+"desc": "Chinese pharmaceutical company",
+"ticker": "600276",
+"exchange": "Shanghai Stock Exchange",
+"website": "http://www.hrs.com.cn/",
+"wiki": "https://en.wikipedia.org/wiki/Jiangsu_Hengrui"
+},
+"Lockheed Martin": {
+"qid": "Q7240",
+"label": "Lockheed Martin",
+"desc": "US aerospace and defense manufacturer",
+"revenue": {
+"v": 71043000000.0,
+"cur": "USD",
+"usd": 71043000000,
+"year": 2024
+},
+"netIncome": {
+"v": 5336000000.0,
+"cur": "USD",
+"usd": 5336000000,
+"year": 2024
+},
+"mcap": {
+"v": 137688000000.0,
+"cur": "USD",
+"usd": 137688000000,
+"year": 2026
+},
+"employees": {
+"v": 110000,
+"year": 2020
+},
+"ticker": "LMT",
+"exchange": "New York Stock Exchange",
+"website": "https://lockheedmartin.com",
+"wiki": "https://en.wikipedia.org/wiki/Lockheed_Martin"
+},
+"RTX": {
+"qid": "Q89368734",
+"label": "RTX",
+"desc": "American multinational aerospace and defense conglomerate",
+"revenue": {
+"v": 80738000000.0,
+"cur": "USD",
+"usd": 80738000000,
+"year": 2024
+},
+"netIncome": {
+"v": 6538000000.0,
+"cur": "USD",
+"usd": 6538000000,
+"year": 2024
+},
+"mcap": {
+"v": 267972000000.0,
+"cur": "USD",
+"usd": 267972000000,
+"year": 2026
+},
+"employees": {
+"v": 182000,
+"year": 2022
+},
+"ticker": "RTX",
+"exchange": "New York Stock Exchange",
+"website": "https://www.rtx.com/",
+"wiki": "https://en.wikipedia.org/wiki/RTX_Corporation"
+},
+"Northrop Grumman": {
+"qid": "Q329953",
+"label": "Northrop Grumman Corporation",
+"desc": "American aerospace and defense technology corporation",
+"revenue": {
+"v": 41033000000.0,
+"cur": "USD",
+"usd": 41033000000,
+"year": 2024
+},
+"netIncome": {
+"v": 8362000000.0,
+"cur": "USD",
+"usd": 8362000000,
+"year": 2024
+},
+"mcap": {
+"v": 78197000000.0,
+"cur": "USD",
+"usd": 78197000000,
+"year": 2026
+},
+"employees": {
+"v": 65600,
+"year": 2015
+},
+"ticker": "NOC",
+"exchange": "New York Stock Exchange",
+"website": "https://www.northropgrumman.com/",
+"wiki": "https://en.wikipedia.org/wiki/Northrop_Grumman"
+},
+"General Dynamics": {
+"qid": "Q502940",
+"label": "General Dynamics",
+"desc": "American aerospace and defense manufacturing conglomerate",
+"revenue": {
+"v": 39407000000.0,
+"cur": "USD",
+"usd": 39407000000,
+"year": 2022
+},
+"netIncome": {
+"v": 3390000000.0,
+"cur": "USD",
+"usd": 3390000000,
+"year": 2022
+},
+"mcap": {
+"v": 101904000000.0,
+"cur": "USD",
+"usd": 101904000000,
+"year": 2026
+},
+"employees": {
+"v": 83500,
+"year": 2007
+},
+"ticker": "GD",
+"exchange": "New York Stock Exchange",
+"website": "https://www.gd.com/",
+"wiki": "https://en.wikipedia.org/wiki/General_Dynamics"
+},
+"Boeing": {
+"qid": "Q66",
+"label": "Boeing",
+"desc": "American global aerospace and defense corporation",
+"revenue": {
+"v": 66517000000.0,
+"cur": "USD",
+"usd": 66517000000,
+"year": 2024
+},
+"netIncome": {
+"v": -2240000000.0,
+"cur": "USD",
+"usd": -2240000000,
+"year": 2023
+},
+"mcap": {
+"v": 180913000000.0,
+"cur": "USD",
+"usd": 180913000000,
+"year": 2026
+},
+"employees": {
+"v": 171000,
+"year": 2023
+},
+"ticker": "BA",
+"exchange": "New York Stock Exchange",
+"website": "https://boeing.com/",
+"wiki": "https://en.wikipedia.org/wiki/Boeing"
+},
+"Anduril": {
+"qid": "Q61918830",
+"label": null,
+"desc": "American defense contractor",
+"revenue": {
+"v": 500000000.0,
+"cur": "USD",
+"usd": 500000000,
+"year": 2023
+},
+"website": "https://www.anduril.com/",
+"wiki": "https://en.wikipedia.org/wiki/Anduril_Industries"
+},
+"BAE Systems": {
+"qid": "Q739416",
+"label": "BAE Systems",
+"desc": "defense, security and aerospace company",
+"revenue": {
+"v": 23078000000.0,
+"cur": "GBP",
+"usd": 29940088686,
+"year": 2023
+},
+"netIncome": {
+"v": 1940000000.0,
+"cur": "GBP",
+"usd": 2516846003,
+"year": 2023
+},
+"employees": {
+"v": 100000,
+"year": 2024
+},
+"ticker": "BA.",
+"exchange": "London Stock Exchange",
+"website": "https://www.baesystems.com",
+"wiki": "https://en.wikipedia.org/wiki/BAE_Systems"
+},
+"Airbus": {
+"qid": "Q67",
+"label": "Airbus Commercial Aircraft",
+"desc": "European aircraft manufacturer, subsidiary of Airbus SE",
+"revenue": {
+"v": 11050000000.0,
+"cur": "USD",
+"usd": 11050000000,
+"year": 2019
+},
+"netIncome": {
+"v": 2873000000.0,
+"cur": null,
+"usd": null,
+"year": 2017
+},
+"employees": {
+"v": 80895,
+"year": 2019
+},
+"website": "https://www.airbus.com/en/products-services/commercial-aircraft",
+"wiki": "https://en.wikipedia.org/wiki/Airbus_Commercial_Aircraft"
+},
+"Thales": {
+"qid": "Q1161666",
+"label": "Thales Group",
+"desc": "French multinational company",
+"revenue": {
+"v": 22136400000.0,
+"cur": "EUR",
+"usd": 23961006699,
+"year": 2025
+},
+"netIncome": {
+"v": 1674500000.0,
+"cur": "EUR",
+"usd": 1812521716,
+"year": 2025
+},
+"mcap": {
+"v": 46769000000.0,
+"cur": "EUR",
+"usd": 50623964254,
+"year": 2025
+},
+"employees": {
+"v": 83020,
+"year": 2024
+},
+"ticker": "THLEF",
+"exchange": "OTC Markets Group",
+"website": "https://www.thalesgroup.com/",
+"wiki": "https://en.wikipedia.org/wiki/Thales_Group"
+},
+"Safran": {
+"qid": "Q1886126",
+"label": "Safran",
+"desc": "French multinational aircraft engine, rocket engine, aerospace-component, defense, and security company",
+"revenue": {
+"v": 23651000000.0,
+"cur": "EUR",
+"usd": 25600448557,
+"year": 2023
+},
+"netIncome": {
+"v": 3444000000.0,
+"cur": "EUR",
+"usd": 3727873867,
+"year": 2023
+},
+"ticker": "SAF",
+"exchange": "Euronext Paris",
+"website": "https://www.safran-group.com",
+"wiki": "https://en.wikipedia.org/wiki/Safran"
+},
+"Rheinmetall": {
+"qid": "Q161544",
+"label": "Rheinmetall AG",
+"desc": "automotive and defense company in Germany",
+"revenue": {
+"v": 7176000000.0,
+"cur": "EUR",
+"usd": 7767486315,
+"year": 2023
+},
+"netIncome": {
+"v": 535000000.0,
+"cur": "EUR",
+"usd": 579097712,
+"year": 2023
+},
+"employees": {
+"v": 28054,
+"year": 2023
+},
+"ticker": "RHM",
+"exchange": "Frankfurt Stock Exchange",
+"website": "https://www.rheinmetall.com/de",
+"wiki": "https://en.wikipedia.org/wiki/Rheinmetall"
+},
+"Leonardo": {
+"qid": "Q910379",
+"label": "Leonardo",
+"desc": "Italian defense, security and aerospace company",
+"revenue": {
+"v": 19503000000.0,
+"cur": "EUR",
+"usd": 21110547047,
+"year": 2025
+},
+"netIncome": {
+"v": 1334000000.0,
+"cur": "EUR",
+"usd": 1443955789,
+"year": 2025
+},
+"employees": {
+"v": 62762,
+"year": 2025
+},
+"ticker": "FNC",
+"exchange": "Italian Stock Exchange",
+"website": "https://www.leonardo.com/",
+"wiki": "https://en.wikipedia.org/wiki/Leonardo_S.p.A."
+},
+"Saab": {
+"qid": "Q219501",
+"label": "Saab Group",
+"desc": "Swedish aerospace and defense company",
+"revenue": {
+"v": 3240000000.0,
+"cur": "USD",
+"usd": 3240000000,
+"year": 2018
+},
+"employees": {
+"v": 22000,
+"year": 2024
+},
+"ticker": "SAAB B",
+"exchange": "OMX AB",
+"website": "https://www.saab.com/",
+"wiki": "https://en.wikipedia.org/wiki/Saab_AB"
+},
+"Elbit Systems": {
+"qid": "Q1325369",
+"label": "Elbit Systems Ltd.",
+"desc": "Israel-based defense electronics company",
+"revenue": {
+"v": 3500000000.0,
+"cur": "USD",
+"usd": 3500000000,
+"year": 2018
+},
+"mcap": {
+"v": 29085365000.0,
+"cur": "ILS",
+"usd": 8857354679,
+"year": 2022
+},
+"employees": {
+"v": 20000,
+"year": 2025
+},
+"ticker": "ESLT",
+"exchange": "Nasdaq",
+"website": "https://www.elbitsystems.com/",
+"wiki": "https://en.wikipedia.org/wiki/Elbit_Systems"
+},
+"Hanwha Aerospace": {
+"qid": "Q563107",
+"label": "Hanwha Aerospace",
+"desc": "South Korean aerospace and defense company",
+"revenue": {
+"v": 2320000000.0,
+"cur": "USD",
+"usd": 2320000000,
+"year": 2018
+},
+"ticker": "012450",
+"exchange": "Korean Stock Exchange",
+"website": "https://www.hanwhaaerospace.com/eng/index.do",
+"wiki": "https://en.wikipedia.org/wiki/Hanwha_Aerospace"
+},
+"Mitsubishi Heavy Industries": {
+"qid": "Q648280",
+"label": "Mitsubishi Heavy Industries",
+"desc": "Japanese company",
+"revenue": {
+"v": 3620000000.0,
+"cur": "USD",
+"usd": 3620000000,
+"year": 2018
+},
+"employees": {
+"v": 68213,
+"year": null
+},
+"ticker": "7011",
+"exchange": "Tokyo Stock Exchange",
+"website": "https://www.mhi.com",
+"wiki": "https://en.wikipedia.org/wiki/Mitsubishi_Heavy_Industries"
+},
+"Hindustan Aeronautics": {
+"qid": "Q357095",
+"label": "Hindustan Aeronautics Limited",
+"desc": "Indian public sector aerospace manufacturer",
+"revenue": {
+"v": 2740000000.0,
+"cur": "USD",
+"usd": 2740000000,
+"year": 2018
+},
+"ticker": "HAL",
+"exchange": "National Stock Exchange of India",
+"website": "https://hal-india.co.in/",
+"wiki": "https://en.wikipedia.org/wiki/Hindustan_Aeronautics_Limited"
+},
+"AVIC": {
+"qid": "Q2667719",
+"label": "Aviation Industry Corporation of China, Ltd.",
+"desc": "Chinese state-owned aerospace manufacturer",
+"revenue": {
+"v": 22470000000.0,
+"cur": "USD",
+"usd": 22470000000,
+"year": 2019
+},
+"employees": {
+"v": 535942,
+"year": null
+},
+"ticker": "0232",
+"exchange": "Hong Kong Stock Exchange",
+"website": "http://www.avic.com.cn",
+"wiki": "https://en.wikipedia.org/wiki/Aviation_Industry_Corporation_of_China"
+},
+"NORINCO": {
+"qid": "Q1538336",
+"label": "China North Industries Group Corporation Limited",
+"desc": "Chinese state-owned enterprise",
+"revenue": {
+"v": 14540000000.0,
+"cur": "USD",
+"usd": 14540000000,
+"year": 2019
+},
+"employees": {
+"v": 204378,
+"year": 2020
+},
+"ticker": "000065",
+"exchange": "Shenzhen Stock Exchange",
+"website": "http://www.norincogroup.com.cn/",
+"wiki": "https://en.wikipedia.org/wiki/Norinco"
+},
+"Rostec": {
+"qid": "Q1840188",
+"label": "Rostec",
+"desc": "Russian state corporation",
+"revenue": {
+"v": 1589000000000.0,
+"cur": "RUB",
+"usd": 19185913555,
+"year": 2017
+},
+"netIncome": {
+"v": 88000000000.0,
+"cur": "RUB",
+"usd": 1062530140,
+"year": 2016
+},
+"employees": {
+"v": 453000,
+"year": 2016
+},
+"website": "http://www.rostec.ru/",
+"wiki": "https://en.wikipedia.org/wiki/Rostec"
+},
+"BHP": {
+"qid": "Q625713",
+"label": "BHP Group",
+"desc": "Australian multinational mining and metals company",
+"revenue": {
+"v": 43638000000.0,
+"cur": "USD",
+"usd": 43638000000,
+"year": 2018
+},
+"netIncome": {
+"v": 3705000000.0,
+"cur": "USD",
+"usd": 3705000000,
+"year": 2018
+},
+"mcap": {
+"v": 106091040200.0,
+"cur": "AUD",
+"usd": 69830871406,
+"year": 2021
+},
+"employees": {
+"v": 47044,
+"year": null
+},
+"ticker": "BBL",
+"exchange": "New York Stock Exchange",
+"website": "https://www.bhp.com/",
+"wiki": "https://en.wikipedia.org/wiki/BHP"
+},
+"Rio Tinto": {
+"qid": "Q821293",
+"label": "Rio Tinto Group",
+"desc": "Anglo-Australian multinational mining company",
+"mcap": {
+"v": 33004833765.0,
+"cur": "AUD",
+"usd": 21724325618,
+"year": 2021
+},
+"ticker": "RIO",
+"exchange": "Australian Securities Exchange",
+"website": "https://www.riotinto.com/",
+"wiki": "https://en.wikipedia.org/wiki/Rio_Tinto_%28corporation%29"
+},
+"Vale": {
+"qid": "Q583268",
+"label": "Vale",
+"desc": "multinational diversified metals and mining corporation",
+"ticker": "VALE",
+"exchange": "New York Stock Exchange",
+"website": "http://www.vale.com",
+"wiki": "https://en.wikipedia.org/wiki/Vale_S.A."
+},
+"Glencore": {
+"qid": "Q169339",
+"label": "Glencore",
+"desc": "metals and minerals, and energy products company",
+"revenue": {
+"v": 170497000000.0,
+"cur": "USD",
+"usd": 170497000000,
+"year": 2015
+},
+"netIncome": {
+"v": -8114000000.0,
+"cur": "USD",
+"usd": -8114000000,
+"year": 2015
+},
+"employees": {
+"v": 156468,
+"year": 2015
+},
+"ticker": "GLEN",
+"exchange": "London Stock Exchange",
+"website": "https://www.glencore.com/",
+"wiki": "https://en.wikipedia.org/wiki/Glencore"
+},
+"Toyota": {
+"qid": "Q53268",
+"label": "Toyota",
+"desc": "Japanese multinational automotive manufacturer",
+"revenue": {
+"v": 410890000000.0,
+"cur": "USD",
+"usd": 410890000000,
+"year": 2024
+},
+"netIncome": {
+"v": 45060000000.0,
+"cur": "USD",
+"usd": 45060000000,
+"year": 2024
+},
+"mcap": {
+"v": 249042000000.0,
+"cur": "USD",
+"usd": 249042000000,
+"year": 2025
+},
+"employees": {
+"v": 359542,
+"year": 2020
+},
+"ticker": "7203",
+"exchange": "Tokyo Stock Exchange",
+"website": "https://global.toyota",
+"wiki": "https://en.wikipedia.org/wiki/Toyota"
+},
+"Volkswagen": {
+"qid": "Q246",
+"label": "Volkswagen",
+"desc": "German automotive brand; manufacturing subsidiary of Volkswagen Group",
+"revenue": {
+"v": 321913000000.0,
+"cur": "EUR",
+"usd": 348446881586,
+"year": 2025
+},
+"netIncome": {
+"v": 6904000000.0,
+"cur": "EUR",
+"usd": 7473066544,
+"year": 2025
+},
+"website": "https://www.vw.com/en.html",
+"wiki": "https://en.wikipedia.org/wiki/Volkswagen"
+},
+"Tesla": {
+"qid": "Q478214",
+"label": "Tesla",
+"desc": "American automotive and clean energy company",
+"revenue": {
+"v": 94827000000.0,
+"cur": "USD",
+"usd": 94827000000,
+"year": 2025
+},
+"netIncome": {
+"v": 3794000000.0,
+"cur": "USD",
+"usd": 3794000000,
+"year": 2025
+},
+"mcap": {
+"v": 1542000000000.0,
+"cur": "USD",
+"usd": 1542000000000,
+"year": 2026
+},
+"employees": {
+"v": 140473,
+"year": 2023
+},
+"ticker": "TSLA",
+"exchange": "Nasdaq",
+"website": "https://www.tesla.com/",
+"wiki": "https://en.wikipedia.org/wiki/Tesla%2C_Inc."
+},
+"BYD": {
+"qid": "Q2608329",
+"label": null,
+"desc": "Chinese battery and electric vehicles manufacturer",
+"revenue": {
+"v": 602315354000.0,
+"cur": "CNY",
+"usd": 90087077568,
+"year": 2023
+},
+"netIncome": {
+"v": 31344070000.0,
+"cur": "CNY",
+"usd": 4688068545,
+"year": 2023
+},
+"employees": {
+"v": 703500,
+"year": 2023
+},
+"ticker": "002594",
+"exchange": "Shenzhen Stock Exchange",
+"website": "https://www.bydglobal.com/",
+"wiki": "https://en.wikipedia.org/wiki/BYD_Company"
+},
+"Maersk": {
+"qid": "Q18224",
+"label": "Maersk",
+"desc": "Global logistics company",
+"revenue": {
+"v": 81529000000.0,
+"cur": "USD",
+"usd": 81529000000,
+"year": 2022
+},
+"netIncome": {
+"v": 29198000000.0,
+"cur": "USD",
+"usd": 29198000000,
+"year": 2022
+},
+"mcap": {
+"v": 25256000000.0,
+"cur": "USD",
+"usd": 25256000000,
+"year": 2018
+},
+"employees": {
+"v": 80220,
+"year": 2018
+},
+"ticker": "MAERSK A",
+"exchange": "Nasdaq Copenhagen A/S",
+"website": "https://www.maersk.com/",
+"wiki": "https://en.wikipedia.org/wiki/Maersk"
+},
+"MSC": {
+"qid": "Q349450",
+"label": "Meteorological Service of Canada",
+"desc": "division of Environment and Climate Change Canada, which primarily provides public meteorological information and weather forecasts and warnings of severe weather and other environmental hazards.",
+"employees": {
+"v": 1642,
+"year": 2024
+},
+"website": "https://meteo.gc.ca/",
+"wiki": "https://en.wikipedia.org/wiki/Meteorological_Service_of_Canada"
+},
+"CMA CGM": {
+"qid": "Q1023867",
+"label": "CMA CGM",
+"desc": "French shipping company",
+"revenue": {
+"v": 54380000000.0,
+"cur": "USD",
+"usd": 54380000000,
+"year": 2025
+},
+"netIncome": {
+"v": 2380000000.0,
+"cur": "USD",
+"usd": 2380000000,
+"year": 2025
+},
+"employees": {
+"v": 110000,
+"year": 2019
+},
+"website": "https://www.cma-cgm.com/",
+"wiki": "https://en.wikipedia.org/wiki/CMA_CGM"
+},
+"COSCO Shipping": {
+"qid": "Q26263180",
+"label": "China COSCO Shipping",
+"desc": "Chinese state-owned company",
+"revenue": {
+"v": 281836600000.0,
+"cur": "CNY",
+"usd": 42153724751,
+"year": 2018
+},
+"website": "http://www.coscoshipping.com",
+"wiki": "https://en.wikipedia.org/wiki/COSCO_Shipping"
+},
+"JPMorgan Chase": {
+"qid": "Q192314",
+"label": "JPMorgan Chase",
+"desc": "American multinational banking and financial services holding company",
+"revenue": {
+"v": 177556000000.0,
+"cur": "USD",
+"usd": 177556000000,
+"year": 2024
+},
+"netIncome": {
+"v": 58471000000.0,
+"cur": "USD",
+"usd": 58471000000,
+"year": 2024
+},
+"mcap": {
+"v": 857656000000.0,
+"cur": "USD",
+"usd": 857656000000,
+"year": 2026
+},
+"employees": {
+"v": 271025,
+"year": 2021
+},
+"ticker": "JPM",
+"exchange": "New York Stock Exchange",
+"website": "https://www.jpmorganchase.com/",
+"wiki": "https://en.wikipedia.org/wiki/JPMorgan_Chase"
+},
+"Berkshire Hathaway": {
+"qid": "Q217583",
+"label": "Berkshire Hathaway",
+"desc": "American multinational conglomerate holding company",
+"revenue": {
+"v": 371444000000.0,
+"cur": "USD",
+"usd": 371444000000,
+"year": 2025
+},
+"netIncome": {
+"v": 66968000000.0,
+"cur": "USD",
+"usd": 66968000000,
+"year": 2025
+},
+"mcap": {
+"v": 1237000000000.0,
+"cur": "USD",
+"usd": 1237000000000,
+"year": 2026
+},
+"employees": {
+"v": 360000,
+"year": 2020
+},
+"ticker": "BRK.A",
+"exchange": "New York Stock Exchange",
+"website": "https://www.berkshirehathaway.com/",
+"wiki": "https://en.wikipedia.org/wiki/Berkshire_Hathaway"
+},
+"Visa": {
+"qid": "Q328840",
+"label": "Visa Inc.",
+"desc": "American multinational financial services corporation",
+"revenue": {
+"v": 40000000000.0,
+"cur": "USD",
+"usd": 40000000000,
+"year": 2025
+},
+"netIncome": {
+"v": 20058000000.0,
+"cur": "USD",
+"usd": 20058000000,
+"year": 2025
+},
+"mcap": {
+"v": 794383000000.0,
+"cur": "USD",
+"usd": 794383000000,
+"year": 2026
+},
+"employees": {
+"v": 31600,
+"year": 2024
+},
+"ticker": "V",
+"exchange": "New York Stock Exchange",
+"website": "https://corporate.visa.com/",
+"wiki": "https://en.wikipedia.org/wiki/Visa_Inc."
+},
+"BlackRock": {
+"qid": "Q219635",
+"label": "BlackRock",
+"desc": "American multinational investment management corporation",
+"revenue": {
+"v": 17860000000.0,
+"cur": "USD",
+"usd": 17860000000,
+"year": 2023
+},
+"netIncome": {
+"v": 5502000000.0,
+"cur": "USD",
+"usd": 5502000000,
+"year": 2023
+},
+"mcap": {
+"v": 120500000000.0,
+"cur": "USD",
+"usd": 120500000000,
+"year": 2018
+},
+"employees": {
+"v": 19800,
+"year": 2023
+},
+"ticker": "BLK",
+"exchange": "New York Stock Exchange",
+"website": "https://www.blackrock.com",
+"wiki": "https://en.wikipedia.org/wiki/BlackRock"
+},
+"Goldman Sachs": {
+"qid": "Q193326",
+"label": "Goldman Sachs",
+"desc": "American investment bank",
+"revenue": {
+"v": 53512000000.0,
+"cur": "USD",
+"usd": 53512000000,
+"year": 2024
+},
+"netIncome": {
+"v": 14276000000.0,
+"cur": "USD",
+"usd": 14276000000,
+"year": 2024
+},
+"mcap": {
+"v": 91700000000.0,
+"cur": "USD",
+"usd": 91700000000,
+"year": 2017
+},
+"employees": {
+"v": 34400,
+"year": 2016
+},
+"ticker": "GS",
+"exchange": "New York Stock Exchange",
+"website": "https://www.goldmansachs.com/",
+"wiki": "https://en.wikipedia.org/wiki/Goldman_Sachs"
+},
+"ICBC": {
+"qid": "Q26463",
+"label": "Industrial and Commercial Bank of China",
+"desc": "Chinese multinational banking company",
+"revenue": {
+"v": 800075000000.0,
+"cur": "CNY",
+"usd": 119665583994,
+"year": 2020
+},
+"netIncome": {
+"v": 317685000000.0,
+"cur": "CNY",
+"usd": 47515496736,
+"year": 2020
+},
+"employees": {
+"v": 439787,
+"year": 2020
+},
+"ticker": "1398",
+"exchange": "Hong Kong Stock Exchange",
+"website": "https://www.icbc.com.cn",
+"wiki": "https://en.wikipedia.org/wiki/Industrial_and_Commercial_Bank_of_China"
+},
+"HSBC": {
+"qid": "Q190464",
+"label": "HSBC",
+"desc": "British multinational bank",
+"revenue": {
+"v": 51727000000.0,
+"cur": "USD",
+"usd": 51727000000,
+"year": 2022
+},
+"netIncome": {
+"v": 14822000000.0,
+"cur": "USD",
+"usd": 14822000000,
+"year": 2022
+},
+"mcap": {
+"v": 185400000000.0,
+"cur": "USD",
+"usd": 185400000000,
+"year": 2018
+},
+"employees": {
+"v": 219697,
+"year": 2021
+},
+"ticker": "HSBA",
+"exchange": "London Stock Exchange",
+"website": "https://hsbc.com/",
+"wiki": "https://en.wikipedia.org/wiki/HSBC"
+},
+"Mitsubishi UFJ": {
+"qid": "Q1542175",
+"label": "Mitsubishi UFJ Financial Group",
+"desc": "Japanese bank holding and financial services company",
+"netIncome": {
+"v": 793238000000.0,
+"cur": "JPY",
+"usd": 4934917117,
+"year": 2016
+},
+"employees": {
+"v": 104900,
+"year": 2016
+},
+"ticker": "8306.T",
+"exchange": "Tokyo Stock Exchange",
+"website": "http://www.mufg.jp/",
+"wiki": "https://en.wikipedia.org/wiki/MUFG"
+},
+"Cargill": {
+"qid": "Q1036056",
+"label": "Cargill",
+"desc": "American-based international food conglomerate",
+"revenue": {
+"v": 144695000000.0,
+"cur": "USD",
+"usd": 144695000000,
+"year": 2018
+},
+"netIncome": {
+"v": 3103000000.0,
+"cur": "USD",
+"usd": 3103000000,
+"year": 2018
+},
+"employees": {
+"v": 155000,
+"year": 2022
+},
+"website": "http://www.cargill.com/",
+"wiki": "https://en.wikipedia.org/wiki/Cargill"
+},
+"ADM": {
+"qid": "Q358752",
+"label": "Administrador de Infraestructuras Ferroviarias",
+"desc": "operator of most of Spain's railway infrastructure",
+"revenue": {
+"v": 2045000000.0,
+"cur": "EUR",
+"usd": 2213560412,
+"year": 2012
+},
+"netIncome": {
+"v": 399700000.0,
+"cur": "EUR",
+"usd": 432645524,
+"year": 2010
+},
+"employees": {
+"v": 11612,
+"year": 2025
+},
+"website": "https://www.adif.es/",
+"wiki": "https://en.wikipedia.org/wiki/Administrador_de_Infraestructuras_Ferroviarias"
+},
+"Louis Dreyfus Company": {
+"qid": "Q833111",
+"label": "Louis Dreyfus Group",
+"desc": "French-Dutch merchant firm that is involved in agriculture, food processing, international shipping, and finance",
+"website": "http://www.louisdreyfus.com/",
+"wiki": "https://en.wikipedia.org/wiki/Louis_Dreyfus_Company"
+},
+"COFCO": {
+"qid": "Q4382137",
+"label": "COFCO Group",
+"desc": "Chinese company",
+"revenue": {
+"v": 471119900000.0,
+"cur": "CNY",
+"usd": 70464441415,
+"year": 2018
+},
+"website": "https://www.cofco.com/en",
+"wiki": "https://en.wikipedia.org/wiki/COFCO_Group"
+},
+"Wilmar International": {
+"qid": "Q1786712",
+"label": "Wilmar International",
+"desc": "Singaporean food processing and investment holding company",
+"ticker": "WLMIF",
+"exchange": "OTC Markets Group",
+"website": "https://www.wilmar-international.com/",
+"wiki": "https://en.wikipedia.org/wiki/Wilmar_International"
+},
+"Nestlé": {
+"qid": "Q160746",
+"label": "Nestlé",
+"desc": "Swiss multi-national food and beverage company",
+"revenue": {
+"v": 89490000000.0,
+"cur": "CHF",
+"usd": 104981734656,
+"year": 2025
+},
+"netIncome": {
+"v": 9033000000.0,
+"cur": "CHF",
+"usd": 10596714819,
+"year": 2025
+},
+"mcap": {
+"v": 237363000000.0,
+"cur": "CHF",
+"usd": 278453229224,
+"year": 2018
+},
+"employees": {
+"v": 270000,
+"year": 2023
+},
+"ticker": "NESN",
+"exchange": "Swiss Stock Exchange",
+"website": "https://www.nestle.com/",
+"wiki": "https://en.wikipedia.org/wiki/Nestl%C3%A9"
+},
+"PepsiCo": {
+"qid": "Q334800",
+"label": "PepsiCo",
+"desc": "American soft drink company",
+"revenue": {
+"v": 91854000000.0,
+"cur": "USD",
+"usd": 91854000000,
+"year": 2024
+},
+"netIncome": {
+"v": 9578000000.0,
+"cur": "USD",
+"usd": 9578000000,
+"year": 2024
+},
+"mcap": {
+"v": 183670000000.0,
+"cur": "USD",
+"usd": 183670000000,
+"year": 2025
+},
+"employees": {
+"v": 309000,
+"year": 2021
+},
+"ticker": "PEP",
+"exchange": "New York Stock Exchange",
+"website": "https://www.pepsico.com/",
+"wiki": "https://en.wikipedia.org/wiki/PepsiCo"
+},
+"JBS": {
+"qid": "Q6224030",
+"label": "John Burroughs School",
+"desc": "private secondary school in the St. Louis metropolitan area, Missouri, United States",
+"website": "http://www.jburroughs.org/",
+"wiki": "https://en.wikipedia.org/wiki/John_Burroughs_School"
+},
+"Tyson Foods": {
+"qid": "Q1325987",
+"label": "Tyson Foods",
+"desc": "food manufacturing company",
+"revenue": {
+"v": 53282000000.0,
+"cur": "USD",
+"usd": 53282000000,
+"year": 2022
+},
+"netIncome": {
+"v": 3238000000.0,
+"cur": "USD",
+"usd": 3238000000,
+"year": 2022
+},
+"employees": {
+"v": 133000,
+"year": 2025
+},
+"ticker": "TSN",
+"exchange": "New York Stock Exchange",
+"website": "http://www.tyson.com",
+"wiki": "https://en.wikipedia.org/wiki/Tyson_Foods"
+},
+"Unilever": {
+"qid": "Q157062",
+"label": "Unilever",
+"desc": "British multinational consumer goods company",
+"revenue": {
+"v": 60073000000.0,
+"cur": "EUR",
+"usd": 65024554825,
+"year": 2022
+},
+"netIncome": {
+"v": 7642000000.0,
+"cur": "EUR",
+"usd": 8271896659,
+"year": 2022
+},
+"mcap": {
+"v": 137428000000.0,
+"cur": "USD",
+"usd": 137428000000,
+"year": 2026
+},
+"employees": {
+"v": 148000,
+"year": 2021
+},
+"ticker": "UL",
+"exchange": "New York Stock Exchange",
+"website": "https://unilever.com",
+"wiki": "https://en.wikipedia.org/wiki/Unilever"
+},
+"Yara": {
+"qid": "Q901886",
+"label": "Yara International",
+"desc": "Norwegian chemical company",
+"revenue": {
+"v": 108000000.0,
+"cur": "NOK",
+"usd": 10880088,
+"year": 2015
+},
+"netIncome": {
+"v": 14128000000.0,
+"cur": "NOK",
+"usd": 1423276740,
+"year": 2023
+},
+"employees": {
+"v": 16033,
+"year": 2019
+},
+"ticker": "YAR",
+"exchange": "Oslo Stock Exchange",
+"website": "https://yara.no",
+"wiki": "https://en.wikipedia.org/wiki/Yara_International"
+},
+"OCP Group": {
+"qid": "Q501605",
+"label": "OCP Group",
+"desc": "state-owned company in Morocco",
+"website": "https://www.ocpgroup.ma/",
+"wiki": "https://en.wikipedia.org/wiki/OCP_Group"
+},
+"Walmart": {
+"qid": "Q483551",
+"label": null,
+"desc": "U.S. discount retailer based in Arkansas",
+"revenue": {
+"v": 680985000000.0,
+"cur": "USD",
+"usd": 680985000000,
+"year": 2024
+},
+"netIncome": {
+"v": 19436000000.0,
+"cur": "USD",
+"usd": 19436000000,
+"year": 2024
+},
+"mcap": {
+"v": 1004000000000.0,
+"cur": "USD",
+"usd": 1004000000000,
+"year": 2026
+},
+"employees": {
+"v": 2300000,
+"year": 2021
+},
+"ticker": "WMT",
+"exchange": "Nasdaq",
+"website": "https://www.walmart.com/",
+"wiki": "https://en.wikipedia.org/wiki/Walmart"
+},
+"Costco": {
+"qid": "Q715583",
+"label": "Costco",
+"desc": "American multinational chain of membership-only stores",
+"revenue": {
+"v": 275235000000.0,
+"cur": "USD",
+"usd": 275235000000,
+"year": 2025
+},
+"netIncome": {
+"v": 8099000000.0,
+"cur": "USD",
+"usd": 8099000000,
+"year": 2025
+},
+"mcap": {
+"v": 489676000000.0,
+"cur": "USD",
+"usd": 489676000000,
+"year": 2026
+},
+"employees": {
+"v": 316000,
+"year": 2023
+},
+"ticker": "COST",
+"exchange": "Nasdaq",
+"website": "https://www.costco.com/",
+"wiki": "https://en.wikipedia.org/wiki/Costco"
+},
+"Schwarz Group (Lidl)": {
+"qid": "Q712034",
+"label": "Schwarz Group",
+"desc": "German conglomerate",
+"revenue": {
+"v": 175400000000.0,
+"cur": "EUR",
+"usd": 189857455369,
+"year": 2024
+},
+"employees": {
+"v": 442000,
+"year": 2020
+},
+"website": "https://gruppe.schwarz/",
+"wiki": "https://en.wikipedia.org/wiki/Schwarz_Group"
+},
+"Carrefour": {
+"qid": "Q217599",
+"label": "Carrefour",
+"desc": "French hypermarket brand of the Carrefour Group",
+"ticker": "CA",
+"exchange": "Euronext Paris",
+"website": "https://www.carrefour.com",
+"wiki": "https://en.wikipedia.org/wiki/Carrefour"
+},
+"State Grid": {
+"qid": "Q209078",
+"label": "State Grid Corporation of China",
+"desc": "state-owned electric utility monopoly of China",
+"revenue": {
+"v": 2560254240000.0,
+"cur": "CNY",
+"usd": 382931998629,
+"year": 2018
+},
+"netIncome": {
+"v": 56509982428.0,
+"cur": "CNY",
+"usd": 8452082678,
+"year": 2018
+},
+"employees": {
+"v": 1581000,
+"year": 2018
+},
+"website": "http://www.sgcc.com.cn/",
+"wiki": "https://en.wikipedia.org/wiki/State_Grid_Corporation_of_China"
+},
+"Reliance Industries": {
+"qid": "Q908931",
+"label": "Reliance Industries Limited",
+"desc": "Indian company",
+"revenue": {
+"v": 120000000000.0,
+"cur": "USD",
+"usd": 120000000000,
+"year": 2023
+},
+"netIncome": {
+"v": 9200000000.0,
+"cur": "USD",
+"usd": 9200000000,
+"year": 2023
+},
+"employees": {
+"v": 389414,
+"year": 2023
+},
+"ticker": "RELIANCE",
+"exchange": "National Stock Exchange of India",
+"website": "https://www.ril.com/",
+"wiki": "https://en.wikipedia.org/wiki/Reliance_Industries"
+},
+"Vitol": {
+"qid": "Q687365",
+"label": "Vitol",
+"desc": "Dutch petroleum company",
+"revenue": {
+"v": 331000000000.0,
+"cur": "USD",
+"usd": 331000000000,
+"year": 2024
+},
+"netIncome": {
+"v": 8500000000.0,
+"cur": "USD",
+"usd": 8500000000,
+"year": 2024
+},
+"employees": {
+"v": 1800,
+"year": 2025
+},
+"website": "http://vitol.com/",
+"wiki": "https://en.wikipedia.org/wiki/Vitol"
+},
+"Trafigura": {
+"qid": "Q687508",
+"label": "Trafigura",
+"desc": "Multinational commodities company domiciled in Singapore",
+"revenue": {
+"v": 240268000000.0,
+"cur": "USD",
+"usd": 240268000000,
+"year": 2025
+},
+"netIncome": {
+"v": 2665500000.0,
+"cur": "USD",
+"usd": 2665500000,
+"year": 2025
+},
+"employees": {
+"v": 4316,
+"year": 2018
+},
+"website": "https://www.trafigura.com/",
+"wiki": "https://en.wikipedia.org/wiki/Trafigura"
+},
+"Freeport-McMoRan": {
+"qid": "Q1453620",
+"label": "Freeport-McMoRan",
+"desc": "producer of copper and gold",
+"ticker": "FCX",
+"exchange": "New York Stock Exchange",
+"website": "http://www.fcx.com",
+"wiki": "https://en.wikipedia.org/wiki/Freeport-McMoRan"
+},
+"Zijin Mining": {
+"qid": "Q202841",
+"label": "Zijin Mining Group",
+"desc": "international mining group",
+"ticker": "601899",
+"exchange": "Shanghai Stock Exchange",
+"website": "http://www.zjky.cn",
+"wiki": "https://en.wikipedia.org/wiki/Zijin_Mining"
+},
+"ArcelorMittal": {
+"qid": "Q27893",
+"label": "ArcelorMittal",
+"desc": "multinational steel manufacturing corporation",
+"revenue": {
+"v": 61352000000.0,
+"cur": "USD",
+"usd": 61352000000,
+"year": 2025
+},
+"netIncome": {
+"v": 3152000000.0,
+"cur": "USD",
+"usd": 3152000000,
+"year": 2025
+},
+"mcap": {
+"v": 21950000000.0,
+"cur": "EUR",
+"usd": 23759242562,
+"year": 2022
+},
+"employees": {
+"v": 125416,
+"year": 2024
+},
+"ticker": "MT",
+"exchange": "New York Stock Exchange",
+"website": "https://corporate.arcelormittal.com/",
+"wiki": "https://en.wikipedia.org/wiki/ArcelorMittal"
+},
+"China Baowu Steel": {
+"qid": "Q249692",
+"label": "China Baowu Steel Group",
+"desc": "Chinese state-owned company",
+"employees": {
+"v": 176518,
+"year": 2017
+},
+"website": "http://www.baowugroup.com",
+"wiki": "https://en.wikipedia.org/wiki/Baowu"
+},
+"Albemarle": {
+"qid": "Q127074",
+"label": "Albemarle Corporation",
+"desc": "American specialty chemicals manufacturing company",
+"revenue": {
+"v": 7320104000.0,
+"cur": "USD",
+"usd": 7320104000,
+"year": 2022
+},
+"netIncome": {
+"v": 2689816000.0,
+"cur": "USD",
+"usd": 2689816000,
+"year": 2022
+},
+"ticker": "ALB",
+"exchange": "New York Stock Exchange",
+"website": "http://www.albemarle.com/",
+"wiki": "https://en.wikipedia.org/wiki/Albemarle_Corporation"
+},
+"Hyundai Motor": {
+"qid": "Q55931",
+"label": "Hyundai Motor Company",
+"desc": "South Korean multinational automaker",
+"revenue": {
+"v": 117.61,
+"cur": "KRW",
+"usd": 0,
+"year": 2021
+},
+"ticker": "005380",
+"exchange": "Korean Stock Exchange",
+"website": "https://www.hyundai.com/",
+"wiki": "https://en.wikipedia.org/wiki/Hyundai_Motor_Company"
+},
+"Stellantis": {
+"qid": "Q97439162",
+"label": "Stellantis",
+"desc": "Franco-Italian-American multinational automotive manufacturer",
+"revenue": {
+"v": 189544000000.0,
+"cur": "EUR",
+"usd": 205167283469,
+"year": 2023
+},
+"netIncome": {
+"v": 18625000000.0,
+"cur": "EUR",
+"usd": 20160177345,
+"year": 2023
+},
+"mcap": {
+"v": 27806000000.0,
+"cur": "USD",
+"usd": 27806000000,
+"year": 2025
+},
+"employees": {
+"v": 258275,
+"year": 2023
+},
+"ticker": "STLAP",
+"exchange": "Euronext Paris",
+"website": "https://www.stellantis.com/",
+"wiki": "https://en.wikipedia.org/wiki/Stellantis"
+},
+"General Motors": {
+"qid": "Q81965",
+"label": "General Motors",
+"desc": "American multinational automotive company",
+"revenue": {
+"v": 156735000000.0,
+"cur": "USD",
+"usd": 156735000000,
+"year": 2022
+},
+"netIncome": {
+"v": 9934000000.0,
+"cur": "USD",
+"usd": 9934000000,
+"year": 2022
+},
+"mcap": {
+"v": 43531000000.0,
+"cur": "USD",
+"usd": 43531000000,
+"year": 2025
+},
+"employees": {
+"v": 164000,
+"year": 2019
+},
+"ticker": "GM",
+"exchange": "New York Stock Exchange",
+"website": "https://www.gm.com/",
+"wiki": "https://en.wikipedia.org/wiki/General_Motors"
+},
+"Hapag-Lloyd": {
+"qid": "Q819094",
+"label": "Hapag-Lloyd",
+"desc": "German transportation company",
+"website": "https://www.hapag-lloyd.com/",
+"wiki": "https://en.wikipedia.org/wiki/Hapag-Lloyd"
+},
+"DP World": {
+"qid": "Q1154956",
+"label": "DP World",
+"desc": "Emirati multinational logistics company",
+"employees": {
+"v": 100000,
+"year": null
+},
+"website": "http://www.dpworld.com",
+"wiki": "https://en.wikipedia.org/wiki/DP_World"
+}
+}
+}
