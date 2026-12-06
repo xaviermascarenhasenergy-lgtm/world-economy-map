@@ -148,6 +148,8 @@ def score(item, now):
     if any(re.search(r"\b" + re.escape(w) + r"\b", blob) for w in OFF_TOPIC):
         return -1
     s = sum(w for k, w in WEIGHTS.items() if k in blob)
+    if s < 2:  # needs a real economic keyword, not just freshness
+        return -1
     if item["dt"]:
         age_h = (now - item["dt"]).total_seconds() / 3600
         s += max(0, 3 - age_h / 12)
