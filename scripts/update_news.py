@@ -41,9 +41,13 @@ GOV_FEEDS = {
     "UK Treasury": ("https://www.gov.uk/search/news-and-communications.atom?organisations%5B%5D=hm-treasury", "London, UK (Treasury)", 51.502, -0.128, "government"),
     "European Commission": ("https://ec.europa.eu/commission/presscorner/api/rss?language=en", "Brussels, Belgium (EU)", 50.844, 4.382, "government"),
 }
-FED_REGISTER = "https://www.federalregister.gov/api/v1/documents.json?per_page=15&order=newest&conditions%5Bsignificant%5D=1&conditions%5Btype%5D%5B%5D=RULE&conditions%5Btype%5D%5B%5D=PRORULE"
-GOV_PER_FEED = 4
-REG_WORDS = ("rule", "regulat", "directive", "law", "sanction", "ban", "guidance", "consultation", "fine", "enforcement", "licen")
+FED_REGISTER = "https://www.federalregister.gov/api/v1/documents.json?per_page=60&order=newest&conditions%5Bsignificant%5D=1&conditions%5Btype%5D%5B%5D=RULE&conditions%5Btype%5D%5B%5D=PRORULE"
+GOV_PER_FEED = 3
+REG_WORDS = re.compile(r"\b(rule|regulat|directive|law|sanction|ban|guidance|consultation|fine[sd]?|enforcement|licen[cs]|charges)", re.I)
+GOV_SKIP = re.compile(r"auction|collateral|statistical notice|held by the bank|reappoint|appoint|sleeping rough|work experience|interview with|vacanc|tender|calendar|holiday|schedule of", re.I)
+FR_AGENCIES = ("treasury", "commerce", "securities-and-exchange", "commodity-futures", "federal-reserve", "federal-deposit", "comptroller",
+               "consumer-financial", "trade-representative", "international-trade", "industry-and-security", "energy-department", "foreign-assets",
+               "federal-energy-regulatory", "internal-revenue", "agriculture-department", "federal-trade-commission")
 
 # Keyword -> weight. Matched on lower-cased title + summary.
 WEIGHTS = {
@@ -190,13 +194,12 @@ def main(out_path="data/news.json", hours=48, keep=60):
     gov_rows = []
     for name, (url, label, lat, lon, cat) in GOV_FEEDS.items():
         try:
-            got = [g for g in parse(fetch(url), name) if not g["dt"] or now - g["dt"] <= timedelta(days=7)]
+            got = [g for g in parse(fetch(url), name) if (not g["dt"] or now - g["dt"] <= timedelta(days=7)) and not GOV_SKIP.search(g["title"])]
             got.sort(key=lambda g: g["dt"] or now, reverse=True)
             for g in got[:GOV_PER_FEED]:
                 blob = (g["title"] + " " + g["summary"]).lower()
-                c = "regulation" if cat != "central-banks" and any(w in blob for w in REG_WORDS) else cat
-                place = geotag(g["title"], "") if cat in ("government", "trade") else None
-                g.update(place=place or (label, lat, lon), cat=c, score=score(g, now) if score(g, now) > 0 else 2, tok=tokens(g["title"]))
+                c = "regulation" if cat != "central-banks" and REG_WORDS.search(blob) else cat
+                g.update(place=(label, lat, lon), cat=c, score=score(g, now) if score(g, now) > 0 else 2, tok=tokens(g["title"]))
                 gov_rows.append(g)
             ok.append(name)
         except Exception as e:
@@ -206,7 +209,8 @@ def main(out_path="data/news.json", hours=48, keep=60):
         req = urllib.request.Request(FED_REGISTER, headers={"User-Agent": UA})
         with urllib.request.urlopen(req, timeout=20) as r:
             fr = json.loads(r.read())
-        for d in (fr.get("results") or [])[:6]:
+        econ = [d for d in (fr.get("results") or []) if any(a.get("slug", "").startswith(FR_AGENCIES) or any(k in a.get("slug", "") for k in FR_AGENCIES) for a in d.get("agencies", []))]
+        for d in econ[:6]:
             agencies = ", ".join(a.get("name", "") for a in d.get("agencies", []) if a.get("name"))[:80]
             dt = datetime.fromisoformat(d["publication_date"]).replace(tzinfo=timezone.utc)
             gov_rows.append(dict(title=d["title"], url=d.get("html_url", ""), summary=(f"{d.get('type','')}: " + (d.get("abstract") or agencies or ""))[:300],
