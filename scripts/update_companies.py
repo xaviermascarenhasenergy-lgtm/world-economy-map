@@ -12,7 +12,11 @@ from datetime import datetime, timezone
 
 UA = {"User-Agent": "world-economy-map/1.0 (https://github.com/xaviermascarenhasenergy-lgtm/world-economy-map) python-urllib"}
 API = "https://www.wikidata.org/w/api.php?"
-QID = {}  # manual overrides: name -> Wikidata id
+QID = {"Airbus": "Q2311", "Volkswagen": "Q156578"}  # manual overrides: name -> Wikidata id
+ALIAS = {"Arm": "Arm Holdings", "Dell": "Dell Technologies", "MSC": "Mediterranean Shipping Company", "ADM": "Archer Daniels Midland",
+         "JBS": "JBS S.A.", "Broadcom": "Broadcom Inc.", "Carrefour": "Carrefour Group", "SMIC": "Semiconductor Manufacturing International Corporation",
+         "Rafael": "Rafael Advanced Defense Systems", "CATL": "Contemporary Amperex Technology", "Bunge": "Bunge Global", "Nutrien": "Nutrien Ltd",
+         "xAI": "xAI company", "Foxconn": "Hon Hai Precision Industry"}  # better search terms
 BUSINESS_PROPS = ("P159", "P452", "P414", "P1128", "P2139", "P2226", "P1454")
 
 def get(url):
@@ -33,7 +37,7 @@ def companies():
     return [(m[0], m[1]) for m in re.findall(r'^\s*\["([^"]+)","(\w+)","hq"', src, re.M)]
 
 def search(name):
-    q = re.sub(r"\s*\(.*?\)", "", name)
+    q = ALIAS.get(name) or re.sub(r"\s*\(.*?\)", "", name)
     d = get(API + urllib.parse.urlencode(dict(action="wbsearchentities", search=q, language="en", type="item", limit=6, format="json")))
     return [r["id"] for r in d.get("search", [])]
 
@@ -124,6 +128,8 @@ def main(out="data/companies.json"):
             if x:
                 code = cur.get(x["unit"])
                 usd = x["v"] / fx[code] if code and code in fx else None
+                if usd and usd > (1.5e12 if key != "mcap" else 6e12):
+                    continue  # implausible value (usually a currency or unit error in Wikidata)
                 rec[key] = dict(v=x["v"], cur=code, usd=round(usd) if usd else None, year=x["year"])
         x = quantity(c, "P1128")
         if x:

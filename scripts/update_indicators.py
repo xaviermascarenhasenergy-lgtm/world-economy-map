@@ -74,7 +74,7 @@ def main(out="data/indicators.json"):
             years = []
             for r in d[1] or []:
                 c, v = r.get("countryiso3code"), r.get("value")
-                if not c or v is None:
+                if not c or v is None or int(r["date"]) < year - 6:  # ignore stale values
                     continue
                 if key == "gdp_usd":
                     v = v / 1e9
