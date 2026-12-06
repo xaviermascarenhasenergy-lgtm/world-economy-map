@@ -55,6 +55,7 @@ aside{border-left:1px solid var(--line);background:var(--panel);display:flex;fle
 .dot{display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:6px;vertical-align:1px}
 .grp{padding:12px 14px 4px;font:600 13px Inter,sans-serif;color:var(--mute)}
 .note{padding:10px 14px;font-size:13px;color:var(--mute);border-top:1px solid var(--line)}
+.note summary{cursor:pointer;min-height:24px}.note div{margin-top:6px}
 .note a,.leaflet-popup-content a{color:var(--containers)}
 .stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(110px,1fr));gap:8px;padding:12px 14px;border-bottom:1px solid var(--line)}
 .stat{background:var(--hover);border-radius:10px;padding:8px 10px}
@@ -114,7 +115,7 @@ table.rank tr{cursor:pointer}table.rank tr:hover{background:var(--hover)}
       <button class="tab" role="tab" data-tab="ind" aria-selected="false">Indicators</button>
     </div>
     <div id="pane" style="display:contents"></div>
-    <div class="note" id="note"></div>
+    <details class="note"><summary>Sources and limits</summary><div id="note"></div></details>
   </aside>
 </main>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
@@ -185,8 +186,9 @@ function styleAtlas(){
 function countryPopup(p){
   const row=IND&&IND.countries[p.iso3];
   if(!row)return `<h3>${esc(p.name)}</h3><p class="meta">No IMF data for this territory.</p>`;
-  return `<h3>${esc(row.name||p.name)}</h3><p class="meta">IMF estimates for ${IND.year}${row.rate!=null?'; policy rate from BIS':''}</p><dl>`+
-    IND.metrics.map(m=>row[m.id]==null?'':`<dt>${esc(m.label)}</dt><dd>${esc(fmtV(m.id,row[m.id]))}${m.id==='rate'&&row.rate_date?` <span class="meta">(${esc(row.rate_date)})</span>`:''}${m.id==='trade'&&row.trade_year?` <span class="meta">(${esc(row.trade_year)})</span>`:''}</dd>`).join('')+'</dl>';
+  const yr=m=>{const y=m.id==='rate'?row.rate_date:row[m.id+'_year']||m.year;return y?` <span class="meta">(${esc(y)})</span>`:''};
+  return `<h3>${esc(row.name||p.name)}</h3><p class="meta">Latest official figures; year in brackets</p><dl>`+
+    IND.metrics.map(m=>row[m.id]==null?'':`<dt>${esc(m.label)}</dt><dd>${esc(fmtV(m.id,row[m.id]))}${yr(m)}</dd>`).join('')+'</dl>';
 }
 
 /* ---------- routes ---------- */
@@ -346,7 +348,7 @@ function renderPane(){
       tools=`<label for="metric">Colour countries by</label><select id="metric">${IND.metrics.map(m=>`<option value="${m.id}"${m.id===S.metric?' selected':''}>${esc(m.label)} (${esc(m.unit)}${m.year?', '+m.year:''})</option>`).join('')}</select>
         <input id="q" type="search" placeholder="Search countries" aria-label="Search countries">`;
       const rows=Object.entries(IND.countries).filter(([,r])=>r[S.metric]!=null&&hit(r.name)).sort((a,b)=>b[1][S.metric]-a[1][S.metric]);
-      list=`<div class="stats">${st('WEOWORLD','gdp_g',`World growth ${IND.year}`)}${st('WEOWORLD','infl','World inflation')}${st('ADVEC','gdp_g','Advanced economies growth')}${st('OEMDC','gdp_g','Emerging economies growth')}</div>`+
+      list=`<div class="stats">${st('WEOWORLD','gdp_g',`World growth${(IND.metrics.find(m=>m.id==='gdp_g')||{}).year?' '+IND.metrics.find(m=>m.id==='gdp_g').year:''}`)}${st('WEOWORLD','infl','World inflation')}${st('ADVEC','gdp_g','Advanced economies growth')}${st('OEMDC','gdp_g','Emerging economies growth')}</div>`+
         `<table class="rank"><tbody>${rows.map(([iso,r],i)=>`<tr data-iso="${esc(iso)}"><td>${i+1}. ${esc(r.name)}</td><td>${esc(fmtV(S.metric,r[S.metric]))}</td></tr>`).join('')}</tbody></table>`;
     }
   }
