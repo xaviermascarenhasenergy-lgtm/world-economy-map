@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-06T21:24:07Z",
+"updated": "2026-12-06T21:33:14Z",
 "source": "Wikidata (CC0); currency converted at open.er-api.com rates",
 "items": {
 "TSMC": {
@@ -177,19 +177,35 @@
 "wiki": "https://en.wikipedia.org/wiki/AMD"
 },
 "Broadcom": {
-"qid": "Q555925",
+"qid": "Q790060",
 "label": "Broadcom",
-"desc": "A subsidiary of Broadcom Inc.",
-"mcap": {
-"v": 1874000000000.0,
+"desc": "American semiconductor company",
+"revenue": {
+"v": 63887000000.0,
 "cur": "USD",
-"usd": 1874000000000,
+"usd": 63887000000,
+"year": 2025
+},
+"netIncome": {
+"v": 23126000000.0,
+"cur": "USD",
+"usd": 23126000000,
+"year": 2025
+},
+"mcap": {
+"v": 1453000000000.0,
+"cur": "USD",
+"usd": 1453000000000,
 "year": 2026
+},
+"employees": {
+"v": 20000,
+"year": 2023
 },
 "ticker": "AVGO",
 "exchange": "Nasdaq",
 "website": "https://www.broadcom.com/",
-"wiki": "https://en.wikipedia.org/wiki/Broadcom_Corporation"
+"wiki": "https://en.wikipedia.org/wiki/Broadcom"
 },
 "Qualcomm": {
 "qid": "Q544847",
@@ -321,16 +337,27 @@
 "website": "https://www.infineon.com/",
 "wiki": "https://en.wikipedia.org/wiki/Infineon_Technologies"
 },
-"Arm": {
-"qid": "Q9219",
-"label": "United States Military Academy",
-"desc": "federal service academy in West Point, New York, United States",
-"employees": {
-"v": 1918,
-"year": 2020
+"SMIC": {
+"qid": "Q648533",
+"label": "Semiconductor Manufacturing International Corporation",
+"desc": "Chinese state-owned semiconductor manufacturer",
+"ticker": "SMI",
+"exchange": "New York Stock Exchange",
+"website": "https://www.smics.com/",
+"wiki": "https://en.wikipedia.org/wiki/Semiconductor_Manufacturing_International_Corporation"
 },
-"website": "https://www.westpoint.edu",
-"wiki": "https://en.wikipedia.org/wiki/United_States_Military_Academy"
+"Arm": {
+"qid": "Q296782",
+"label": "Arm Holdings",
+"desc": "British multinational semiconductor and software design company",
+"employees": {
+"v": 3294,
+"year": 2015
+},
+"ticker": "ARM",
+"exchange": "Nasdaq",
+"website": "https://www.arm.com/",
+"wiki": "https://en.wikipedia.org/wiki/Arm_Holdings"
 },
 "Texas Instruments": {
 "qid": "Q193412",
@@ -442,13 +469,6 @@
 },
 "website": "https://deepmind.google/",
 "wiki": "https://en.wikipedia.org/wiki/Google_DeepMind"
-},
-"xAI": {
-"qid": "Q120599684",
-"label": "SpaceX Super Intelligence",
-"desc": "American artificial intelligence and social media division of SpaceX",
-"website": "https://x.ai",
-"wiki": "https://en.wikipedia.org/wiki/SpaceXAI"
 },
 "Mistral AI": {
 "qid": "Q119718658",
@@ -890,11 +910,13 @@
 "wiki": "https://en.wikipedia.org/wiki/Foxconn"
 },
 "Dell": {
-"qid": "Q2075464",
-"label": "Dell Publishing",
-"desc": "American publisher of books, magazines and comic books",
-"website": "http://bantam-dell.atrandom.com/",
-"wiki": "https://en.wikipedia.org/wiki/Dell_Publishing"
+"qid": "Q27500963",
+"label": "Dell Technologies",
+"desc": "American multinational technology company",
+"ticker": "DELL",
+"exchange": "New York Stock Exchange",
+"website": "http://www.delltechnologies.com/",
+"wiki": "https://en.wikipedia.org/wiki/Dell_Technologies"
 },
 "HP Inc.": {
 "qid": "Q21404084",
@@ -1108,12 +1130,6 @@
 "cur": "SAR",
 "usd": 93389333333,
 "year": 2025
-},
-"mcap": {
-"v": 24580000000000.0,
-"cur": "USD",
-"usd": 24580000000000,
-"year": 2020
 },
 "employees": {
 "v": 79000,
@@ -2109,27 +2125,29 @@
 "wiki": "https://en.wikipedia.org/wiki/BAE_Systems"
 },
 "Airbus": {
-"qid": "Q67",
-"label": "Airbus Commercial Aircraft",
-"desc": "European aircraft manufacturer, subsidiary of Airbus SE",
+"qid": "Q2311",
+"label": "Airbus",
+"desc": "pan-European aerospace and defence group",
 "revenue": {
-"v": 11050000000.0,
-"cur": "USD",
-"usd": 11050000000,
-"year": 2019
+"v": 73420000000.0,
+"cur": "EUR",
+"usd": 79471689699,
+"year": 2025
 },
 "netIncome": {
-"v": 2873000000.0,
-"cur": null,
-"usd": null,
-"year": 2017
+"v": 5221000000.0,
+"cur": "EUR",
+"usd": 5651344210,
+"year": 2025
 },
 "employees": {
-"v": 80895,
-"year": 2019
+"v": 156921,
+"year": 2024
 },
-"website": "https://www.airbus.com/en/products-services/commercial-aircraft",
-"wiki": "https://en.wikipedia.org/wiki/Airbus_Commercial_Aircraft"
+"ticker": "AIR",
+"exchange": "Euronext Paris",
+"website": "https://airbus.com",
+"wiki": "https://en.wikipedia.org/wiki/Airbus"
 },
 "Thales": {
 "qid": "Q1161666",
@@ -2276,6 +2294,29 @@
 "exchange": "Nasdaq",
 "website": "https://www.elbitsystems.com/",
 "wiki": "https://en.wikipedia.org/wiki/Elbit_Systems"
+},
+"Rafael": {
+"qid": "Q154610",
+"label": "Rafael Advanced Defense Systems",
+"desc": "Israeli defense technology company",
+"revenue": {
+"v": 3075000000.0,
+"cur": "USD",
+"usd": 3075000000,
+"year": 2021
+},
+"netIncome": {
+"v": 588000000.0,
+"cur": "ILS",
+"usd": 179063407,
+"year": 2023
+},
+"employees": {
+"v": 8000,
+"year": 2022
+},
+"website": "https://www.rafael.co.il/",
+"wiki": "https://en.wikipedia.org/wiki/Rafael_Advanced_Defense_Systems"
 },
 "Hanwha Aerospace": {
 "qid": "Q563107",
@@ -2467,6 +2508,31 @@
 "website": "https://www.glencore.com/",
 "wiki": "https://en.wikipedia.org/wiki/Glencore"
 },
+"CATL": {
+"qid": "Q18653563",
+"label": "Contemporary Amperex Technology Co. Limited",
+"desc": "Chinese battery company",
+"revenue": {
+"v": 566000000000.0,
+"cur": "USD",
+"usd": 566000000000,
+"year": 2023
+},
+"netIncome": {
+"v": 62000000000.0,
+"cur": "USD",
+"usd": 62000000000,
+"year": 2023
+},
+"employees": {
+"v": 83601,
+"year": 2021
+},
+"ticker": "300750",
+"exchange": "Shenzhen Stock Exchange",
+"website": "https://www.catl.com",
+"wiki": "https://en.wikipedia.org/wiki/CATL"
+},
 "Toyota": {
 "qid": "Q53268",
 "label": "Toyota",
@@ -2499,9 +2565,9 @@
 "wiki": "https://en.wikipedia.org/wiki/Toyota"
 },
 "Volkswagen": {
-"qid": "Q246",
-"label": "Volkswagen",
-"desc": "German automotive brand; manufacturing subsidiary of Volkswagen Group",
+"qid": "Q156578",
+"label": "Volkswagen Group",
+"desc": "German automotive manufacturing conglomerate",
 "revenue": {
 "v": 321913000000.0,
 "cur": "EUR",
@@ -2514,8 +2580,20 @@
 "usd": 7473066544,
 "year": 2025
 },
-"website": "https://www.vw.com/en.html",
-"wiki": "https://en.wikipedia.org/wiki/Volkswagen"
+"mcap": {
+"v": 112800000000.0,
+"cur": "EUR",
+"usd": 122097610978,
+"year": 2021
+},
+"employees": {
+"v": 672800,
+"year": 2021
+},
+"ticker": "VOW",
+"exchange": "Frankfurt Stock Exchange",
+"website": "https://www.volkswagenag.com/",
+"wiki": "https://en.wikipedia.org/wiki/Volkswagen_Group"
 },
 "Tesla": {
 "qid": "Q478214",
@@ -2605,15 +2683,11 @@
 "wiki": "https://en.wikipedia.org/wiki/Maersk"
 },
 "MSC": {
-"qid": "Q349450",
-"label": "Meteorological Service of Canada",
-"desc": "division of Environment and Climate Change Canada, which primarily provides public meteorological information and weather forecasts and warnings of severe weather and other environmental hazards.",
-"employees": {
-"v": 1642,
-"year": 2024
-},
-"website": "https://meteo.gc.ca/",
-"wiki": "https://en.wikipedia.org/wiki/Meteorological_Service_of_Canada"
+"qid": "Q869570",
+"label": "Mediterranean Shipping Company",
+"desc": "a Swiss-Italian international shipping line",
+"website": "http://www.msc.com/",
+"wiki": "https://en.wikipedia.org/wiki/Mediterranean_Shipping_Company"
 },
 "CMA CGM": {
 "qid": "Q1023867",
@@ -2905,27 +2979,54 @@
 "wiki": "https://en.wikipedia.org/wiki/Cargill"
 },
 "ADM": {
-"qid": "Q358752",
-"label": "Administrador de Infraestructuras Ferroviarias",
-"desc": "operator of most of Spain's railway infrastructure",
+"qid": "Q632694",
+"label": "Archer Daniels Midland",
+"desc": "American global food processing and commodities trading corporation",
 "revenue": {
-"v": 2045000000.0,
-"cur": "EUR",
-"usd": 2213560412,
-"year": 2012
+"v": 101556000000.0,
+"cur": "USD",
+"usd": 101556000000,
+"year": 2022
 },
 "netIncome": {
-"v": 399700000.0,
-"cur": "EUR",
-"usd": 432645524,
-"year": 2010
+"v": 4340000000.0,
+"cur": "USD",
+"usd": 4340000000,
+"year": 2022
 },
 "employees": {
-"v": 11612,
-"year": 2025
+"v": 31600,
+"year": 2018
 },
-"website": "https://www.adif.es/",
-"wiki": "https://en.wikipedia.org/wiki/Administrador_de_Infraestructuras_Ferroviarias"
+"ticker": "ADM",
+"exchange": "New York Stock Exchange",
+"website": "https://adm.com/",
+"wiki": "https://en.wikipedia.org/wiki/Archer_Daniels_Midland"
+},
+"Bunge": {
+"qid": "Q1009458",
+"label": "Bunge Limited",
+"desc": "global agribusiness and food company",
+"revenue": {
+"v": 67232000000.0,
+"cur": "USD",
+"usd": 67232000000,
+"year": 2022
+},
+"netIncome": {
+"v": 1610000000.0,
+"cur": "USD",
+"usd": 1610000000,
+"year": 2022
+},
+"employees": {
+"v": 22706,
+"year": 2021
+},
+"ticker": "BG",
+"exchange": "New York Stock Exchange",
+"website": "http://www.bunge.com/",
+"wiki": "https://en.wikipedia.org/wiki/Bunge_Global"
 },
 "Louis Dreyfus Company": {
 "qid": "Q833111",
@@ -3019,11 +3120,13 @@
 "wiki": "https://en.wikipedia.org/wiki/PepsiCo"
 },
 "JBS": {
-"qid": "Q6224030",
-"label": "John Burroughs School",
-"desc": "private secondary school in the St. Louis metropolitan area, Missouri, United States",
-"website": "http://www.jburroughs.org/",
-"wiki": "https://en.wikipedia.org/wiki/John_Burroughs_School"
+"qid": "Q1676554",
+"label": "JBS S.A.",
+"desc": "Brazilian meat company",
+"ticker": "JBSS3",
+"exchange": "São Paulo Stock Exchange",
+"website": "http://www.jbs.com.br",
+"wiki": "https://en.wikipedia.org/wiki/JBS_N.V."
 },
 "Tyson Foods": {
 "qid": "Q1325987",
@@ -3193,13 +3296,35 @@
 "wiki": "https://en.wikipedia.org/wiki/Schwarz_Group"
 },
 "Carrefour": {
-"qid": "Q217599",
-"label": "Carrefour",
-"desc": "French hypermarket brand of the Carrefour Group",
+"qid": "Q3117359",
+"label": "Carrefour Group",
+"desc": "French multinational retail and wholesaler",
+"revenue": {
+"v": 94132000000.0,
+"cur": "EUR",
+"usd": 101890889332,
+"year": 2023
+},
+"netIncome": {
+"v": 1659000000.0,
+"cur": "EUR",
+"usd": 1795744119,
+"year": 2023
+},
+"mcap": {
+"v": 10203000000.0,
+"cur": "EUR",
+"usd": 11043988695,
+"year": 2018
+},
+"employees": {
+"v": 500001,
+"year": 2021
+},
 "ticker": "CA",
-"exchange": "Euronext Paris",
-"website": "https://www.carrefour.com",
-"wiki": "https://en.wikipedia.org/wiki/Carrefour"
+"exchange": "Euronext",
+"website": "https://www.carrefour.com/en/group",
+"wiki": "https://en.wikipedia.org/wiki/Groupe_Carrefour"
 },
 "State Grid": {
 "qid": "Q209078",
