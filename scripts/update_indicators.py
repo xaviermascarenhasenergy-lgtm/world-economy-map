@@ -10,7 +10,7 @@ Each value keeps its year so the page can say how fresh it is.
 import csv, io, json, sys, time, urllib.request
 from datetime import datetime, timezone
 
-UA = {"User-Agent": "Mozilla/5.0 (compatible; world-economy-map/1.0)"}
+UA = {"User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36", "Accept": "application/json, text/csv, */*", "Accept-Language": "en-US,en;q=0.9"}
 IMF = "https://www.imf.org/external/datamapper/api/v1/"
 IMF_METRICS = [
     ("gdp_g", "NGDP_RPCH", "Real GDP growth", "%"),
@@ -61,6 +61,38 @@ def main(out="data/indicators.json"):
     if metrics:
         sources.append({"name": "IMF World Economic Outlook (DataMapper)", "url": "https://www.imf.org/external/datamapper"})
 
+    # World Bank fallback for any IMF metric that failed (latest year with data)
+    WB = {"gdp_g": ("NY.GDP.MKTP.KD.ZG", "Real GDP growth", "%"), "infl": ("FP.CPI.TOTL.ZG", "Inflation", "%"),
+          "unemp": ("SL.UEM.TOTL.ZS", "Unemployment", "%"), "debt": ("GC.DOD.TOTL.GD.ZS", "Central government debt", "% of GDP"),
+          "ca": ("BN.CAB.XOKA.GD.ZS", "Current account", "% of GDP"), "gdp_usd": ("NY.GDP.MKTP.CD", "GDP", "US$ bn")}
+    have = {m["id"] for m in metrics}
+    for key, (code, label, unit) in WB.items():
+        if key in have:
+            continue
+        try:
+            d = json.loads(get(f"https://api.worldbank.org/v2/country/all/indicator/{code}?format=json&mrnev=1&per_page=400"))
+            years = []
+            for r in d[1] or []:
+                c, v = r.get("countryiso3code"), r.get("value")
+                if not c or v is None:
+                    continue
+                if key == "gdp_usd":
+                    v = v / 1e9
+                if c == "WLD":
+                    world.setdefault("WEOWORLD", {"name": "World"})[key] = round(v, 2)
+                elif c in iso.values():
+                    row = countries.setdefault(c, {"name": r["country"]["value"]})
+                    row[key] = round(v, 2); row[key + "_year"] = int(r["date"]); years.append(int(r["date"]))
+            if years:
+                metrics.append(dict(id=key, label=label, unit=unit, year=max(set(years), key=years.count), source="World Bank WDI"))
+        except Exception as e:
+            print("worldbank", code, e, file=sys.stderr)
+        time.sleep(0.5)
+    if any(m["source"] == "World Bank WDI" for m in metrics):
+        sources.append({"name": "World Bank World Development Indicators", "url": "https://data.worldbank.org"})
+    order = [k for k, *_ in IMF_METRICS]
+    metrics.sort(key=lambda m: order.index(m["id"]) if m["id"] in order else 99)
+
     try:
         d = json.loads(get("https://api.worldbank.org/v2/country/all/indicator/NE.TRD.GNFS.ZS?format=json&mrnev=1&per_page=400"))
         n = 0
@@ -70,7 +102,8 @@ def main(out="data/indicators.json"):
                 countries[c]["trade"] = round(r["value"], 1); countries[c]["trade_year"] = int(r["date"]); n += 1
         if n:
             metrics.append(dict(id="trade", label="Trade openness", unit="% of GDP", year=None, source="World Bank WDI"))
-            sources.append({"name": "World Bank World Development Indicators", "url": "https://data.worldbank.org/indicator/NE.TRD.GNFS.ZS"})
+            if not any(x["name"].startswith("World Bank") for x in sources):
+                sources.append({"name": "World Bank World Development Indicators", "url": "https://data.worldbank.org"})
     except Exception as e:
         print("worldbank:", e, file=sys.stderr)
 
@@ -88,6 +121,7 @@ def main(out="data/indicators.json"):
                 break
         except Exception as e:
             print("bis:", url, e, file=sys.stderr)
+    print("bis rates:", len(rates), file=sys.stderr)
     if rates:
         for a2, (v, per) in sorted(rates.items(), key=lambda kv: kv[0] == "XM"):  # euro area last, so the ECB rate wins
             for c in (EURO if a2 == "XM" else [iso.get(a2)]):

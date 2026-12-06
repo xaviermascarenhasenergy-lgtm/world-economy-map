@@ -7,21 +7,25 @@ US dollars with today's exchange rate (open.er-api.com). Every figure keeps its 
 
 Matches are automatic. If one is wrong, pin the right item in QID below, e.g. "Shell": "Q154950".
 """
-import json, re, sys, time, urllib.parse, urllib.request
+import json, re, sys, time, urllib.error, urllib.parse, urllib.request
 from datetime import datetime, timezone
 
-UA = {"User-Agent": "world-economy-map/1.0 (https://github.com/; personal project)"}
+UA = {"User-Agent": "world-economy-map/1.0 (https://github.com/xaviermascarenhasenergy-lgtm/world-economy-map) python-urllib"}
 API = "https://www.wikidata.org/w/api.php?"
 QID = {}  # manual overrides: name -> Wikidata id
 BUSINESS_PROPS = ("P159", "P452", "P414", "P1128", "P2139", "P2226", "P1454")
 
 def get(url):
-    for i in range(4):
+    for i in range(6):
         try:
             with urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=40) as r:
                 return json.loads(r.read())
+        except urllib.error.HTTPError as e:
+            err = e
+            wait = int(e.headers.get("Retry-After") or 0) if e.code == 429 else 0
+            time.sleep(max(wait, 5 * (i + 1)))
         except Exception as e:
-            err = e; time.sleep(2 + 3 * i)
+            err = e; time.sleep(3 + 3 * i)
     raise err
 
 def companies():
@@ -67,8 +71,11 @@ def main(out="data/companies.json"):
     rows = companies()
     cand = {}
     for name, _ in rows:
-        cand[name] = [QID[name]] if name in QID else search(name)
-        time.sleep(0.2)
+        try:
+            cand[name] = [QID[name]] if name in QID else search(name)
+        except Exception as e:
+            print("search failed:", name, e, file=sys.stderr); cand[name] = []
+        time.sleep(1.0)
     ents = entities([q for ids in cand.values() for q in ids])
     chosen = {}
     for name, sector in rows:

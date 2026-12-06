@@ -26,6 +26,25 @@ FEEDS = {
     "Google News Business": "https://news.google.com/rss/headlines/section/topic/BUSINESS?hl=en-US&gl=US&ceid=US:en",
 }
 
+# Official sources: (url, place label, lat, lon, category). Every item is kept (newest few per feed),
+# placed at the institution unless the headline names another place.
+GOV_FEEDS = {
+    "Federal Reserve": ("https://www.federalreserve.gov/feeds/press_all.xml", "Washington, US (Fed)", 38.893, -77.046, "central-banks"),
+    "European Central Bank": ("https://www.ecb.europa.eu/rss/press.html", "Frankfurt, Germany (ECB)", 50.109, 8.703, "central-banks"),
+    "Bank of England": ("https://www.bankofengland.co.uk/rss/news", "London, UK (BoE)", 51.514, -0.088, "central-banks"),
+    "Bank of Japan": ("https://www.boj.or.jp/en/rss/whatsnew.xml", "Tokyo, Japan (BoJ)", 35.686, 139.772, "central-banks"),
+    "Reserve Bank of India": ("https://www.rbi.org.in/pressreleases_rss.xml", "Mumbai, India (RBI)", 18.932, 72.836, "central-banks"),
+    "IMF": ("https://www.imf.org/en/News/RSS?Language=ENG", "Washington, US (IMF)", 38.899, -77.044, "government"),
+    "WTO": ("https://www.wto.org/library/rss/latest_news_e.xml", "Geneva, Switzerland (WTO)", 46.224, 6.148, "trade"),
+    "US SEC": ("https://www.sec.gov/news/pressreleases.rss", "Washington, US (SEC)", 38.899, -77.009, "regulation"),
+    "US Treasury": ("https://home.treasury.gov/news/press-releases/feed", "Washington, US (Treasury)", 38.898, -77.034, "government"),
+    "UK Treasury": ("https://www.gov.uk/search/news-and-communications.atom?organisations%5B%5D=hm-treasury", "London, UK (Treasury)", 51.502, -0.128, "government"),
+    "European Commission": ("https://ec.europa.eu/commission/presscorner/api/rss?language=en", "Brussels, Belgium (EU)", 50.844, 4.382, "government"),
+}
+FED_REGISTER = "https://www.federalregister.gov/api/v1/documents.json?per_page=15&order=newest&conditions%5Bsignificant%5D=1&conditions%5Btype%5D%5B%5D=RULE&conditions%5Btype%5D%5B%5D=PRORULE"
+GOV_PER_FEED = 4
+REG_WORDS = ("rule", "regulat", "directive", "law", "sanction", "ban", "guidance", "consultation", "fine", "enforcement", "licen")
+
 # Keyword -> weight. Matched on lower-cased title + summary.
 WEIGHTS = {
     "recession": 4, "gdp": 3, "inflation": 3, "interest rate": 3, "rate cut": 3, "rate hike": 3, "central bank": 3,
@@ -168,6 +187,34 @@ def main(out_path="data/news.json", hours=48, keep=60):
         except Exception as e:
             print(f"skip {name}: {e}", file=sys.stderr)
         time.sleep(0.5)
+    gov_rows = []
+    for name, (url, label, lat, lon, cat) in GOV_FEEDS.items():
+        try:
+            got = [g for g in parse(fetch(url), name) if not g["dt"] or now - g["dt"] <= timedelta(days=7)]
+            got.sort(key=lambda g: g["dt"] or now, reverse=True)
+            for g in got[:GOV_PER_FEED]:
+                blob = (g["title"] + " " + g["summary"]).lower()
+                c = "regulation" if cat != "central-banks" and any(w in blob for w in REG_WORDS) else cat
+                place = geotag(g["title"], "") if cat in ("government", "trade") else None
+                g.update(place=place or (label, lat, lon), cat=c, score=score(g, now) if score(g, now) > 0 else 2, tok=tokens(g["title"]))
+                gov_rows.append(g)
+            ok.append(name)
+        except Exception as e:
+            print(f"skip {name}: {e}", file=sys.stderr)
+        time.sleep(0.5)
+    try:
+        req = urllib.request.Request(FED_REGISTER, headers={"User-Agent": UA})
+        with urllib.request.urlopen(req, timeout=20) as r:
+            fr = json.loads(r.read())
+        for d in (fr.get("results") or [])[:6]:
+            agencies = ", ".join(a.get("name", "") for a in d.get("agencies", []) if a.get("name"))[:80]
+            dt = datetime.fromisoformat(d["publication_date"]).replace(tzinfo=timezone.utc)
+            gov_rows.append(dict(title=d["title"], url=d.get("html_url", ""), summary=(f"{d.get('type','')}: " + (d.get("abstract") or agencies or ""))[:300],
+                                 dt=dt, source="US Federal Register", place=("Washington, US (Federal Register)", 38.894, -77.019), cat="regulation", score=4, tok=tokens(d["title"])))
+        ok.append("US Federal Register")
+    except Exception as e:
+        print(f"skip Federal Register: {e}", file=sys.stderr)
+
     seen, rows = set(), []
     for it in items:
         key = re.sub(r"\W+", "", it["title"].lower())[:80]
@@ -185,23 +232,24 @@ def main(out_path="data/news.json", hours=48, keep=60):
         others = {b["source"] for b in rows if b is not a and b["source"] != a["source"] and len(a["tok"] & b["tok"]) >= 3}
         a["score"] += 2 * len(others)
     rows.sort(key=lambda r: r["score"], reverse=True)
-    rows = rows[:keep]
+    rows = rows[:keep] + gov_rows
     if not rows:
         print("no stories found; keeping the existing file", file=sys.stderr)
         return
-    hi = rows[min(len(rows) - 1, 9)]["score"]; mid = rows[min(len(rows) - 1, 29)]["score"]
+    ranked = sorted((r["score"] for r in rows), reverse=True)
+    hi = ranked[min(len(ranked) - 1, 9)]; mid = ranked[min(len(ranked) - 1, 29)]
     jitter = {}
     out_items = []
     for i, r in enumerate(rows):
         label, lat, lon = r["place"]
         n = jitter.get(label, 0); jitter[label] = n + 1
         lat += 0.35 * (n % 3) * (1 if n % 2 else -1); lon += 0.35 * (n // 3)  # spread stacked pins
-        cat = next((c for c, kws in CATS if any(k in (r["title"] + " " + r["summary"]).lower() for k in kws)), "macro")
+        cat = r.get("cat") or next((c for c, kws in CATS if any(k in (r["title"] + " " + r["summary"]).lower() for k in kws)), "macro")
         out_items.append(dict(id=i, title=r["title"], summary=r["summary"], place=label, lat=round(lat, 3), lon=round(lon, 3),
                               cat=cat, imp=3 if r["score"] >= hi else 2 if r["score"] >= mid else 1,
                               date=r["dt"].date().isoformat() if r["dt"] else now.date().isoformat(), source=r["source"], url=r["url"]))
     data = dict(updated=now.strftime("%Y-%m-%dT%H:%M:%SZ"), mode="live",
-                note=f"Auto-updated from {len(ok)} free RSS feeds and placed by keyword matching, so some pins land on a capital rather than the exact spot.",
+                note=f"Auto-updated from {len(ok)} free news and official feeds and placed by keyword matching, so some pins land on a capital rather than the exact spot.",
                 items=out_items)
     with open(out_path, "w", encoding="utf-8") as f:
         json.dump(data, f, ensure_ascii=False, indent=0)

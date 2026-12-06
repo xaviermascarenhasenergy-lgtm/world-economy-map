@@ -14,7 +14,10 @@ jobs:
         with:
           python-version: "3.12"
       - run: python scripts/update_indicators.py data/indicators.json
+        continue-on-error: true
       - run: python scripts/update_companies.py data/companies.json
+        continue-on-error: true
+      - run: git add -N data/indicators.json data/companies.json 2>/dev/null; ls -la data
       - name: Commit if changed
         run: |
           git config user.name "news-bot"
