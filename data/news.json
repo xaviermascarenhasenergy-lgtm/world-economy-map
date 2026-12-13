@@ -1,38 +1,38 @@
 {
-"updated": "2026-12-12T18:30:52Z",
+"updated": "2026-12-13T09:10:00Z",
 "mode": "live",
-"note": "Auto-updated from 23 free news and official feeds and placed by keyword matching, so some pins land on a capital rather than the exact spot.",
+"note": "Auto-updated from 22 free news and official feeds and placed by keyword matching, so some pins land on a capital rather than the exact spot.",
 "items": [
 {
 "id": 0,
-"title": "Hong Kong stocks slide as turmoil in US equities underscores AI financing jitters",
-"summary": "Hong Kong stocks fell to a two-week low on Friday, taking cues from a sell-off in the US market, as doubts over the sustainability of AI infrastructure buildouts intensified and expectations grew that the US Federal Reserve would continue raising interest rates to curb inflation. The Hang Seng Index",
-"place": "Hong Kong",
-"lat": 22.32,
-"lon": 114.17,
+"title": "Stock Market News, Dec. 11, 2026: Nasdaq Rises, but Stocks Finish Lower for the Week - WSJ",
+"summary": "Stock Market News, Dec. 11, 2026: Nasdaq Rises, but Stocks Finish Lower for the Week WSJ Wall Street wraps up turbulent week as interest rates and AI nerves roil markets CNN Markets News, Dec. 11, 2026: S&P 500, Nasdaq Rise as Nvidia and Broadcom Lead Chip Stock Rebound; Airline Shares Soar as Oil P",
+"place": "New York, US",
+"lat": 40.71,
+"lon": -74.01,
 "cat": "central-banks",
 "imp": 3,
 "date": "2026-12-11",
-"source": "SCMP Economy",
-"url": "https://www.scmp.com/business/china-business/article/3377666/hong-kong-stocks-slide-turmoil-us-equities-underscores-ai-financing-jitters"
+"source": "Google News Business",
+"url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOZkhXS29LTlB3Vm9teWxGZFhFOTAzc1g1LTUxaURST01OUXdnNGNlRllvVDl2cWV5WE5reWJHY1U1UDhoRzAtMmxVdDZEZ2tyT0pwWk9SNUZmeE9KQ3ljWjUybVlGTjBHMFlQQVZZSTdYZml2VnlwOEpvQkFxdEVFYkFlOEl5Tzg?oc=5"
 },
 {
 "id": 1,
-"title": "This Is More Than An AI Sell-Off - Forbes",
-"summary": "This Is More Than An AI Sell-Off Forbes Fed rate hike lands at the worst possible moment for the anxious AI trade Yahoo Finance The Stock Market Might Not See a Santa Rally This Year Barron's COMMENTARY: AI is forcing the Fed to break things Reuters Did the Fed just go too far in hiking rates? Crack",
+"title": "A stock selloff is ‘a feature, not a bug’ of rate hikes as the Fed needs to create negative wealth effects. Cuts may come next year after overdoing it - Yahoo Finance",
+"summary": "A stock selloff is ‘a feature, not a bug’ of rate hikes as the Fed needs to create negative wealth effects. Cuts may come next year after overdoing it Yahoo Finance See more headlines & perspectives on Google News",
 "place": "Washington, US",
 "lat": 38.89,
 "lon": -77.04,
 "cat": "central-banks",
 "imp": 3,
-"date": "2026-12-11",
+"date": "2026-12-12",
 "source": "Google News Business",
-"url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOUEIzcXF2N01JOFVxRVN1a0FxZmhnRUY3dFVIQ3JGZXpVM1h6OXdLZHVaUEdOUXFFVnlvMzFHY1FCa3diNWw0QkxNNFZsZlE1MnpfcFcyLUxZNlE1LTNHMG9fT2VaakNJaWRIRzRYNkVvQkFZZ3NURXh1VnlHczlvNHdZOGp0S25oTjE2bzdYMWI3QQ?oc=5"
+"url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPclVGUXRyRHVmUG1acWgzVWFrZ0RvSEpHU3hhLWdzbkxDZEFobkRJalZZRlFnWmVQX0prSVVYUzVUaWxkZ1BBeXJ0NHJ2NWJqLUhlcFZYaTQ5YmtrZkJUVjBhcGQwY090Vi1adEswWDFyRVhIVVh3bGszVWNJOW9xa1VrT0NDWTVFSkVXbUptZGdncmtRX2dqdEhR?oc=5"
 },
 {
 "id": 2,
 "title": "5 Questions About The Economy & The Fed - A Wealth of Common Sense",
-"summary": "5 Questions About The Economy & The Fed A Wealth of Common Sense Do High Interest Rates Actually Bring Down Prices? The New York Times Fed's Waller: FOMC locked in hawkish signal for January hike, matching a half-point move Yahoo Finance Waller Outlines Support for More Fed Rate Hikes WSJ Charting t",
+"summary": "5 Questions About The Economy & The Fed A Wealth of Common Sense FOMC Summary of Economic Projections, December 2026 Federal Reserve Bank of St. Louis Fed's rate hike just made your holiday shopping more expensive Yahoo Finance Charting the Global Economy: Fed Signals More Rate Hikes in 2027 Bloombe",
 "place": "Washington, US",
 "lat": 39.24,
 "lon": -77.04,
@@ -44,32 +44,6 @@
 },
 {
 "id": 3,
-"title": "Tech sell-off hits global stocks and oil plunges to multi-month lows - CNBC",
-"summary": "Tech sell-off hits global stocks and oil plunges to multi-month lows CNBC The Federal Reserve Just Crushed the Stock Market. Here's Why I'm Not Worried About 2027 Yahoo Finance U.S. Stocks Tumble on Fears Fed Might Break Bull Market WSJ Jim Cramer explains what drove Thursday’s sell-off — and why he",
-"place": "Washington, US",
-"lat": 38.19,
-"lon": -77.04,
-"cat": "central-banks",
-"imp": 3,
-"date": "2026-12-11",
-"source": "Google News Business",
-"url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1Yc3hYampWUnNyYW9NQzBkS003aUpMZndiWW1wT1prVmV2ZUxfVlNQYzhoY3hySFFIRndvWkNQMlllWF9jMTNndWNQektLdU1LSnVkUkxqdjVGai1ob3BSU2dqRnlzd3RRbGE5Ui1qVjJuVnVSUnBjakZ30gF_QVVfeXFMTVdvWXFXQjgyOXdzNWd3Z2dVR3JsREs2c0trcS0yNjBLZXQ2WmU3WWVsc19QVFdVN1EwcFlKZHRxVUY2cFFjYnBqQ2RJS3J6ZGV5TGtjbXFScURSeFA3MTNnMm9ESnJaUWNoU2tiM0JZUTNBdGtRT1lKcEpBdno3RQ?oc=5"
-},
-{
-"id": 4,
-"title": "Sharp decline in China's oil consumption cements last year as demand peak, think tank says - Reuters",
-"summary": "Sharp decline in China's oil consumption cements last year as demand peak, think tank says Reuters Sinopec: China’s oil demand to post record decline in 2026 Oil & Gas Journal China Is Past Peak Oil Demand, Top Refiner Sinopec Says Crude Oil Prices Today | OilPrice.com Sinopec Sees Record Drop in Ch",
-"place": "China",
-"lat": 39.9,
-"lon": 116.4,
-"cat": "energy",
-"imp": 3,
-"date": "2026-12-11",
-"source": "Google News Business",
-"url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNekVhdGE1dnNkeUNRVi1FR2dKUHJYR3h6eExENXAtaWJHV2lJLWl2dnJkbWt4Nm5Gd0dkWURZT0VRR0lVTWNVSDY2MlYwQmxUNXdFOWN4ei1XWGJKNVdRUkJSQ3RUSjlKWEhBbUFjMFFyMVFLQXpNT00yX0Jra096TTl4WVdCYVoyaWRaLXlCUEhnZnVrem00RWp4MUtYd0hvSmp4MnpoaF9pUG05RTNUcHVJWk1rVVlzQk4xLVhQV210RWFMTlFQQg?oc=5"
-},
-{
-"id": 5,
 "title": "Iran’s Oil Trade Faces a Fresh Wave of U.S. Sanctions",
 "summary": "1. Iran’s Crude Export Network Comes Under Fresh US Attack - The US Treasury Department has tightened sanctions on Iranian crude oil exports, targeting an alleged network of shipping facilitators as part of Operation ‘Economic Outcast’. - This week’s sanctions involved 11 people and 21 companies lin",
 "place": "United States",
@@ -82,38 +56,25 @@
 "url": "https://oilprice.com/Energy/Crude-Oil/Irans-Oil-Trade-Faces-a-Fresh-Wave-of-US-Sanctions.html"
 },
 {
-"id": 6,
-"title": "Huang testimony angers US lawmakers despite vow to overhaul Nvidia's chip sales",
-"summary": "Huang's remarks to US lawmakers come just days after he admitted that the firm's AI chips were smuggled into China, fuelling concerns over national security.",
+"id": 4,
+"title": "This Is More Than An AI Sell-Off - Forbes",
+"summary": "This Is More Than An AI Sell-Off Forbes Fed rate hike lands at the worst possible moment for the anxious AI trade Yahoo Finance The AI boom's debt bonanza is drying up amid Fed rate hikes, raising fears of a credit bust and contagion Fortune The Disappearing Fed Put and the AI Financing Squeeze | Ma",
 "place": "United States",
 "lat": 39.25,
 "lon": -77.04,
-"cat": "policy",
+"cat": "central-banks",
 "imp": 3,
 "date": "2026-12-11",
-"source": "BBC Business",
-"url": "https://www.bbc.co.uk/news/articles/cmglr31p7w87o?at_medium=RSS&at_campaign=rss"
+"source": "Google News Business",
+"url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOUEIzcXF2N01JOFVxRVN1a0FxZmhnRUY3dFVIQ3JGZXpVM1h6OXdLZHVaUEdOUXFFVnlvMzFHY1FCa3diNWw0QkxNNFZsZlE1MnpfcFcyLUxZNlE1LTNHMG9fT2VaakNJaWRIRzRYNkVvQkFZZ3NURXh1VnlHczlvNHdZOGp0S25oTjE2bzdYMWI3QQ?oc=5"
 },
 {
-"id": 7,
-"title": "China Is Past Peak Oil Demand, Top Refiner Sinopec Says",
-"summary": "An accelerated shift toward electric vehicles amid the spike in oil prices in the Iran war means China likely saw peak oil demand last year, according to the think tank of the biggest Chinese and Asian refiner by capacity, Sinopec. “Last year, we still thought China's oil consumption would peak in 2",
-"place": "China",
-"lat": 40.25,
-"lon": 116.4,
-"cat": "energy",
-"imp": 3,
-"date": "2026-12-11",
-"source": "OilPrice",
-"url": "https://oilprice.com/Latest-Energy-News/World-News/China-Is-Past-Peak-Oil-Demand-Top-Refiner-Sinopec-Says.html"
-},
-{
-"id": 8,
+"id": 5,
 "title": "Natalie Harp emailed Fed board demanding it bend to Trump. One director’s response was brutal - The Independent",
-"summary": "Natalie Harp emailed Fed board demanding it bend to Trump. One director’s response was brutal The Independent Trump blames the Federal Reserve for stocks slumping. Is he right? CBS News Fed governor on Trump’s email: ‘I read it and deleted it’ The Hill Trump says Fed Chairman Warsh ‘doesn’t want to ",
+"summary": "Natalie Harp emailed Fed board demanding it bend to Trump. One director’s response was brutal The Independent Trump blames the Federal Reserve for stocks slumping. Is he right? CBS News Fed’s Waller on Trump’s Rate-Cut Email: I Deleted It WSJ Fed governor on Trump’s email: ‘I read it and deleted it’",
 "place": "Washington, US",
-"lat": 38.89,
-"lon": -76.69,
+"lat": 38.19,
+"lon": -77.04,
 "cat": "central-banks",
 "imp": 3,
 "date": "2026-12-12",
@@ -121,7 +82,20 @@
 "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPMEdRYWoxS3h2eWlRSWtIWG5zOHlMS1huX091M1p1ckxTc0hMUmpScGkxQklsWHdYc0JuQ04xV0JrVVhKcFpQR01JdVdfbkJHQmhVVlR4cU1PZG5fTlgzWEpvZjVIalB6TzNEbXI5UDJUQUltbHYtdnNuQU9sUW1Eem80SzR4Ql9yRFVEZDlsSFIwRlZnaEMxYkJ5dG5KMVFwQ20zRUdWOHhtNVU3NER2eXVmSQ?oc=5"
 },
 {
-"id": 9,
+"id": 6,
+"title": "China unemployment: A top student applies for 500 jobs but lands none - BBC",
+"summary": "China unemployment: A top student applies for 500 jobs but lands none BBC CX Daily: In China, Even Ph.D.s Are Having Trouble Landing Jobs Smartkarma China Popcast: Returnee grads, AI automation and China's new workplace CGTN China expands job opportunities for 2027 graduates China Daily Global Editi",
+"place": "China",
+"lat": 39.9,
+"lon": 116.4,
+"cat": "shipping",
+"imp": 3,
+"date": "2026-12-12",
+"source": "Google News Business",
+"url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1EbjdKVXlYaXh2TjVleWd0b3R3UHdVWGQwbVl3WWZnVm9uZTkySFZGN1gtUnFJalhDc0FBV2VPV0pBeDl2Y21ma0NtSUxWWnc4c0NNVlAzeDlFU0E?oc=5"
+},
+{
+"id": 7,
 "title": "PM Modi eyes key trade deals in global trip as US talks drag on",
 "summary": "PM Modi pursues trade agreements with Canada and Europe as India seeks partnerships amid uncertainty over ties with the United States. He is expected to secure a Canada deal before the G20 summit, then visit Belgium for European Union talks. The proposed EU agreement would remove tariffs on Indian e",
 "place": "United States",
@@ -134,59 +108,59 @@
 "url": "https://economictimes.indiatimes.com/news/economy/foreign-trade/pm-modi-eyes-key-trade-deals-in-global-trip-as-us-talks-drag-on/articleshow/136676718.cms"
 },
 {
-"id": 10,
-"title": "Stock Market News Dec. 11, 2026: Nasdaq bounces 1% as major indexes clinch another weekly loss - MarketWatch",
-"summary": "Stock Market News Dec. 11, 2026: Nasdaq bounces 1% as major indexes clinch another weekly loss MarketWatch Nasdaq jumps 1% Friday as tech stocks rally, but index notches losing week CNBC Wall Street wraps up turbulent week as interest rates and AI nerves roil markets CNN Stocks Stabilize After Big D",
-"place": "New York, US",
-"lat": 40.71,
-"lon": -74.01,
-"cat": "central-banks",
-"imp": 2,
-"date": "2026-12-11",
-"source": "Google News Business",
-"url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOQUxvdlpjNzNqLVA4Q01yOGFIcGxCTmR1Y191d1o2cm9ua3lfOUItT3ZUTDRRUl9RUVgxUVhDNFRNc29pQzc1Nnp1MF9pbjdZNG95czhuNTd6Y3dlSFMtWTFlcUctZi0zZC1yMmVSYWtycWQtYXZJRDZxbHlEam5tNzBhbi1XdkxqTFVDWWxJeDI2ZE9HMVN5ZGN0cHFLY2xUYVVlcENXOXVDRVZkaGNsM3ZIMGc5d1NOSzhqeEVmVDZmWFZmS2hyVVNsanc?oc=5"
-},
-{
-"id": 11,
+"id": 8,
 "title": "U.S. Trade and Tech Pressure on Asia Could Be Mexico’s Opening",
 "summary": "New U.S. chip restrictions and tariffs are squeezing Southeast Asia over concerns about China. Mexico hopes to gain.",
 "place": "Mexico",
 "lat": 19.43,
 "lon": -99.13,
 "cat": "trade",
-"imp": 2,
+"imp": 3,
 "date": "2026-12-12",
 "source": "NYT Business",
 "url": "https://www.nytimes.com/2026/12/12/world/asia/nvidia-mexico-asia-trump-china.html"
 },
 {
-"id": 12,
-"title": "Nvidia unveils AI chip supply overhaul to stop China diversion",
-"summary": "Nvidia chief Jensen Huang pledged on Thursday to overhaul how the US chip giant supplies advanced AI systems to cloud providers, saying it would retain ownership of the equipment to prevent sensitive technology being diverted to China.",
+"id": 9,
+"title": "India and Britain Are in a Standoff Over Scotch. Here’s a Taste.",
+"summary": "There is a stubborn dispute over tariffs on the spirits in India, one of the world’s biggest whisky markets, despite its sweeping trade deal with Britain.",
+"place": "United Kingdom",
+"lat": 51.51,
+"lon": -0.13,
+"cat": "trade",
+"imp": 3,
+"date": "2026-12-11",
+"source": "NYT Business",
+"url": "https://www.nytimes.com/2026/12/11/world/asia/india-britain-tariffs-scotch-whisky.html"
+},
+{
+"id": 10,
+"title": "China Is Past Peak Oil Demand, Top Refiner Sinopec Says",
+"summary": "An accelerated shift toward electric vehicles amid the spike in oil prices in the Iran war means China likely saw peak oil demand last year, according to the think tank of the biggest Chinese and Asian refiner by capacity, Sinopec. “Last year, we still thought China's oil consumption would peak in 2",
 "place": "China",
-"lat": 39.2,
+"lat": 40.25,
 "lon": 116.4,
-"cat": "macro",
-"imp": 2,
-"date": "2026-12-10",
-"source": "France 24 Business",
-"url": "https://www.france24.com/en/tv-shows/a-propos/20261210-nvidia-unveils-ai-chip-supply-overhaul-to-stop-china-diversion"
+"cat": "energy",
+"imp": 3,
+"date": "2026-12-11",
+"source": "OilPrice",
+"url": "https://oilprice.com/Latest-Energy-News/World-News/China-Is-Past-Peak-Oil-Demand-Top-Refiner-Sinopec-Says.html"
 },
 {
-"id": 13,
-"title": "Israel's economy poised for post-Netanyahu era",
-"summary": "Israel's economy is set for a fresh chapter, as new Prime Minister Gadi Eisenkot puts an end to Benjamin Netanyahu's years in power. GDP growth has proved resilient, although Eisenkot has warned the country's growing diplomatic isolation could hamper its economy. Also in the show: Nvidia CEO Jensen ",
-"place": "Israel",
-"lat": 32.08,
-"lon": 34.78,
-"cat": "policy",
+"id": 11,
+"title": "UK seeks Trump backing for major debt deal for poorer countries",
+"summary": "Exclusive: Treasury officials visit Washington to discuss proposals Gordon Brown is helping to develop for Britain’s G20 presidency next year Senior Treasury officials travelled to Washington DC this week in an attempt to persuade Donald Trump’s administration to sign up to a major debt deal for poo",
+"place": "United Kingdom",
+"lat": 51.86,
+"lon": -0.13,
+"cat": "deals",
 "imp": 2,
-"date": "2026-12-10",
-"source": "France 24 Business",
-"url": "https://www.france24.com/en/israel-s-economy-poised-for-post-netanyahu-era"
+"date": "2026-12-12",
+"source": "The Guardian Business",
+"url": "https://www.theguardian.com/world/2026/dec/12/uk-seeks-trump-backing-for-major-debt-deal-for-poorer-countries"
 },
 {
-"id": 14,
+"id": 12,
 "title": "Britons keep gambling over their mortgages. They need help to get better odds | Phillip Inman",
 "summary": "Only joint action from the government and Bank of England can ease the squeeze of variable rate finance Britain has a gambling problem. And, as a nation of gamblers, we are running out of time and money with every throw of the dice. Across parts of the economy – from fixed energy tariffs to home loa",
 "place": "London, UK",
@@ -199,43 +173,69 @@
 "url": "https://www.theguardian.com/business/2026/dec/12/britons-mortgage-interest-rates-government-bank-of-england"
 },
 {
-"id": 15,
-"title": "India and Britain Are in a Standoff Over Scotch. Here’s a Taste.",
-"summary": "There is a stubborn dispute over tariffs on the spirits in India, one of the world’s biggest whisky markets, despite its sweeping trade deal with Britain.",
-"place": "United Kingdom",
-"lat": 51.51,
-"lon": -0.13,
+"id": 13,
+"title": "India-Canada trade deal: 70 billion Canadian dollars only our first benchmark, says Piyush Goyal",
+"summary": "India and Canada concluded CEPA negotiations, with Piyush Goyal predicting bilateral trade would exceed 70 billion Canadian dollars by 2030. Goyal said the agreement would improve Canada's potash access and support cooperation in space, aerospace, aeronautics and defence. He noted India had launched",
+"place": "Canada",
+"lat": 45.42,
+"lon": -75.7,
 "cat": "trade",
 "imp": 2,
-"date": "2026-12-11",
-"source": "NYT Business",
-"url": "https://www.nytimes.com/2026/12/11/world/asia/india-britain-tariffs-scotch-whisky.html"
+"date": "2026-12-13",
+"source": "Economic Times",
+"url": "https://economictimes.indiatimes.com/news/economy/foreign-trade/india-canada-trade-deal-70-billion-canadian-dollars-only-our-first-benchmark-says-piyush-goyal/articleshow/136692525.cms"
+},
+{
+"id": 14,
+"title": "India-Canada trade agreement highlights: Tariff cuts, $100 billion investment plan and more",
+"summary": "India and Canada announced that negotiations on their trade pact had concluded on December 12, 2026. The pact is expected to be signed and implemented in 2027, after legal review of its negotiated text. Canada will remove tariffs on 97.77 per cent of tariff lines, covering nearly all trade value. Th",
+"place": "Canada",
+"lat": 45.77,
+"lon": -75.7,
+"cat": "trade",
+"imp": 2,
+"date": "2026-12-13",
+"source": "Economic Times",
+"url": "https://economictimes.indiatimes.com/news/economy/foreign-trade/india-canada-trade-agreement-highlights-tariff-cuts-100-billion-investment-plan-and-more/articleshow/136692481.cms"
+},
+{
+"id": 15,
+"title": "Alice 'Boss Huang' ran a Megaspeed-linked Chinese firm for months after her official departure. It didn't end well. - Reuters",
+"summary": "Alice 'Boss Huang' ran a Megaspeed-linked Chinese firm for months after her official departure. It didn't end well. Reuters Wedbush sends a blunt signal to Nvidia stock investors Yahoo Finance Singapore Megaspeed Denies Authorizing Chinese Executive to Divert Nvidia Chips to China WSJ Three Defendan",
+"place": "China",
+"lat": 39.2,
+"lon": 116.4,
+"cat": "energy",
+"imp": 2,
+"date": "2026-12-12",
+"source": "Google News Business",
+"url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOMll2MWJrRUU5RTdaSjVsdUdjdzJiZU0xSmhXTGNLamNYdTZEUDBtZ0gzd2M0TWhqczlULWhVdXEyLWFHMjJGUmYzbXhwSzk5LWcyTHR2SjBHYWpKVFhTUS1YUkFlTmsxZGJWeFF0ejVaSmRrTXI2STlHS1hOZjNvT0ZhaXo3cVJRWFpjRGFTSk5ESXpKU2pBUkhIRVh4Y1VzM3FqQldOZ2RhN192NC1LbHlwb0p3YkNfU3dsVzJFaW5ocm10?oc=5"
 },
 {
 "id": 16,
-"title": "U.S. budget deficit jumped in November, now up 28% from a year ago on debt financing burden",
-"summary": "The U.S. budget hole grew deeper in November, putting the deficit at more than half a trillion dollars just two months into the fiscal year.",
+"title": "Elon Musk Issues Serious ‘Debt Crisis’ Warning That Could Trigger A Bitcoin Price Boom - Forbes",
+"summary": "Elon Musk Issues Serious ‘Debt Crisis’ Warning That Could Trigger A Bitcoin Price Boom Forbes Nvidia-backed Nscale signed $100 billion in AI deals. Now it’s scrambling for financing CNBC Nscale Pauses Work on Anthropic Data Center After Cash Crunch Bloomberg.com The market is starting to separate th",
 "place": "United States",
 "lat": 38.9,
 "lon": -76.69,
 "cat": "markets",
 "imp": 2,
-"date": "2026-12-10",
-"source": "CNBC Economy",
-"url": "https://www.cnbc.com/2026/12/10/us-budget-deficit-jumped-in-november-now-up-28percent-from-a-year-ago-on-debt-financing-burden.html"
+"date": "2026-12-11",
+"source": "Google News Business",
+"url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOelM1Ujlna2k1c3VYTmZtdGVVUWQya2dsMG9mOE9aSWwxbklzd3hVMGhzNmdKdDFBTkh3Zk1vYjJZT0NVcVg5cU9UaVpza0tabUdZX3FMem90NjV4em9iX0ZJWDhMVFBGVF8yaUhOa2lVTm1WRW82U29JWHpyUkVPRGFfQWhrWnJod01qUmd2QU50SVhiQnFwaEM4WmcwV3QyRTBrM3N0Nm4tTlRPSjQxT1dIcUliQ24wZWNwcUY5OTcySlZiVlNSbk5wQVpseEtMMFIyTVdCTlRnTTk2Si1XdjBfRVc5b0ZpbVdaMTFTQWNMRWF4UjVfclJYM3VpOVFoWFE?oc=5"
 },
 {
 "id": 17,
-"title": "US Congress crafts chip bills while keeping up the heat on Nvidia's Huang",
-"summary": "",
+"title": "Huang testimony angers US lawmakers despite vow to overhaul Nvidia's chip sales",
+"summary": "Huang's remarks to US lawmakers come just days after he admitted that the firm's AI chips were smuggled into China, fuelling concerns over national security.",
 "place": "United States",
 "lat": 38.55,
 "lon": -76.69,
-"cat": "macro",
+"cat": "policy",
 "imp": 2,
-"date": "2026-12-12",
-"source": "Nikkei Asia",
-"url": "https://asia.nikkei.com/business/technology/artificial-intelligence/us-congress-crafts-chip-bills-while-keeping-up-the-heat-on-nvidia-s-huang"
+"date": "2026-12-11",
+"source": "BBC Business",
+"url": "https://www.bbc.co.uk/news/articles/cmglr31p7w87o?at_medium=RSS&at_campaign=rss"
 },
 {
 "id": 18,
@@ -252,136 +252,123 @@
 },
 {
 "id": 19,
-"title": "HKMA strikes 10-year deal to lease 18 floors of IGC tower in West Kowloon",
-"summary": "The Hong Kong Monetary Authority, the city’s de facto central bank, has struck a major deal with Sun Hung Kai Properties to lease 18 floors of The International Gateway Centre (IGC) Tower Three in West Kowloon, with staff set to move in from next year. The 10-year lease for the 530,000-square-foot s",
-"place": "Hong Kong",
-"lat": 22.67,
-"lon": 114.17,
-"cat": "central-banks",
+"title": "Ireland’s Rapid Economy Growth Exposes Affordable Housing Gap",
+"summary": "U.S. companies have helped fire up an economic and immigration boom, leaving Ireland’s leaders racing to fill gaps in housing, roads and other infrastructure.",
+"place": "Ireland",
+"lat": 53.35,
+"lon": -6.26,
+"cat": "macro",
 "imp": 2,
-"date": "2026-12-11",
-"source": "SCMP Economy",
-"url": "https://www.scmp.com/business/banking-finance/article/3377742/hkma-strikes-10-year-deal-lease-18-floors-igc-tower-west-kowloon"
+"date": "2026-12-13",
+"source": "NYT Business",
+"url": "https://www.nytimes.com/2026/12/11/business/ireland-economy-growth-tax-housing.html"
 },
 {
 "id": 20,
-"title": "State Unemployment Benefits Systems Are Hit in Cyberattack",
-"summary": "Some states experienced outages into Thursday, as the federal government opened an investigation.",
-"place": "Washington, US",
-"lat": 38.54,
+"title": "'Not crawl under your desk' situation, but Janus Henderson Investors delivers bull market warning as growth scare concerns climb - CNBC",
+"summary": "'Not crawl under your desk' situation, but Janus Henderson Investors delivers bull market warning as growth scare concerns climb CNBC Janus Henderson Investors Warns Bull Market Shows Late-Cycle Signs as Growth Concerns Rise TradingView “Stock Market Shows Signs of a Bull Market Nearing Its End”...F",
+"place": "United States",
+"lat": 39.6,
 "lon": -76.69,
-"cat": "policy",
+"cat": "markets",
 "imp": 2,
-"date": "2026-12-10",
-"source": "NYT Business",
-"url": "https://www.nytimes.com/2026/12/10/business/economy/ai-attack-unemployment-states.html"
+"date": "2026-12-12",
+"source": "Google News Business",
+"url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQZXpZRnJKbUZYMjRkM0JmT01pUTZEdVNOTTdpamV2VFBaUFJIRDhQb2tYZ2tXd18yckZtWlA2QVZteHE4R0lKZmNheXJ2S016WU1FQUNtMkptd0h4U2lpWFFrdjlWT1JYeXpFZ2s2UEF6MUtPVzVpZXRYNmhmWU5nazhqd3lTTlVKSG5NNU8yaml4NHphN3ZNcHRKRTZhOVh1M0pJSXpKS23SAa4BQVVfeXFMTlVxS3FjN3RfdG1oaU5seFdwYlQwUXh0X1dLWkhGYS1CUFFLWG1KWWRMNDN2c0tsNmo0c2pBWk9FMFZXXzZicGFERGpGOS1Xa1J4N1YySU1Kb2tZalFCTzc0UFQ4QUtGMG1BZGg0X2gtVXB0OWM3WGRYb2VnNExkc1plWFpTZ09KVWs5V1pCN1AxcU96V2I3TXNscFI5ZDIyQ215RUNCZHIzWm5ON1h3?oc=5"
 },
 {
 "id": 21,
-"title": "Airlines say data from over half a million customers has been compromised - CNN",
-"summary": "Airlines say data from over half a million customers has been compromised CNN Half a million passengers' data potentially breached in cyberattack on budget airliners Fox Business Data breaches hit European budget airlines including Ryanair and Jet2 Reuters Premier Inn, Gumtree and Jet2 among compani",
+"title": "Indiana not to enforce nationwide hemp ban - Fox 59",
+"summary": "Indiana not to enforce nationwide hemp ban Fox 59 Feds ban hemp-derived THC products, but California dispensaries say they're unaffected cbs8.com Hemp gummies are now banned, as Congress ignores Trump Politico What does the announcement that Texas won't enforce the federal hemp ban mean for THC busi",
+"place": "India",
+"lat": 28.61,
+"lon": 77.21,
+"cat": "macro",
+"imp": 2,
+"date": "2026-12-12",
+"source": "Google News Business",
+"url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9odFFwWHlMSlh0WkN4TGVuQ1FTdkt1dHA3SzVVSDJLZFNkTHFuTmhFcmk0amN2c1UtRDBhNlF6bVY0b2JscUU3UWlsc0VtT3U0bHR0RnoxWVVWc2pmZnlRYkV4SjZYQWZOb0NIZjZKVzhpOFZFUExaOUhudjY4YUXSAYQBQVVfeXFMT1BDYTJrS3g4cW5fZnhnU3g2anRUcHJCR05EZlFVNWsyQTFDR3NMdS03S3MxY1JnYVg3Tml2ZTMyZVlTczNnVmJvRFAtUUoyN1VtWmxjSXBMSzdVNEtiSDFHRnh2UDBBaHlCYUlvZVBub2pCaTVDcFF5aUV4VGxfN2lONndN?oc=5"
+},
+{
+"id": 22,
+"title": "Inflation and retail sales in focus this week as the holiday shopping season heats up - AP News",
+"summary": "Inflation and retail sales in focus this week as the holiday shopping season heats up AP News See more headlines & perspectives on Google News",
+"place": "United States",
+"lat": 38.9,
+"lon": -76.34,
+"cat": "macro",
+"imp": 2,
+"date": "2026-12-12",
+"source": "Google News Business",
+"url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNczNYV1pzVjhIUDB5bloyT3BpdzFqa0JWX2oybk1DNTdPUEpjbTdVN1BlMDJaU19ybk9MN1JSTzFtcFhleW5IN2Q2ZzAyQ0dkNlhqUXBEYl9MTTRFWlJDdDVrMjYtSzFlYWlIMTFzYlBjQ01BakxGakxRdERTcUNWRW5CTkZnUklBNThBbzVGQUhjTVgtd0tKODQ1OA?oc=5"
+},
+{
+"id": 23,
+"title": "Modi hails ‘new momentum’ in Canada-India relations at Toronto rally",
+"summary": "Indian leader expected to finalise trade deal with Mark Carney after years of diplomatic tensions over killing of Sikh activist in Canada India’s prime minister, Narendra Modi, celebrated a new era of ties with Canada on Friday, as he addressed thousands at a stadium rally that would have been unfat",
+"place": "Toronto, Canada",
+"lat": 43.65,
+"lon": -79.38,
+"cat": "trade",
+"imp": 2,
+"date": "2026-12-12",
+"source": "The Guardian Business",
+"url": "https://www.theguardian.com/world/2026/dec/12/narendra-modi-praises-new-momentum-in-india-canada-ties-during-stadium-speech-to-thousands"
+},
+{
+"id": 24,
+"title": "Half a million passengers' data potentially breached in cyberattack on budget airliners - Fox Business",
+"summary": "Half a million passengers' data potentially breached in cyberattack on budget airliners Fox Business Airlines say data from over half a million customers has been compromised CNN Data breaches hit European budget airlines including Ryanair and Jet2 Reuters Premier Inn, Gumtree and Jet2 among compani",
 "place": "Europe",
 "lat": 50.11,
 "lon": 8.68,
 "cat": "policy",
-"imp": 2,
+"imp": 1,
 "date": "2026-12-12",
 "source": "Google News Business",
-"url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE11YXRQM0NIbEtreXBEaXlKZGYzYkFMajE2eHNNR0lON3RCUDFEakpELTBjQ1BtaVFydmN0b1lRbzU1U0I4LXB4ZWh6MFpVTWNYV2g1QVA0UllmOWlKc1ROT0RDN2JaMWhxRG9xenFsbC1NUG9RM0FvamNaRHNMMm8?oc=5"
+"url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPUmdtZ09hRmdwTTMtUEZPLUFTbkNONUZ2c0ZjbXJtMW1HWktxdGlUNU5aUFE3TkZEeWptZ1NMNzdaVzdXV2NkLVcySlIzMnJDNzFmOG81U3Q2Q3pQUEswbUUzZnQxLXVpNEFjZmJwZE1pR216TV9pRF9BSHdNaTZlY1U2anVnbzFmb0VXUnVWN2Z1U19Bczg1Y2kwTkdLRjMyb08xMEV5TkVyRkg2OC1Sc0NVSUZYaS1K0gG-AUFVX3lxTE1lNlNURjhYVUtDdEtjN1YtdkRyckNHTXpRLUFUU1JuTEN5VFNUT3UyZGdtUVFpNngwc1pHTW1CZ0JEV3NZUjFfY2lMcVp1STFjZG1qVHRlcEtwa0piUTdHa0NYcUZJU054UEZic2NnaVJjUU52V18tTFNwQ0lxbnFwN1IxQUpOdU5NZkJmTFY2RFdSRmNRS3VNdlJrRTJCWTdMSlh0TTlBYXZ4NDkteGpqa0N6M3d2c0d1bEpjV1E?oc=5"
 },
 {
-"id": 22,
+"id": 25,
 "title": "£90bn of water firms’ debts could be reclassified as UK government’s",
 "summary": "Move would remove reason for avoiding full-blown nationalisation of sector in England and Wales, say campaigners The UK’s statistics agency is considering whether to reclassify more than £90bn-worth of liabilities owed by English and Welsh water companies as public debt, even before Andy Burnham ann",
 "place": "United Kingdom",
-"lat": 51.86,
+"lat": 50.81,
 "lon": -0.13,
 "cat": "policy",
-"imp": 2,
+"imp": 1,
 "date": "2026-12-12",
 "source": "The Guardian Business",
 "url": "https://www.theguardian.com/business/2026/dec/12/90bn-of-water-firms-debts-could-be-reclassified-as-uk-governments"
 },
 {
-"id": 23,
+"id": 26,
 "title": "‘Windmills of shame’: what does far-right win mean for green agenda in Germany and beyond?",
 "summary": "The AfD in Saxony-Anhalt says it ‘rejects globalist climate ideology’, but it may not be able to go as far as it wishes For over a century, the stacks at the Leuna works have belched putrid fumes as engineers forged synthetic fuels from lignite and refined crude oil into chemicals. Now, the coal dep",
 "place": "Germany",
 "lat": 52.52,
 "lon": 13.4,
 "cat": "energy",
-"imp": 2,
+"imp": 1,
 "date": "2026-12-12",
 "source": "The Guardian Business",
 "url": "https://www.theguardian.com/world/2026/dec/12/what-does-far-right-afd-win-mean-green-agenda-germany"
 },
 {
-"id": 24,
-"title": "Here’s One Place Where Data Centers Are Lowering Residents’ Electric Bills - WSJ",
-"summary": "Here’s One Place Where Data Centers Are Lowering Residents’ Electric Bills WSJ Gov. Braun, energy leaders make case for data center growth while protecting Indiana ratepayers WTHR Indiana’s electricity rate cuts touted as national model for data center growth Indiana Capital Chronicle Braun: IURC ap",
-"place": "India",
-"lat": 28.61,
-"lon": 77.21,
-"cat": "central-banks",
-"imp": 2,
-"date": "2026-12-11",
-"source": "Google News Business",
-"url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOa1R1cVRkMmRlb1dDaEFPOHRNcUdOcTZrNmZvZmczb2hGTGlHYXYzUTI4UXlQenpQOXYtN3pISmpXZWpNSnVBSUlaeWJmcHBUdHZlcVZGS3hNSmJyYnhKd21IWlcwNTZFajRNazNkTlROYVM2X0RfWkdBUHFqci1jbGFBcFVfZTd5dEwwMllnWVZJdjRsZkhrdUl1ZGQ4LWJIUWtBdzZLbHBzSUJyOWxhNVlNUEx0MTRYMGZqdE13?oc=5"
-},
-{
-"id": 25,
-"title": "Alice 'Boss Huang' ran a Megaspeed-linked Chinese firm for months after her official departure. It didn't end well. - Reuters",
-"summary": "Alice 'Boss Huang' ran a Megaspeed-linked Chinese firm for months after her official departure. It didn't end well. Reuters Executive who worked with Megaspeed charged with diverting Nvidia tech to China CBS News Three Defendants Charged in Superseding Indictment with Conspiring to Divert U.S. Techn",
-"place": "China",
-"lat": 39.9,
-"lon": 116.75,
-"cat": "energy",
-"imp": 2,
-"date": "2026-12-12",
-"source": "Google News Business",
-"url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOMll2MWJrRUU5RTdaSjVsdUdjdzJiZU0xSmhXTGNLamNYdTZEUDBtZ0gzd2M0TWhqczlULWhVdXEyLWFHMjJGUmYzbXhwSzk5LWcyTHR2SjBHYWpKVFhTUS1YUkFlTmsxZGJWeFF0ejVaSmRrTXI2STlHS1hOZjNvT0ZhaXo3cVJRWFpjRGFTSk5ESXpKU2pBUkhIRVh4Y1VzM3FqQldOZ2RhN192NC1LbHlwb0p3YkNfU3dsVzJFaW5ocm10?oc=5"
-},
-{
-"id": 26,
+"id": 27,
 "title": "What did China get out of the Jensen Huang affair? The looming questions that need answers",
 "summary": "Lawmakers have promised more scrutiny into Nvidia, but even after two Senate hearings, answers remain elusive Nvidia’s CEO Jensen Huang sat with lawmakers once again this week to face questions on the global espionage scandal sparked by his affair with an alleged Chinese spy and his company’s knowle",
 "place": "China",
-"lat": 39.55,
+"lat": 39.9,
 "lon": 116.75,
 "cat": "policy",
-"imp": 2,
+"imp": 1,
 "date": "2026-12-12",
 "source": "The Guardian Business",
 "url": "https://www.theguardian.com/technology/2026/dec/12/jensen-huang-affair-china-inquiry"
 },
 {
-"id": 27,
-"title": "Elon Musk Issues Serious ‘Debt Crisis’ Warning That Could Trigger A Bitcoin Price Boom - Forbes",
-"summary": "Elon Musk Issues Serious ‘Debt Crisis’ Warning That Could Trigger A Bitcoin Price Boom Forbes The market is starting to separate the AI winners from the losers CNN Nscale Pauses Work on Anthropic Data Center After Cash Crunch Bloomberg.com AI stocks are getting hammered. Data center delays and power",
-"place": "United States",
-"lat": 39.6,
-"lon": -76.69,
-"cat": "markets",
-"imp": 2,
-"date": "2026-12-11",
-"source": "Google News Business",
-"url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOelM1Ujlna2k1c3VYTmZtdGVVUWQya2dsMG9mOE9aSWwxbklzd3hVMGhzNmdKdDFBTkh3Zk1vYjJZT0NVcVg5cU9UaVpza0tabUdZX3FMem90NjV4em9iX0ZJWDhMVFBGVF8yaUhOa2lVTm1WRW82U29JWHpyUkVPRGFfQWhrWnJod01qUmd2QU50SVhiQnFwaEM4WmcwV3QyRTBrM3N0Nm4tTlRPSjQxT1dIcUliQ24wZWNwcUY5OTcySlZiVlNSbk5wQVpseEtMMFIyTVdCTlRnTTk2Si1XdjBfRVc5b0ZpbVdaMTFTQWNMRWF4UjVfclJYM3VpOVFoWFE?oc=5"
-},
-{
 "id": 28,
-"title": "Israel Replaces Netanyahu. Why Oil Prices, Exxon and Chevron Stocks, Are Slumping. - Barron's",
-"summary": "Israel Replaces Netanyahu. Why Oil Prices, Exxon and Chevron Stocks, Are Slumping. Barron's Oil falls on US House vote to curb Iran war, Netanyahu departure Reuters Oil falls 6% as political shifts in the U.S. and Israel raise hopes of Iran war de-escalation CNBC Oil Set for Weekly Loss as Supply Ou",
-"place": "Israel",
-"lat": 32.43,
-"lon": 34.78,
-"cat": "energy",
-"imp": 1,
-"date": "2026-12-11",
-"source": "Google News Business",
-"url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9LVzlJcjN6d2JCZDN4TGxBdFVGNDVmUlZ4WXlZb0dKbElYTEhxQjNOT2pKNV93RWRFVUg2andkLTFnTFF5UGNwU080RndWa3d1WW1Wd3YtS0dGRkZseDR0cld6MW5GMzdwY1k1SE1LVEhzWmxTLWFXSzlMWjA?oc=5"
-},
-{
-"id": 29,
 "title": "Oil price falls to lowest since August on US-Iran war peace hopes",
 "summary": "Benchmark oil prices fall after events in US and Israel prompt hopes of an easing to hostilities in the Middle East.",
 "place": "Iran",
@@ -394,11 +381,11 @@
 "url": "https://www.bbc.co.uk/news/articles/c3vg2qy2v857o?at_medium=RSS&at_campaign=rss"
 },
 {
-"id": 30,
+"id": 29,
 "title": "We can’t let billionaire tech CEOs set the rules | Elizabeth Warren",
 "summary": "Executives who set loose AI, putting people at risk, should face serious consequences, even jail time, if someone gets hurt Last week, Americans witnessed on live television the dangers of letting AI companies regulate themselves. The testimony of the Nvidia CEO, Jensen Huang, shocked the US. Huang ",
 "place": "United States",
-"lat": 38.9,
+"lat": 39.25,
 "lon": -76.34,
 "cat": "policy",
 "imp": 1,
@@ -407,98 +394,46 @@
 "url": "https://www.theguardian.com/technology/2026/dec/10/elizabeth-warren-oped-tech-jensen-huang"
 },
 {
-"id": 31,
-"title": "The Harsh Economics Behind Venezuela’s Oil Comeback",
-"summary": "Judging by the number of oil deals signed in Caracas lately and the headlines announcing active appetite for Venezuelan heavy crude on the US Gulf Coast, a much-talked-about return to 2 million b/d production might sound within reach for the Latin American producer. The picture at Venezuela’s ports ",
-"place": "Venezuela",
-"lat": 10.48,
-"lon": -66.9,
-"cat": "energy",
+"id": 30,
+"title": "Pakistan seeks Africa-style zero-tariff with China; experts skeptical",
+"summary": "",
+"place": "Pakistan",
+"lat": 33.68,
+"lon": 73.05,
+"cat": "trade",
 "imp": 1,
-"date": "2026-12-11",
-"source": "OilPrice",
-"url": "https://oilprice.com/Energy/Energy-General/The-Harsh-Economics-Behind-Venezuelas-Oil-Comeback.html"
+"date": "2026-12-13",
+"source": "Nikkei Asia",
+"url": "https://asia.nikkei.com/politics/international-relations/pakistan-seeks-africa-style-zero-tariff-with-china-experts-skeptical"
+},
+{
+"id": 31,
+"title": "US-China AI safety talks falter under fresh chip export curbs",
+"summary": "",
+"place": "China",
+"lat": 39.55,
+"lon": 116.75,
+"cat": "trade",
+"imp": 1,
+"date": "2026-12-13",
+"source": "Nikkei Asia",
+"url": "https://asia.nikkei.com/politics/international-relations/us-china-tensions/us-china-ai-safety-talks-falter-under-fresh-chip-export-curbs"
 },
 {
 "id": 32,
-"title": "Jensen Huang was unsure if he had security clearance. How is that possible?",
-"summary": "The Nvidia boss's testimony to US lawmakers has raised more questions over his approach to national security issues.",
-"place": "United States",
-"lat": 39.25,
-"lon": -76.34,
-"cat": "policy",
-"imp": 1,
-"date": "2026-12-11",
-"source": "BBC Business",
-"url": "https://www.bbc.co.uk/news/articles/c3qj51gwwv2eo?at_medium=RSS&at_campaign=rss"
-},
-{
-"id": 33,
-"title": "HKMA’s Faster Payment System to link up with UnionPay for global payments from Monday",
-"summary": "The Hong Kong Monetary Authority (HKMA) and UnionPay International will link Hong Kong’s Faster Payment System (FPS) with UnionPay’s network and jointly launch new QR payment services beginning Monday, the de facto central bank said on Friday. Hong Kong users of nine banks, including Bank of China (",
-"place": "Hong Kong",
-"lat": 21.62,
-"lon": 114.17,
-"cat": "central-banks",
-"imp": 1,
-"date": "2026-12-11",
-"source": "SCMP Economy",
-"url": "https://www.scmp.com/business/article/3377729/hkmas-faster-payment-system-link-unionpay-global-payments-monday"
-},
-{
-"id": 34,
-"title": "China’s use of RISC-V chips set to triple as royalty-free tech takes role in edge AI",
-"summary": "China’s market for RISC-V processors is expected to more than triple by 2031, according to a prominent computer scientist, underscoring the country’s accelerating push into open-source chip architecture amid tightening US export controls. The market was projected to grow to US$86.4 billion in 2031 f",
+"title": "US battery probe poses new tariff threat for China and Asian suppliers",
+"summary": "",
 "place": "China",
 "lat": 40.6,
 "lon": 116.75,
 "cat": "trade",
 "imp": 1,
-"date": "2026-12-11",
-"source": "SCMP Economy",
-"url": "https://www.scmp.com/tech/tech-trends/article/3377707/chinas-use-risc-v-chips-set-triple-royalty-free-tech-takes-role-edge-ai"
-},
-{
-"id": 35,
-"title": "U.S. consumer prices dip in November, but annual rate still 3.7%",
-"summary": "The CPI was expected to show an annual inflation rate in November of 3.7% on a monthly decrease of 0.1%, according to the Dow Jones consensus forecast.",
-"place": "United States",
-"lat": 38.2,
-"lon": -76.34,
-"cat": "macro",
-"imp": 1,
-"date": "2026-12-10",
-"source": "CNBC Economy",
-"url": "https://www.cnbc.com/2026/12/10/cpi-inflation-report-november-2026.html"
-},
-{
-"id": 36,
-"title": "US-China AI safety talks falter under fresh chip export curbs",
-"summary": "",
-"place": "China",
-"lat": 39.9,
-"lon": 117.1,
-"cat": "trade",
-"imp": 1,
-"date": "2026-12-12",
-"source": "Nikkei Asia",
-"url": "https://asia.nikkei.com/politics/international-relations/us-china-tensions/us-china-ai-safety-talks-falter-under-fresh-chip-export-curbs"
-},
-{
-"id": 37,
-"title": "US battery probe poses new tariff threat for China and Asian suppliers",
-"summary": "",
-"place": "China",
-"lat": 40.25,
-"lon": 117.1,
-"cat": "trade",
-"imp": 1,
-"date": "2026-12-12",
+"date": "2026-12-13",
 "source": "Nikkei Asia",
 "url": "https://asia.nikkei.com/economy/trade-war/trump-tariffs/us-battery-probe-poses-new-tariff-threat-for-china-and-asian-suppliers"
 },
 {
-"id": 38,
+"id": 33,
 "title": "AI boom lifts Japan's unicorn pipeline to record 19 companies",
 "summary": "",
 "place": "Japan",
@@ -506,12 +441,25 @@
 "lon": 139.75,
 "cat": "energy",
 "imp": 1,
-"date": "2026-12-12",
+"date": "2026-12-13",
 "source": "Nikkei Asia",
 "url": "https://asia.nikkei.com/business/technology/artificial-intelligence/ai-boom-lifts-japan-s-unicorn-pipeline-to-record-19-companies"
 },
 {
-"id": 39,
+"id": 34,
+"title": "Israel Replaces Netanyahu. Why Oil Prices, Exxon and Chevron Stocks, Are Slumping. - Barron's",
+"summary": "Israel Replaces Netanyahu. Why Oil Prices, Exxon and Chevron Stocks, Are Slumping. Barron's Oil Set for Weekly Loss as Supply Outlook Outweighs Ship Attacks Bloomberg.com Oil falls on US House vote to curb Iran war, Netanyahu departure Reuters U.S. Oil Prices Are Below $80 a Barrel for the First Tim",
+"place": "Israel",
+"lat": 32.08,
+"lon": 34.78,
+"cat": "energy",
+"imp": 1,
+"date": "2026-12-11",
+"source": "Google News Business",
+"url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9LVzlJcjN6d2JCZDN4TGxBdFVGNDVmUlZ4WXlZb0dKbElYTEhxQjNOT2pKNV93RWRFVUg2andkLTFnTFF5UGNwU080RndWa3d1WW1Wd3YtS0dGRkZseDR0cld6MW5GMzdwY1k1SE1LVEhzWmxTLWFXSzlMWjA?oc=5"
+},
+{
+"id": 35,
 "title": "Federal Reserve Board issues enforcement actions with former employee of BancFirst, former employee of Bank of Hawaii, and former employee of Frost Bank",
 "summary": "Federal Reserve Board issues enforcement actions with former employee of BancFirst, former employee of Bank of Hawaii, and former employee of Frost Bank",
 "place": "Washington, US (Fed)",
@@ -524,7 +472,7 @@
 "url": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261211a.htm"
 },
 {
-"id": 40,
+"id": 36,
 "title": "Agencies issue final rules to modernize the regulatory capital framework and maintain the strength of the banking system",
 "summary": "Agencies issue final rules to modernize the regulatory capital framework and maintain the strength of the banking system",
 "place": "Washington, US (Fed)",
@@ -537,7 +485,7 @@
 "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261210a.htm"
 },
 {
-"id": 41,
+"id": 37,
 "title": "Federal Reserve issues FOMC statement",
 "summary": "Federal Reserve issues FOMC statement",
 "place": "Washington, US (Fed)",
@@ -550,7 +498,7 @@
 "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"
 },
 {
-"id": 42,
+"id": 38,
 "title": "Frank Elderson: Bank resilience in the age of AI and emerging risks to cryptography",
 "summary": "",
 "place": "Frankfurt, Germany (ECB)",
@@ -563,7 +511,7 @@
 "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261209~e64049f200.en.html"
 },
 {
-"id": 43,
+"id": 39,
 "title": "New rules ensure safeguards for insurers’ use of funded reinsurance",
 "summary": "The Prudential Regulation Authority (PRA) has today finalised new rules designed to support the safe, long-term use of funded reinsurance, by better reflecting its risks on UK life insurers’ balance sheets.",
 "place": "London, UK (BoE)",
@@ -576,7 +524,7 @@
 "url": "https://www.bankofengland.co.uk/news/2026/december/new-rules-ensure-safeguards-for-insurers-use-of-funded-reinsurance"
 },
 {
-"id": 44,
+"id": 40,
 "title": "First meeting of the Systemic Resilience Council",
 "summary": "The Systemic Resilience Council brings together authorities and industry leaders to strengthen the cyber and operational resilience of the UK financial system.",
 "place": "London, UK (BoE)",
@@ -589,7 +537,7 @@
 "url": "https://www.bankofengland.co.uk/news/2026/december/first-meeting-of-the-systemic-resilience-council"
 },
 {
-"id": 45,
+"id": 41,
 "title": "FCA and Bank of England set out path to transform UK wholesale markets through tokenisation",
 "summary": "FCA and Bank of England set out path to transform UK wholesale markets through tokenisation",
 "place": "London, UK (BoE)",
@@ -602,7 +550,7 @@
 "url": "https://www.bankofengland.co.uk/news/2026/december/fca-and-bank-of-england-set-out-path-to-tranform-uk-wholesale-markets-through-tokenisation"
 },
 {
-"id": 46,
+"id": 42,
 "title": "Semiannual Report on Currency and Monetary Control (Summary)",
 "summary": "",
 "place": "Tokyo, Japan (BoJ)",
@@ -612,10 +560,10 @@
 "imp": 1,
 "date": "2026-12-11",
 "source": "Bank of Japan",
-"url": "http://www.boj.or.jp/en/mopo/diet/d_report/hanki26b.htm"
+"url": "https://www.boj.or.jp/en/mopo/diet/d_report/hanki26b.htm"
 },
 {
-"id": 47,
+"id": 43,
 "title": "Basic Figures on Fails (Nov.)",
 "summary": "",
 "place": "Tokyo, Japan (BoJ)",
@@ -625,10 +573,10 @@
 "imp": 1,
 "date": "2026-12-10",
 "source": "Bank of Japan",
-"url": "http://www.boj.or.jp/en/statistics/set/bffail/sjgb2611.pdf"
+"url": "https://www.boj.or.jp/en/statistics/set/bffail/sjgb2611.pdf"
 },
 {
-"id": 48,
+"id": 44,
 "title": "(Research Paper) IMES DPS: Estimating the Effects of Bank Lending Attitude on Corporate Credit: A Machine Learning Approach",
 "summary": "",
 "place": "Tokyo, Japan (BoJ)",
@@ -638,10 +586,10 @@
 "imp": 1,
 "date": "2026-12-10",
 "source": "Bank of Japan",
-"url": "http://www.boj.or.jp/en/research/imes/dps/dpse261210b.htm"
+"url": "https://www.boj.or.jp/en/research/imes/dps/dpse261210b.htm"
 },
 {
-"id": 49,
+"id": 45,
 "title": "RBI issues Draft Amendment Directions on ‘Internal Grievance Redress Mechanism’",
 "summary": "The Reserve Bank has, from time to time, issued instructions to Regulated Entities (REs) on various aspects of customer service and grievance redress. An effective grievance redress mechanism is integral to consumer protection and fostering customer confidence in the financial system. With a view to",
 "place": "Mumbai, India (RBI)",
@@ -654,7 +602,7 @@
 "url": "http://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64187"
 },
 {
-"id": 50,
+"id": 46,
 "title": "RBI cancels Certificate of Registration of 36 NBFCs",
 "summary": "The Reserve Bank of India, in exercise of powers conferred on it under Section 45-IA (6) of the Reserve Bank of India Act, 1934, has cancelled the Certificate of Registration of the following companies. Sr. No. Name of the Company Registered Office Address CoR No. CoR Issued on Cancellation Order Da",
 "place": "Mumbai, India (RBI)",
@@ -667,7 +615,7 @@
 "url": "http://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64186"
 },
 {
-"id": 51,
+"id": 47,
 "title": "27 NBFCs surrender their Certificate of Registration to the RBI",
 "summary": "The following 27 Non-Banking Financial Companies (NBFC) have surrendered the Certificate of Registration (CoR) granted to them by the Reserve Bank of India (RBI). The RBI, in exercise of powers conferred on it under Section 45-IA (6) of the Reserve Bank of India Act, 1934, has therefore cancelled th",
 "place": "Mumbai, India (RBI)",
@@ -680,7 +628,7 @@
 "url": "http://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64185"
 },
 {
-"id": 52,
+"id": 48,
 "title": "Barometer signals resilient goods trade through the end of 2026",
 "summary": "Global goods trade is expected to remain resilient through the fourth quarter of 2026 according to the WTO Goods Trade Barometer released on 11 December. Merchandise trade volumes should be supported by rising export orders, resurgent container shipping and sustained demand for electronic components",
 "place": "Geneva, Switzerland (WTO)",
@@ -693,7 +641,7 @@
 "url": "https://www.wto.org/english/news_e/news26_e/wtoi_11dec26_584_e.htm"
 },
 {
-"id": 53,
+"id": 49,
 "title": "WTO Secretariat launches new web portal for annual compilation of key WTO decisions, reports",
 "summary": "A new web portal has been launched by the WTO Secretariat to bring together annual compilations of key WTO decisions and reports. Published under the title of Basic Instruments and Selected Documents (BISD), each publication reproduces in full the key WTO documents issued in the relevant calendar ye",
 "place": "Geneva, Switzerland (WTO)",
@@ -706,7 +654,7 @@
 "url": "https://www.wto.org/english/news_e/news26_e/publ_10dec26_582_e.htm"
 },
 {
-"id": 54,
+"id": 50,
 "title": "Trade Policy Review: European Union",
 "summary": "The sixteenth review of the trade policies and practices of the European Union takes place on 8 and 10 December 2026. The basis for the review is a report by the WTO Secretariat and a report by the European Union.",
 "place": "Geneva, Switzerland (WTO)",
@@ -719,7 +667,7 @@
 "url": "https://www.wto.org/english/tratop_e/tpr_e/tpr_eec_08dec26_e.htm"
 },
 {
-"id": 55,
+"id": 51,
 "title": "SEC Proposes Amendments to Reduce Burdens and Streamline Reporting of Securities Loans, Short Positions",
 "summary": "The Securities and Exchange Commission today proposed amendments to Exchange Act Rule 10c-1a to simplify and reduce the burdens associated with reporting information about covered securities loans to a registered national securities association (RNSA).…",
 "place": "Washington, US (SEC)",
@@ -732,7 +680,7 @@
 "url": "https://www.sec.gov/newsroom/press-releases/2026-131-sec-proposes-amendments-reduce-burdens-streamline-reporting-securities-loans-short-positions"
 },
 {
-"id": 56,
+"id": 52,
 "title": "SEC Seeks Candidates for Membership on the Investor Advisory Committee",
 "summary": "The Securities and Exchange Commission is seeking candidates for appointment as members of the SEC’s Investor Advisory Committee, established pursuant to Section 39 of the Securities Exchange Act of 1934, to help protect investors and improve…",
 "place": "Washington, US (SEC)",
@@ -745,7 +693,7 @@
 "url": "https://www.sec.gov/newsroom/press-releases/2026-130-sec-seeks-candidates-membership-investor-advisory-committee"
 },
 {
-"id": 57,
+"id": 53,
 "title": "SEC Publishes Staff Report on Capital-Raising Dynamics",
 "summary": "The Securities and Exchange Commission’s Office of the Advocate for Small Business Capital Formation today published and delivered to Congress its 2026 staff report that serves as a comprehensive and data-rich resource on capital-raising…",
 "place": "Washington, US (SEC)",
@@ -758,7 +706,7 @@
 "url": "https://www.sec.gov/newsroom/press-releases/2026-128-sec-publishes-staff-report-capital-raising-dynamics"
 },
 {
-"id": 58,
+"id": 54,
 "title": "New UK-India mayoral partnership for West Midlands to bring investment and growth",
 "summary": "First ever partnership between The West Midlands and Gujarat announced during Chancellor’s visit as devolution plays key role in international diplomacy.",
 "place": "London, UK (Treasury)",
@@ -771,7 +719,7 @@
 "url": "https://www.gov.uk/government/news/new-uk-india-mayoral-partnership-for-west-midlands-to-bring-investment-and-growth"
 },
 {
-"id": 59,
+"id": 55,
 "title": "Chancellor India deal to bring UK thousands of jobs and millions in investment",
 "summary": "Thousands of jobs will be created and millions invested into the UK economy thanks to a to a landmark deal with India, the Chancellor has announced.",
 "place": "London, UK (Treasury)",
@@ -784,7 +732,7 @@
 "url": "https://www.gov.uk/government/news/chancellor-india-deal-to-bring-uk-thousands-of-jobs-and-millions-in-investment--2"
 },
 {
-"id": 60,
+"id": 56,
 "title": "Economic Secretary to the Treasury speech at UK Policy Series: The Roadmap to Tokenised Markets",
 "summary": "The Economic Secretary to the Treasury delivered her speech at UK Policy Series: The Roadmap to Tokenised Markets.",
 "place": "London, UK (Treasury)",
@@ -797,7 +745,7 @@
 "url": "https://www.gov.uk/government/speeches/economic-secretary-to-the-treasury-speech-at-uk-policy-series-the-roadmap-to-tokenised-markets"
 },
 {
-"id": 61,
+"id": 57,
 "title": "Commission will add two ship recycling facilities in India to the European List",
 "summary": "European Commission Press release Brussels, 11 Dec 2026 Member States today backed the European Commission's proposal to add two ship recycling facilities in India to the European List of ship recycling facilities.",
 "place": "Brussels, Belgium (EU)",
@@ -810,7 +758,7 @@
 "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2815"
 },
 {
-"id": 62,
+"id": 58,
 "title": "Daily News 11 / 12 / 2026",
 "summary": "European Commission Daily news Brussels, 11 Dec 2026 Commission welcomes Member States' agreement on the recast of the Directive on Administrative Cooperation in taxation The European Commission welcomes the gener...",
 "place": "Brussels, Belgium (EU)",
@@ -823,7 +771,7 @@
 "url": "https://ec.europa.eu/commission/presscorner/detail/en/mex_26_2814"
 },
 {
-"id": 63,
+"id": 59,
 "title": "Commission welcomes political agreement on European Business Wallets",
 "summary": "European Commission Press release Brussels, 11 Dec 2026 The European Commission welcomes the political agreement by the European Parliament and the Council on the European Business Wallets",
 "place": "Brussels, Belgium (EU)",
@@ -836,7 +784,7 @@
 "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2812"
 },
 {
-"id": 64,
+"id": 60,
 "title": "Streamlining Mortgage Servicing for Borrowers Experiencing Payment Difficulties; Regulation X",
 "summary": "Rule: The Consumer Financial Protection Bureau (Bureau or CFPB) is amending Regulation X to streamline the loss mitigation review process. This final rule amends Regulation X in five ways. First, it expands the circumstances under which servicers may evaluate incomplete loss mitigation applications.",
 "place": "Washington, US (Federal Register)",
@@ -849,7 +797,7 @@
 "url": "https://www.federalregister.gov/documents/2026/12/14/2026-25387/streamlining-mortgage-servicing-for-borrowers-experiencing-payment-difficulties-regulation-x"
 },
 {
-"id": 65,
+"id": 61,
 "title": "Proposed Rule: Child Nutrition Programs: Aligning Program Requirements With the 2025-2030 Dietary Guidelines for Americans",
 "summary": "Proposed Rule: This rulemaking proposes changes to align Child Nutrition Program requirements with the goals of the Dietary Guidelines for Americans, 2025-2030. Several provisions emphasize providing more whole foods, promoting protein foods, limiting highly processed foods, and simplifying Program ",
 "place": "Washington, US (Federal Register)",
@@ -862,7 +810,7 @@
 "url": "https://www.federalregister.gov/documents/2026/12/04/2026-24643/proposed-rule-child-nutrition-programs-aligning-program-requirements-with-the-2025-2030-dietary"
 },
 {
-"id": 66,
+"id": 62,
 "title": "Locatable Minerals",
 "summary": "Proposed Rule: The U.S. Department of Agriculture, Forest Service (Agency) is reopening the comment period for the proposed rule, \"Locatable Minerals,\" which published in the Federal Register on February 20, 2026 (91 FR 8316). The proposed rule would revise regulations governing occupancy and use of",
 "place": "Washington, US (Federal Register)",
@@ -875,7 +823,7 @@
 "url": "https://www.federalregister.gov/documents/2026/11/27/2026-24129/locatable-minerals"
 },
 {
-"id": 67,
+"id": 63,
 "title": "Restructuring the Governance and Funding Model of the Consolidated Audit Trail",
 "summary": "Proposed Rule: Although the consolidated audit trail (the \"CAT\") continues to be a necessary regulatory tool, its decentralized governance has presented certain challenges to administering the CAT. To address those shortcomings, the Securities and Exchange Commission (the \"Commission\" or the \"SEC\") ",
 "place": "Washington, US (Federal Register)",
@@ -888,7 +836,7 @@
 "url": "https://www.federalregister.gov/documents/2026/11/24/2026-23951/restructuring-the-governance-and-funding-model-of-the-consolidated-audit-trail"
 },
 {
-"id": 68,
+"id": 64,
 "title": "Horse Protection Amendments; Extension of Postponement of Regulations",
 "summary": "Rule: On May 8, 2024, we published a final rule amending the horse protection regulations. The final rule was initially scheduled to go into effect on February 1, 2025, except for Sec. 11.19, which was effective on June 7, 2024. On January 28, 2025, we published a postponement of the effective date ",
 "place": "Washington, US (Federal Register)",
@@ -901,7 +849,7 @@
 "url": "https://www.federalregister.gov/documents/2026/11/23/2026-23818/horse-protection-amendments-extension-of-postponement-of-regulations"
 },
 {
-"id": 69,
+"id": 65,
 "title": "Supplemental Nutrition Assistance Program: Reforming Categorical Eligibility",
 "summary": "Proposed Rule: Under section 5(a) of the Food and Nutrition Act of 2008, households in which each member receives benefits under a State program funded by Temporary Assistance for Needy Families (TANF) are categorically eligible for the Supplemental Nutrition Assistance Program (SNAP). Current SNAP ",
 "place": "Washington, US (Federal Register)",
