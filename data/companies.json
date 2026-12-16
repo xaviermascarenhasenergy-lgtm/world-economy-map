@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-16T01:35:40Z",
+"updated": "2026-12-16T16:23:04Z",
 "source": "Wikidata (CC0); currency converted at open.er-api.com rates",
 "items": {
 "TSMC": {
@@ -582,37 +582,6 @@
 "website": "https://abc.xyz/",
 "wiki": "https://en.wikipedia.org/wiki/Alphabet_Inc."
 },
-"Amazon": {
-"qid": "Q3884",
-"label": "Amazon",
-"desc": "American multinational technology company",
-"revenue": {
-"v": 716924000000.0,
-"cur": "USD",
-"usd": 716924000000,
-"year": 2025
-},
-"netIncome": {
-"v": 77670000000.0,
-"cur": "USD",
-"usd": 77670000000,
-"year": 2025
-},
-"mcap": {
-"v": 2883000000000.0,
-"cur": "USD",
-"usd": 2883000000000,
-"year": 2026
-},
-"employees": {
-"v": 1500000,
-"year": 2023
-},
-"ticker": "AMZN",
-"exchange": "Nasdaq",
-"website": "https://www.amazon.com/",
-"wiki": "https://en.wikipedia.org/wiki/Amazon_%28company%29"
-},
 "Meta": {
 "qid": "Q380",
 "label": "Meta Platforms",
@@ -884,31 +853,6 @@
 "website": "https://apple.com/at/",
 "wiki": "https://en.wikipedia.org/wiki/Apple_Inc."
 },
-"Foxconn": {
-"qid": "Q463094",
-"label": null,
-"desc": "Taiwanese multinational electronics contract manufacturer",
-"revenue": {
-"v": 205762610315.0,
-"cur": "USD",
-"usd": 205762610315,
-"year": 2021
-},
-"netIncome": {
-"v": 151357164000.0,
-"cur": "TWD",
-"usd": 4570186499,
-"year": 2016
-},
-"employees": {
-"v": 618460,
-"year": 2017
-},
-"ticker": "2317",
-"exchange": "Taiwan Stock Exchange",
-"website": "https://www.foxconn.com/",
-"wiki": "https://en.wikipedia.org/wiki/Foxconn"
-},
 "Dell": {
 "qid": "Q27500963",
 "label": "Dell Technologies",
@@ -1052,37 +996,6 @@
 "exchange": "Tokyo Stock Exchange",
 "website": "https://www.sony.com/en/",
 "wiki": "https://en.wikipedia.org/wiki/Sony"
-},
-"Cisco": {
-"qid": "Q173395",
-"label": "Cisco",
-"desc": "American multinational technology company",
-"revenue": {
-"v": 56654000000.0,
-"cur": "USD",
-"usd": 56654000000,
-"year": 2025
-},
-"netIncome": {
-"v": 10180000000.0,
-"cur": "USD",
-"usd": 10180000000,
-"year": 2025
-},
-"mcap": {
-"v": 376533000000.0,
-"cur": "USD",
-"usd": 376533000000,
-"year": 2026
-},
-"employees": {
-"v": 86200,
-"year": 2025
-},
-"ticker": "CSCO",
-"exchange": "Nasdaq",
-"website": "https://www.cisco.com/",
-"wiki": "https://en.wikipedia.org/wiki/Cisco"
 },
 "Siemens": {
 "qid": "Q81230",
@@ -1429,37 +1342,6 @@
 "exchange": "New York Stock Exchange",
 "website": "https://www.petrobras.com.br",
 "wiki": "https://en.wikipedia.org/wiki/Petrobras"
-},
-"Rosneft": {
-"qid": "Q1141123",
-"label": "Rosneft",
-"desc": "Russian energy company",
-"revenue": {
-"v": 8164000000000.0,
-"cur": "RUB",
-"usd": 98447923388,
-"year": 2025
-},
-"netIncome": {
-"v": 544000000000.0,
-"cur": "RUB",
-"usd": 6559979216,
-"year": 2025
-},
-"mcap": {
-"v": 4080000000000.0,
-"cur": "RUB",
-"usd": 49199844123,
-"year": null
-},
-"employees": {
-"v": 334600,
-"year": 2019
-},
-"ticker": "ROSN",
-"exchange": "London Stock Exchange",
-"website": "https://www.rosneft.com/",
-"wiki": "https://en.wikipedia.org/wiki/Rosneft"
 },
 "Gazprom": {
 "qid": "Q102673",
@@ -1825,16 +1707,20 @@
 "label": "AbbVie",
 "desc": "pharmaceutical company",
 "revenue": {
-"v": 58054000000.0,
+"v": 61160000000.0,
 "cur": "USD",
-"usd": 58054000000,
-"year": 2022
+"usd": 61160000000,
+"year": 2025
 },
 "netIncome": {
-"v": 11836000000.0,
+"v": 4226000000.0,
 "cur": "USD",
-"usd": 11836000000,
-"year": 2022
+"usd": 4226000000,
+"year": 2025
+},
+"employees": {
+"v": 57000,
+"year": 2025
 },
 "ticker": "ABBV",
 "exchange": "New York Stock Exchange",
