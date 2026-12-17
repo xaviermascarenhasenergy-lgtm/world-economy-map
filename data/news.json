@@ -1,23 +1,36 @@
 {
-"updated": "2026-12-16T19:30:25Z",
+"updated": "2026-12-17T01:49:13Z",
 "mode": "live",
 "note": "Auto-updated from 23 free news and official feeds and placed by keyword matching, so some pins land on a capital rather than the exact spot.",
 "items": [
 {
 "id": 0,
-"title": "Ray Dalio says heavily indebted countries like the U.S. won’t default—instead, they’ll devalue their currency as inflation runs rampant - Fortune",
-"summary": "Ray Dalio says heavily indebted countries like the U.S. won’t default—instead, they’ll devalue their currency as inflation runs rampant Fortune See more headlines & perspectives on Google News",
-"place": "United States",
-"lat": 38.9,
+"title": "Europe’s major central banks poised to follow the Fed with year-end rate hikes",
+"summary": "Markets expect quarter-point hikes from the Bank of England and ECB on Thursday, taking their key rates to 4.25% and 2.75%, respectively.",
+"place": "Washington, US",
+"lat": 38.89,
 "lon": -77.04,
-"cat": "markets",
+"cat": "central-banks",
 "imp": 3,
-"date": "2026-12-16",
-"source": "Google News Business",
-"url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQQWh5NU82R1J4OTEwOFpnbXZGTURXN1VuQk5GSmRrSmg3Z25iNE9Pa25OYTEtWnp3ZEtRY0lMYndScW5CR2xPM0dzQklDOEVCMVRCSGpUSndtYVRaQUZUYlJyS1FMcGNKbmxROGZuaFZFLWpuV1JkZXhRWnExNEdCSlk5U2VaUlNzYVJuYWQyVGJGYmVaZC1MUmdOYm1uQ3otOWxmd3FwMEFxdTRjcWVQcWMwaGZ1ZU9jYnlVNFpmWm9BeVgtTUZ5NF9pSGtzRVFIS2J5WXp6cTZyM2ZxV2oxQ2NBYWFYVHM2RkxRbnl0RUZtNWlYMFE?oc=5"
+"date": "2026-12-17",
+"source": "CNBC Economy",
+"url": "https://www.cnbc.com/2026/12/16/bank-of-england-ecb-interest-rate-decisions-december-2026.html"
 },
 {
 "id": 1,
+"title": "Doubling Oil Exports Could Add 837,000 Jobs and Boost Canada’s GDP by 7.3%",
+"summary": "Canada’s growing crude oil production and exports, the expanding foothold on Asian markets, and the new federally backed 1-million-barrels-per-day pipeline to the West Coast have prompted economists at the Fraser Institute to run models of what doubling oil exports by 2030 would mean for the Canadia",
+"place": "Canada",
+"lat": 45.42,
+"lon": -75.7,
+"cat": "energy",
+"imp": 3,
+"date": "2026-12-16",
+"source": "OilPrice",
+"url": "https://oilprice.com/Energy/Crude-Oil/Doubling-Oil-Exports-Could-Add-837000-Jobs-and-Boost-Canadas-GDP-by-73.html"
+},
+{
+"id": 2,
 "title": "UK inflation holds at 3.6% despite pressure from fuel and energy prices",
 "summary": "Latest CPI figure comes before Bank of England officials meet to decide whether to raise interest rates Inflation remained steady at 3.6% in November despite pressure from rising fuel and energy prices over the last year. The annual rate of prices growth as measured by the consumer prices index (CPI",
 "place": "United Kingdom",
@@ -30,7 +43,59 @@
 "url": "https://www.theguardian.com/business/2026/dec/16/uk-inflation-steady-fuel-and-energy-prices-cpi-interest-rates"
 },
 {
-"id": 2,
+"id": 3,
+"title": "US signs trade deals with Vietnam and India at G20",
+"summary": "Trump says the agreements would lower tariffs on US exports and boost American agriculture, defence and aerospace.",
+"place": "Vietnam",
+"lat": 21.03,
+"lon": 105.85,
+"cat": "trade",
+"imp": 3,
+"date": "2026-12-15",
+"source": "BBC Business",
+"url": "https://www.bbc.co.uk/news/articles/cm62pex2d7q0o?at_medium=RSS&at_campaign=rss"
+},
+{
+"id": 4,
+"title": "US stocks rally, powered by tech shares - Reuters",
+"summary": "US stocks rally, powered by tech shares Reuters Dow jumps 200 points to snap 5-day slide; S&P 500 clings to 2026 gain as tech rebounds CNBC Wall Street rallies to its best day in weeks as AI chip stocks lead the way AP News Stock market today: Dow, S&P 500, Nasdaq rebound as Nvidia, Micron lead chip",
+"place": "United States",
+"lat": 38.9,
+"lon": -77.04,
+"cat": "markets",
+"imp": 3,
+"date": "2026-12-17",
+"source": "Google News Business",
+"url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxObWJZSE1KUmZuVF9nclFsaDZkZHFESThiVjg5VXBseHIyVmVSTlFUd1ZSRHZ1V0RZaTYzRzFyYldxMEJiX1NjZE9RRXk3SFY3YmE4MUwtSGZfdVk5TmYxaG1qQ0VFNEJ4Y3FjMDlNNnRGNExFT1pFQWRqYkR1dGJZVVBMUl9ja3NyOVBvTy1IYVUzdVlFLVd0aA?oc=5"
+},
+{
+"id": 5,
+"title": "EU, India sign 'mother of all trade deals'",
+"summary": "The EU and India have signed what they've dubbed 'the mother of all trade deals.' The pact has been two decades in the making, but took on new urgency as both sides try to reduce their dependence on the US and China. The trade deal opens new opportunities for electrical equipment, autos, textiles, a",
+"place": "India",
+"lat": 28.61,
+"lon": 77.21,
+"cat": "trade",
+"imp": 3,
+"date": "2026-12-16",
+"source": "France 24 Business",
+"url": "https://www.france24.com/en/eu-india-sign-mother-of-all-trade-deals"
+},
+{
+"id": 6,
+"title": "Oil Jumps as Drones Hit Tankers Off Iraq for a Second Day",
+"summary": "Oil prices rose more than 3% on Wednesday, rebounding from four-month lows after U.S. crude stocks fell unexpectedly and drones struck tankers off Iraq for a second day. As of 15:10 a.m. ET, Brent was up 4.18% at $86.65 a barrel, with West Texas Intermediate (WTI) up 3.60% at $78.82. Both benchmarks",
+"place": "Iraq",
+"lat": 33.31,
+"lon": 44.37,
+"cat": "energy",
+"imp": 3,
+"date": "2026-12-16",
+"source": "OilPrice",
+"url": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Jumps-as-Drones-Hit-Tankers-Off-Iraq-for-a-Second-Day.html"
+},
+{
+"id": 7,
 "title": "NYC faces period of economic volatility, recessionary fears, report says - Gothamist",
 "summary": "NYC faces period of economic volatility, recessionary fears, report says Gothamist NYC Budget Gap Could Hit $12.7 Billion in AI Bust: Comptroller Bloomberg.com Storm clouds gathering over NYC? Comptroller sees risk of economic downturn and job losses despite Wall Street’s banner year | amNewYork amN",
 "place": "New York, US",
@@ -43,33 +108,7 @@
 "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOMmo2MVVBR0NfR0VXMnNfbHkyWWJPLWFrYWx3XzJURkpWZ1pLVTdTZDB5dnhfN0ZreXVGay15MEFQVEo4dlhPd3dXUXBFR3J5cTRSU1VtdVQ2dUZxTGdCNFROM3RjdVU0MTZVT1FzWldKbVBUTldFR29FWWV2WTN6X0gwcFR6T0laZmpnU3Z4SnVJS29uY041MFllc0ZHZw?oc=5"
 },
 {
-"id": 3,
-"title": "Rebounding Gulf Exports Keep Oil Prices Near 4-Month Low",
-"summary": "Recovering oil flows from the Persian Gulf are easing concerns about supply disruptions despite continued attacks against tankers, keeping oil prices near the four-month low hit earlier this week. As of European morning trade on Wednesday, the front-month Brent Crude futures were up by 0.28% at $83.",
-"place": "Europe",
-"lat": 50.11,
-"lon": 8.68,
-"cat": "energy",
-"imp": 3,
-"date": "2026-12-16",
-"source": "OilPrice",
-"url": "https://oilprice.com/Latest-Energy-News/World-News/Rebounding-Gulf-Exports-Keep-Oil-Prices-Near-4-Month-Low.html"
-},
-{
-"id": 4,
-"title": "Cut Off From Nvidia, China’s A.I. Companies Fear Becoming ‘Cannon Fodder’ - The New York Times",
-"summary": "Cut Off From Nvidia, China’s A.I. Companies Fear Becoming ‘Cannon Fodder’ The New York Times EXCLUSIVE: Nvidia halts China shipments of several AI chips that meet US export rules, sources say Reuters Nvidia’s Chip Rental Plan Could Reduce Near-Term Revenue, Raise Depreciation The Information Chipmak",
-"place": "New York, US",
-"lat": 41.06,
-"lon": -74.01,
-"cat": "trade",
-"imp": 3,
-"date": "2026-12-16",
-"source": "Google News Business",
-"url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE94OHdPU0lqMWotTHhvMTd4cDJBRmRvREhvUUIwNEFOLXUxSFhhSVhLb0k1d3JVTXk3V2I5Y250WUdkbzR6MEFCLVRLZEVvbFpLc0o3UG9PQ1JVaFYtOVZCWTVpY1BOYWZfWDFBek9vMkNhR1dGNVBzdk5n?oc=5"
-},
-{
-"id": 5,
+"id": 8,
 "title": "US-China trade tensions run high as tariff truce deadline looms",
 "summary": "While the G20 summit in Miami saw the US ink some preliminary trade agreements, a lasting deal with China remains unrealised, with a trade war truce set to expire in early January. Also in this edition: French drivers brace for higher tolls amid a standoff between the government and private highway ",
 "place": "China",
@@ -82,86 +121,34 @@
 "url": "https://www.france24.com/en/tv-shows/business/20261216-us-china-trade-tensions-run-high-as-tariff-truce-deadline-looms"
 },
 {
-"id": 6,
-"title": "Cut Off From Nvidia, China’s A.I. Companies Fear Becoming ‘Cannon Fodder’",
-"summary": "With domestic chip design and manufacture falling short, businesspeople in China lament new U.S. restrictions on exporting chips.",
-"place": "China",
-"lat": 40.25,
-"lon": 116.4,
-"cat": "trade",
+"id": 9,
+"title": "Oman Pitches AI Investors Cheap Power Outside Hormuz",
+"summary": "Oman is betting that sun, wind and a coastline outside the Strait of Hormuz can do for its economy what oil did. Omantel's $1.5 billion data centre in Salalah, announced on Monday, takes the sultanate's AI pipeline to about 1.65 GW of projects worth more than $5.8 billion. Omantel is leading the con",
+"place": "Strait of Hormuz",
+"lat": 26.55,
+"lon": 56.4,
+"cat": "energy",
 "imp": 3,
 "date": "2026-12-16",
-"source": "NYT Business",
-"url": "https://www.nytimes.com/2026/12/16/business/china-nvidia-ai-chips.html"
+"source": "OilPrice",
+"url": "https://oilprice.com/Energy/Natural-Gas/Oman-Pitches-AI-Investors-Cheap-Power-Outside-Hormuz.html"
 },
 {
-"id": 7,
+"id": 10,
 "title": "Canadian Oil and Gas M&A Hits Highest Level Since 2014",
 "summary": "Canadian oil and gas mergers and acquisitions jumped 54% this year to more than C$48.8 billion (US$33.9 billion), as high crude prices and Ottawa's push to expand oil and gas development fuel a wave of consolidation. Data provided to Reuters by Sayer Energy Advisors puts 2026 dealmaking at its highe",
 "place": "Canada",
-"lat": 45.42,
+"lat": 45.77,
 "lon": -75.7,
 "cat": "energy",
-"imp": 3,
+"imp": 2,
 "date": "2026-12-16",
 "source": "OilPrice",
 "url": "https://oilprice.com/Latest-Energy-News/World-News/Canadian-Oil-and-Gas-MA-Hits-Highest-Level-Since-2014.html"
 },
 {
-"id": 8,
-"title": "Why has Australia sold half of its gold reserves?",
-"summary": "Central bank reallocates $4.67bn from gold sales to strengthen currency reserves.",
-"place": "Australia",
-"lat": -35.28,
-"lon": 149.13,
-"cat": "central-banks",
-"imp": 3,
-"date": "2026-12-16",
-"source": "Al Jazeera Economy",
-"url": "https://www.aljazeera.com/news/2026/12/16/why-has-australia-sold-half-of-its-gold-reserves?traffic_source=rss"
-},
-{
-"id": 9,
-"title": "TSMC Selects Texas Site for $22.6 Billion Chip-Making Campus - WSJ",
-"summary": "TSMC Selects Texas Site for $22.6 Billion Chip-Making Campus WSJ TSMC plans $22.6B Texas chip plant, bringing more than 2,000 jobs USA Today Texas lands $22.6B plant from world's largest chipmaker as state offers more incentives The Business Journals TSMC project moves forward as Wellborn SUD works ",
-"place": "Texas, US",
-"lat": 31.0,
-"lon": -99.0,
-"cat": "macro",
-"imp": 3,
-"date": "2026-12-16",
-"source": "Google News Business",
-"url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPdEw1Vmc1NUlEOElJR0JYa1ZHVmdLb3h1VUR1Uno1bUR6bVFmWTBQLVM1aHdmNXZic2hVcTZqUkcyUVlMRzFrNVVRUE9raU9kd2M2WGdyTXhKTkNUV1NRa2FSNmpYb2I2ckdBOVFqOUJJWlA5OGJXNE94Q3NHcHN4eEs3UmVuVHQyMWJRUUcyNV8yQVh2cjFJ?oc=5"
-},
-{
-"id": 10,
-"title": "17% tariff, safe farms, $500 billion goal: Your quick guide to what the India-US trade deal means for you",
-"summary": "",
-"place": "India",
-"lat": 28.61,
-"lon": 77.21,
-"cat": "trade",
-"imp": 2,
-"date": "2026-12-15",
-"source": "Economic Times",
-"url": "https://economictimes.indiatimes.com/news/economy/foreign-trade/17-tariff-safe-farms-500-billion-goal-your-quick-guide-to-what-the-india-us-trade-deal-means-for-you/freeform/136751904/"
-},
-{
 "id": 11,
-"title": "US signs trade deals with Vietnam and India at G20",
-"summary": "Trump says the agreements would lower tariffs on US exports and boost American agriculture, defence and aerospace.",
-"place": "Vietnam",
-"lat": 21.03,
-"lon": 105.85,
-"cat": "trade",
-"imp": 2,
-"date": "2026-12-15",
-"source": "BBC Business",
-"url": "https://www.bbc.co.uk/news/articles/cm62pex2d7q0o?at_medium=RSS&at_campaign=rss"
-},
-{
-"id": 12,
-"title": "India-US interim trade deal targets $500 billion, gives India 17% US tariff",
+"title": "17% tariff, safe farms, $500 billion goal: Your quick guide to what the India-US trade deal means for you",
 "summary": "",
 "place": "India",
 "lat": 28.96,
@@ -170,36 +157,75 @@
 "imp": 2,
 "date": "2026-12-15",
 "source": "Economic Times",
-"url": "https://economictimes.indiatimes.com/news/economy/foreign-trade/india-us-interim-trade-deal-targets-500-billion-gives-india-17-us-tariff/videoshow/136743985.cms"
+"url": "https://economictimes.indiatimes.com/news/economy/foreign-trade/17-tariff-safe-farms-500-billion-goal-your-quick-guide-to-what-the-india-us-trade-deal-means-for-you/freeform/136751904/"
 },
 {
-"id": 13,
+"id": 12,
 "title": "China’s military sought banned Nvidia chips for shadowy air base, records show - The Washington Post",
 "summary": "China’s military sought banned Nvidia chips for shadowy air base, records show The Washington Post China’s Military Orders Nvidia AI Chips for Robots and Drones Despite U.S. Bans | The 10-Point for Dec. 16 WSJ China reportedly has big plans for the banned Nvidia chips it obtained MS NOW Alice Huang ",
 "place": "Washington, US",
-"lat": 38.9,
+"lat": 39.25,
 "lon": -77.04,
 "cat": "shipping",
 "imp": 2,
-"date": "2026-12-16",
+"date": "2026-12-17",
 "source": "Google News Business",
 "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOWnNoVnlTQ3ZMU1VNTV9aQXBreG9NRVdSNlhMd1hWOFowaDZKUXdWM3BjX09NSEZSMlg2ZEtqUW9WODExYW1nbjEzQUVMcEw5MF9CN0N0QV9jTlhkb1BjbGNYamlLOVpzN1p6X2lYTUtlODVBaDJsTGxWOGdkaWt6NkRwb2pIcGN3cDhTajdxcVZNQm81bUlGSTVHQXlPb2dadXpMcFFsb3AxU2duVko3cHBnZGZvZzVKZG1QWDl3?oc=5"
 },
 {
-"id": 14,
-"title": "China's Xi Jinping says Donald Trump told him the US could export more computing chips to China - AP News",
-"summary": "China's Xi Jinping says Donald Trump told him the US could export more computing chips to China AP News AP report: Trump administration says AI is changing jobs so far, not eliminating them, in a new tracker PBS US Labor Department partners with tech giants to track AI’s impact on jobs Crypto Briefi",
-"place": "China",
-"lat": 39.2,
-"lon": 116.4,
-"cat": "trade",
+"id": 13,
+"title": "Oil Glut Forecasts Face a Major Wild Card in 2027 - Crude Oil Prices Today | OilPrice.com",
+"summary": "Oil Glut Forecasts Face a Major Wild Card in 2027 Crude Oil Prices Today | OilPrice.com Oil prices rise 3% on Middle East tanker attacks CNBC Oil settles 3% higher on surprise US crude draw, Middle East tanker attacks Reuters Oil Futures Pick Up From Four-Month Lows WSJ Oil Holds Gain as Iran Tanker",
+"place": "Iran",
+"lat": 35.69,
+"lon": 51.39,
+"cat": "energy",
 "imp": 2,
 "date": "2026-12-16",
 "source": "Google News Business",
-"url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOaE15M1FhcVpCeHdhMEM2TEZSTU85NVk1R0kwZWFCU1lFQ2Nsd0pMLWJ0bVNHa0dsWkIzdGtvTzNvc0U3MHdHY0dkX081WWNPeXZvTEhTNFdGVkNzVHdKNzlzbk4wazhZa01oYmlxc3ZHODB1NWpMZUpMeXhMb0wyeUlCbU1VTVdXQUFZSlpGa2NSZ2RmcFdR?oc=5"
+"url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNUFlRM1VHQ3ZLa21DU3NSS21wa2VnalpOMlFTRzJWQVhSX0RSNkhGTld2LTZPa0lPM2xENzdLZEU5SEpGaDVjb05KQ1M3SzhTTG9LMWZESGtPRktWM0Y4STg2aDFTa3N4dTVIeGJSUXo4R0N4REFfVkJ2el9aMHhDRTU2UFhPQ1FzOUlWUUZIaE1qOXAtWm9F0gGcAUFVX3lxTE9xTWRDR2lpbFpDb0hRUVF5aHhEWTloN1BrNXZMS3NZUDJpV2g0ei1ndUEyanZiaVZWUHJFdjF4Y0ZfZ0VUM21uWWF4WW1VVTlGSkh6ME1xeHNhOGNXd2QwYnFwYXRnM0M4MEVwNUxmUnMwYTFNemhhYmg4cFhqWk5tSmxOcnJnM3hrUE9SOE1DLUdhZXh3TzRUVF9aNg?oc=5"
+},
+{
+"id": 14,
+"title": "New York Fed President Williams points to more rate hikes, cites AI's impact - CNBC",
+"summary": "New York Fed President Williams points to more rate hikes, cites AI's impact CNBC Goldman Sachs shifts Fed rate hike forecast to January after Williams' remarks Reuters Fed’s Williams Says More Rate Hikes Needed to Curb Inflation Yahoo Finance New York Fed’s Williams: Further Tightening Will Likely ",
+"place": "New York, US",
+"lat": 41.06,
+"lon": -74.01,
+"cat": "central-banks",
+"imp": 2,
+"date": "2026-12-15",
+"source": "Google News Business",
+"url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE04NXZfLTlEU3FzVzdkbWlVVmNQUm5EMUV0WW0tY2VCeW9pUTMxZ1RfUkQ3cThhLXBteEpzZ3ZwVkpQZUFValZ0ZWdIVmJZWGhleDRiRzRTUElZYWpDRmpwZHZJNlhXWGxSTmlrR2JBUGdzdVE0UHBuOHNMSS3SAYIBQVVfeXFMTU55VnZRaDUwSzFPWXZRMUY0NVdzRmNjRi1iUEEyNlJJNU96NXNQcG1SZDZNRVV5X01ObTlTWElYcTRaQ3dLVGpSSXgtRXNlQTFfTDFCbTdYUThLU3Rhd2tLUXdRamhoM08xaUp1ZVdsbk9tV2cxNU1BV0I5aElLME94UQ?oc=5"
 },
 {
 "id": 15,
+"title": "Trade deals could lift India’s apparel exports 12-15% annually: Gokaldas Exports MD",
+"summary": "India's textile and apparel exports could grow 12-15% annually, supported by trade agreements and sourcing shifts. Gokaldas Exports expects improved access to the United States, Britain and Canada to increase orders and profit margins. The company earns most revenue from the United States and operat",
+"place": "India",
+"lat": 27.91,
+"lon": 77.21,
+"cat": "trade",
+"imp": 2,
+"date": "2026-12-15",
+"source": "Economic Times",
+"url": "https://economictimes.indiatimes.com/news/economy/foreign-trade/trade-deals-could-lift-indias-apparel-exports-12-15-annually-gokaldas-exports-md/articleshow/136762225.cms"
+},
+{
+"id": 16,
+"title": "Inside the Commerce Dept. as it fast-tracked Nvidia while delaying others - The Washington Post",
+"summary": "Inside the Commerce Dept. as it fast-tracked Nvidia while delaying others The Washington Post State Dept. cable revealed \"systemic, industrial-scale diversion\" of Nvidia chips to China CBS News The Jensen Huang Scandal Was Years in the Making—and Couldn’t Have Happened Without Trump WIRED State Depa",
+"place": "Washington, US",
+"lat": 38.2,
+"lon": -77.04,
+"cat": "macro",
+"imp": 2,
+"date": "2026-12-17",
+"source": "Google News Business",
+"url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNOXdGcmRKNHFIcjFaUUxTdHFtOG03WEdzV1cyeElRWGw3YXhzMzMwZmtJRExVSWxDVGRhTlJ0dnhjclVKUmU0QXNSUjFkS2JvaTRKeVB3ZG93VXBHMVY2LUFJbXAyQ2lERnY2VHhBYjh3eThxaDZvZ1oyckxBVGhEZjhXb3VUc29XUXNDblF1WkJpTXlHbmJ3bGViTEJLWHp3dEhBeEUyYzE5WVU2SExRYWV3X1pEaGxG?oc=5"
+},
+{
+"id": 17,
 "title": "UK inflation rate holds steady as cheaper fuel offsets higher food costs",
 "summary": "Lower prices for diesel and petrol have helped offset higher inflation in food and clothing, the Office for National Statistics said.",
 "place": "United Kingdom",
@@ -212,12 +238,12 @@
 "url": "https://www.bbc.co.uk/news/articles/ck1ewx698w3qo?at_medium=RSS&at_campaign=rss"
 },
 {
-"id": 16,
+"id": 18,
 "title": "India-US trade deal to boost food processing, labour-intensive sector exports: TPCI",
 "summary": "India’s deal with the United States is expected to boost food and labour-intensive exports. The deal places 70% of India’s exports within markets served by its FTA partners. Both countries target $500 billion trade by 2030, from nearly $250 billion in 2025. Export opportunities include processed foo",
 "place": "India",
-"lat": 27.91,
-"lon": 77.21,
+"lat": 28.61,
+"lon": 77.56,
 "cat": "trade",
 "imp": 2,
 "date": "2026-12-16",
@@ -225,20 +251,20 @@
 "url": "https://economictimes.indiatimes.com/news/economy/foreign-trade/india-us-trade-deal-to-boost-food-processing-labour-intensive-sector-exports-tpci/articleshow/136783851.cms"
 },
 {
-"id": 17,
-"title": "Jaishankar calls US-India trade deal 'momentous,' highlights safeguards for sensitive sectors",
-"summary": "India and the United States concluded interim trade negotiations in Miami, advancing bilateral economic relations. Jaishankar said the agreement would expand exports, support farmers, create jobs, and protect sensitive sectors. US officials said procedures would precede signing as countries targeted",
-"place": "India",
-"lat": 28.61,
-"lon": 77.56,
-"cat": "trade",
+"id": 19,
+"title": "Jensen Huang Divorce Speculation As He Discloses More Affairs: Why Wife Lori Huang Could Walk Away With Half - Forbes",
+"summary": "Jensen Huang Divorce Speculation As He Discloses More Affairs: Why Wife Lori Huang Could Walk Away With Half Forbes Jensen Huang, Nvidia CEO, Admitted Sex With More Foreign Women, Prompting Concerns The New York Times Nvidia’s Huang admitted to affairs with more foreign nationals, sources say CNBC N",
+"place": "New York, US",
+"lat": 40.01,
+"lon": -74.01,
+"cat": "macro",
 "imp": 2,
-"date": "2026-12-15",
-"source": "Economic Times",
-"url": "https://economictimes.indiatimes.com/news/economy/foreign-trade/jaishankar-calls-us-india-trade-deal-momentous-highlights-safeguards-for-sensitive-sectors/articleshow/136743910.cms"
+"date": "2026-12-16",
+"source": "Google News Business",
+"url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxOdGhuNVEzbzZwS2w2dk1DM2otVEk3aS1HXzJWRjIwSVplYkVrbVEwNzJRUWo3SWxzbmktV21ZTHUwVzFJV0xhYm4wYlA1bGlUREIyOVNEQmFrMjlUT3F5MFNrNVgtX0dqdXF3b21KZ2RRN0M5eXQzLWhjQWwzdEU5RFZodDFYdlh4TVJxNWFBUUdzMkVTTjFBanJRMVN5QWExaE0tWmI5ZmpkU3M4a3Rwbk5tMy1QV0RkcmJaWUEza2tWU0pKczJ0UlVsOVRnOHBSVG9mbmxzbkw4U01QOWVQV2hmQnBBNl9hdTBrR3I3VU00UUVCZzh2c1BOamNScUJNMUZORUFlZ3djVWRJNjRiLWRR?oc=5"
 },
 {
-"id": 18,
+"id": 20,
 "title": "India's once-in-a-decade government pay revision could force a rethink of its fiscal deficit plans",
 "summary": "Morgan Stanley expects India to pause fiscal consolidation in FY28 and retain the deficit target at 4.3% of GDP as the Eighth Pay Commission adds pressure to government spending. The brokerage estimates the salary and pension revision could cost 0.3%-0.5% of GDP, though stronger tax revenues, lower ",
 "place": "India",
@@ -251,37 +277,37 @@
 "url": "https://economictimes.indiatimes.com/news/economy/finance/indias-once-in-a-decade-government-pay-revision-could-force-a-rethink-of-its-fiscal-deficit-plans/articleshow/136778424.cms"
 },
 {
-"id": 19,
-"title": "Stock market today: Dow, S&P 500, Nasdaq rebound as tech leads, Nvidia and Micron stocks gain - Yahoo Finance",
-"summary": "Stock market today: Dow, S&P 500, Nasdaq rebound as tech leads, Nvidia and Micron stocks gain Yahoo Finance S&P 500 bounces with the help of tech stocks as benchmark tries to avoid going negative for 2026: Live updates CNBC Wall Street gains ground as influential tech stocks lead the market past a t",
-"place": "New York, US",
-"lat": 40.01,
-"lon": -74.01,
-"cat": "markets",
+"id": 21,
+"title": "Cut Off From Nvidia, China’s A.I. Companies Fear Becoming ‘Cannon Fodder’",
+"summary": "With domestic chip design and manufacture falling short, businesspeople in China lament new U.S. restrictions on exporting chips.",
+"place": "China",
+"lat": 40.25,
+"lon": 116.4,
+"cat": "trade",
+"imp": 2,
+"date": "2026-12-16",
+"source": "NYT Business",
+"url": "https://www.nytimes.com/2026/12/16/business/china-nvidia-ai-chips.html"
+},
+{
+"id": 22,
+"title": "Samsung ups Texas investment to $133 billion, will build three more chip fabs - CNBC",
+"summary": "Samsung ups Texas investment to $133 billion, will build three more chip fabs CNBC Samsung Raises U.S. Semiconductor Investment Plans to $133 Billion WSJ Samsung to Spend Up to $133 Billion to Expand US Chipmaking Operations Bloomberg Samsung to increase chips investment in Texas to $133 billion Reu",
+"place": "Texas, US",
+"lat": 31.0,
+"lon": -99.0,
+"cat": "macro",
 "imp": 2,
 "date": "2026-12-16",
 "source": "Google News Business",
-"url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQRnNkWTl3M1B1elZVUU43d0lPSjE1YkJxNHJna2NpZjBoeDNqYk9VZmx0bFRSaU8xdy1BTExMWWpjY2RHUWJVSDgwVDRzTzZEdExLdnhpZlE1VUdvWDFBS1RFTVdCQUJWd3pnY21VaU5rbVJob0ZHRnhObENNYUFha0hlR2JVVUpYTnFzOXhST2Z4aVhiemtXbm9tTldpVzFRc0N5YmZVakpWQ29GUkdHcWpvYlI0c3NGZXMtZzBkYzg1LS03ZGp4VmFseGRSeUFCVms3aw?oc=5"
+"url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE13ZVhFM1E3SlVobWJ4eDdMXy1yWjljdG1TemgwY3g4aEZjMnB6TmVXajZmTzRoTVJ3WmpJX0pZU1VGbmJpaDRqcVlTZHJSeld4UFRIZF8xb295QUZZczZheld5VHFRV0tuLWlNcGQyNWVOLXJSdVNrQtIBfkFVX3lxTE11cURvdFhYX0lCampUNnd0RG9Fa3BRS0E3MG5JdTZLX2JTRUtTN044MnJLOWUtLVg5aEhSbkJHcGMxUDI3RjVVUXpiY3VTSHh6RVhkaFQzNlIzSEdWSXZucHB0MmZQbXBBdl9sMnp4UEJEQVh0RGRHRmRua21FZw?oc=5"
 },
 {
-"id": 20,
-"title": "Hotter-than-expected wholesale inflation keeps Fed rate hike in play for January - Yahoo Finance",
-"summary": "Hotter-than-expected wholesale inflation keeps Fed rate hike in play for January Yahoo Finance Wholesale prices fell 0.1% in November, but core excluding food and energy rose 0.4% CNBC US monthly producer prices ease; underlying trend firmer Reuters Producer prices dropped 0.1% last month on plungin",
-"place": "United States",
-"lat": 39.25,
-"lon": -77.04,
-"cat": "central-banks",
-"imp": 2,
-"date": "2026-12-15",
-"source": "Google News Business",
-"url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQTjJyUGR3S3RXQ1VmaDByenVwelpMeERBQ1lEMnA5TWlzZGdqWWYybHgwX2xtUHlWa2I2ZWxnc1p5T2ZvVWJWM2xuUE9DYy1Nb0FqcTk2MjdQZlRGdkdyNUJjYWZPTDRwTmxOSHBKV3dLZ1kyT192N2pRQ25UX0dmdnUyeTAwX0FjZFFRckpXZWVTclBwWllhbFVxejgyOV9BRHBKNF8zbWtFUUhORE9Eb01Mb2RmUWNsM0U4ZzZBUWJvZHJGdTlYTHFJT1kzdWJqODROal8zVXNUWkND?oc=5"
-},
-{
-"id": 21,
+"id": 23,
 "title": "The key questions US Commerce Secretary Lutnick could face over Nvidia scandal",
 "summary": "Howard Lutnick will testify before the Senate Banking Committee and can expect to be pressed on Nvidia's chips and China.",
 "place": "United States",
-"lat": 38.2,
+"lat": 39.25,
 "lon": -77.04,
 "cat": "macro",
 "imp": 2,
@@ -290,24 +316,63 @@
 "url": "https://www.bbc.co.uk/news/articles/cm742kd8j9qyo?at_medium=RSS&at_campaign=rss"
 },
 {
-"id": 22,
-"title": "The Dow and Nasdaq have erased their 2026 gains. These markets are still ahead - CNBC",
-"summary": "The Dow and Nasdaq have erased their 2026 gains. These markets are still ahead CNBC Stock Market Today: Nasdaq Rises as Chip Stocks Bounce Back — Live Updates WSJ The S&P 500 is having its fourth-worst start to December since 1950, but history says a Santa Claus rally could still be coming Yahoo Fin",
+"id": 24,
+"title": "Scaling a ‘crown jewel’: China pushes cruise ship serial production with Shanghai base",
+"summary": "With two domestically built large cruise ships completed, China is pushing ahead with serial production by constructing a multibillion-yuan manufacturing base in Shanghai, a key step in its efforts to develop a globally competitive cruise shipbuilding industry. China State Shipbuilding Corporation (",
+"place": "Shanghai, China",
+"lat": 31.23,
+"lon": 121.47,
+"cat": "macro",
+"imp": 2,
+"date": "2026-12-17",
+"source": "SCMP Economy",
+"url": "https://www.scmp.com/economy/china-economy/article/3378303/scaling-crown-jewel-china-pushes-cruise-ship-serial-production-shanghai-base"
+},
+{
+"id": 25,
+"title": "Nvidia boss Huang admitted more sexual encounters with foreigners to members of US Congress",
+"summary": "It is likely to intensify scrutiny of Huang just weeks after he was reinstated as the AI giant's chief executive.",
 "place": "United States",
-"lat": 38.9,
-"lon": -76.69,
-"cat": "markets",
+"lat": 38.2,
+"lon": -77.04,
+"cat": "macro",
+"imp": 2,
+"date": "2026-12-17",
+"source": "BBC Business",
+"url": "https://www.bbc.co.uk/news/articles/crly5ke0gx7eo?at_medium=RSS&at_campaign=rss"
+},
+{
+"id": 26,
+"title": "NYT: Jensen Huang admits to sex with more foreign nationals, risks perjury",
+"summary": "PRESS REVIEW – Wednesday, December 16: The New York Times reveals that Nvidia founder Jensen Huang has admitted to affairs with other foreign nationals, which he denied in previous hearings, putting him at risk of perjury. We also look at reactions in Germany after the far-right government of Saxony",
+"place": "New York, US",
+"lat": 40.71,
+"lon": -73.66,
+"cat": "policy",
+"imp": 2,
+"date": "2026-12-16",
+"source": "France 24 Business",
+"url": "https://www.france24.com/en/tv-shows/press-review/20261216-nyt-jensen-huang-admits-to-sex-with-more-foreign-nationals-risks-perjury"
+},
+{
+"id": 27,
+"title": "TSMC Selects Texas Site for $22.6 Billion Chip-Making Campus - WSJ",
+"summary": "TSMC Selects Texas Site for $22.6 Billion Chip-Making Campus WSJ Gov. Abbott looks to cement his legacy with TSMC’s $22 billion Texas buildout plan CNBC TSMC picks Texas for new $22.6 billion chip campus, governor says Reuters Texas Flexes Its Computer Chip Muscle With TSMC and Samsung Expansion The",
+"place": "Texas, US",
+"lat": 31.35,
+"lon": -99.0,
+"cat": "macro",
 "imp": 2,
 "date": "2026-12-16",
 "source": "Google News Business",
-"url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOVjBrV3hUcjdYMENxS1JYWUFmTUVtZ3VXVjhSOVJpbFU4X3BGd0FfM1JUajlocFBhTXo4XzBrMTlFTEtuZHJWd0ViVnFRcUFnbEFMM09LRW5tTXJWa0VTeXJlb1hjMzd4OVFTNHFmMkxJdEoxTlFqbHloaVRyVVFQUjUzS3Y5YzdvbUlJYg?oc=5"
+"url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPdEw1Vmc1NUlEOElJR0JYa1ZHVmdLb3h1VUR1Uno1bUR6bVFmWTBQLVM1aHdmNXZic2hVcTZqUkcyUVlMRzFrNVVRUE9raU9kd2M2WGdyTXhKTkNUV1NRa2FSNmpYb2I2ckdBOVFqOUJJWlA5OGJXNE94Q3NHcHN4eEs3UmVuVHQyMWJRUUcyNV8yQVh2cjFJ?oc=5"
 },
 {
-"id": 23,
+"id": 28,
 "title": "How Nvidia’s Chips Transformed A.I. Technology",
 "summary": "Cade Metz, a technology reporter for The New York Times, explains how Nvidia chips originally built to render graphics in video games have become critical to the artificial intelligence revolution.",
 "place": "New York, US",
-"lat": 40.71,
+"lat": 40.36,
 "lon": -73.66,
 "cat": "shipping",
 "imp": 2,
@@ -316,38 +381,12 @@
 "url": "https://www.nytimes.com/video/business/100000011327119/nvidia-chips-ai.html"
 },
 {
-"id": 24,
-"title": "Why China’s 10-year bond yield has fallen to a record low",
-"summary": "Chinese government bond yields have fallen to a record low as investors turn to safer assets amid economic concerns, while the gap with US Treasury yields remains wide. The yield on China’s 10-year government bonds closed at 1.5 per cent on Tuesday, Ministry of Finance data showed. It fell to 1.485 ",
-"place": "China",
-"lat": 39.9,
-"lon": 116.75,
-"cat": "markets",
-"imp": 2,
-"date": "2026-12-16",
-"source": "SCMP Economy",
-"url": "https://www.scmp.com/business/banking-finance/article/3378286/why-chinas-10-year-bond-yield-has-fallen-record-low"
-},
-{
-"id": 25,
-"title": "The U.S. Has the Chips but China Controls the Robots",
-"summary": "In a world in which supply chains are being weaponized, countries are looking for the next technological choke points that they can control.",
-"place": "China",
-"lat": 39.55,
-"lon": 116.75,
-"cat": "macro",
-"imp": 2,
-"date": "2026-12-16",
-"source": "NYT Business",
-"url": "https://www.nytimes.com/2026/12/15/business/us-china-trade-war-chips-robots.html"
-},
-{
-"id": 26,
+"id": 29,
 "title": "Google Agrees to Pay $1 Billion and Let Students Search Online Without A.I.",
 "summary": "Google agreed to allow students to use its search tools without its artificial intelligence features, part of a settlement with the Federal Trade Commission.",
 "place": "Washington, US",
-"lat": 39.24,
-"lon": -77.04,
+"lat": 38.89,
+"lon": -76.69,
 "cat": "trade",
 "imp": 2,
 "date": "2026-12-16",
@@ -355,59 +394,72 @@
 "url": "https://www.nytimes.com/2026/12/16/technology/google-search-ai-schools.html"
 },
 {
-"id": 27,
-"title": "Trade deals could lift India’s apparel exports 12-15% annually: Gokaldas Exports MD",
-"summary": "India's textile and apparel exports could grow 12-15% annually, supported by trade agreements and sourcing shifts. Gokaldas Exports expects improved access to the United States, Britain and Canada to increase orders and profit margins. The company earns most revenue from the United States and operat",
+"id": 30,
+"title": "Why China’s 10-year bond yield has fallen to a record low",
+"summary": "Chinese government bond yields have fallen to a record low as investors turn to safer assets amid economic concerns, while the gap with US Treasury yields remains wide. The yield on China’s 10-year government bonds closed at 1.5 per cent on Tuesday, Ministry of Finance data showed. It fell to 1.485 ",
+"place": "China",
+"lat": 39.2,
+"lon": 116.4,
+"cat": "markets",
+"imp": 1,
+"date": "2026-12-16",
+"source": "SCMP Economy",
+"url": "https://www.scmp.com/business/banking-finance/article/3378286/why-chinas-10-year-bond-yield-has-fallen-record-low"
+},
+{
+"id": 31,
+"title": "The U.S. Has the Chips but China Controls the Robots",
+"summary": "In a world in which supply chains are being weaponized, countries are looking for the next technological choke points that they can control.",
+"place": "China",
+"lat": 39.9,
+"lon": 116.75,
+"cat": "macro",
+"imp": 1,
+"date": "2026-12-16",
+"source": "NYT Business",
+"url": "https://www.nytimes.com/2026/12/15/business/us-china-trade-war-chips-robots.html"
+},
+{
+"id": 32,
+"title": "The Guardian view on Trump’s G20: a pseudo-event instead of the solutions we need | Editorial",
+"summary": "The US president used the summit in Miami to promote bilateral deals and revel in the spotlight rather than to address urgent challenges When leaders of the countries accounting for about 80% of the world’s GDP and 60% of its population meet , there should be plenty to talk about. Such as the rising",
+"place": "United States",
+"lat": 38.9,
+"lon": -76.69,
+"cat": "deals",
+"imp": 1,
+"date": "2026-12-16",
+"source": "The Guardian Business",
+"url": "https://www.theguardian.com/commentisfree/2026/dec/16/the-guardian-view-on-trumps-g20-a-pseudo-event-instead-of-the-solutions-we-need"
+},
+{
+"id": 33,
+"title": "$500bn US trade deal to meet India's 'needs,' not burden it: minister",
+"summary": "",
 "place": "India",
 "lat": 29.31,
 "lon": 77.56,
 "cat": "trade",
-"imp": 2,
-"date": "2026-12-15",
-"source": "Economic Times",
-"url": "https://economictimes.indiatimes.com/news/economy/foreign-trade/trade-deals-could-lift-indias-apparel-exports-12-15-annually-gokaldas-exports-md/articleshow/136762225.cms"
+"imp": 1,
+"date": "2026-12-17",
+"source": "Nikkei Asia",
+"url": "https://asia.nikkei.com/economy/trade-war/trump-tariffs/500bn-us-trade-deal-to-meet-india-s-needs-not-burden-it-minister"
 },
 {
-"id": 28,
+"id": 34,
 "title": "India and EU fail to conclude investment pact ahead of trade deal signing in Brussels",
 "summary": "India and the European Union have failed to agree on key terms of an investment protection pact, delaying a deal Brussels had hoped to conclude this week, three industry sources briefed on the matter told Reuters.",
 "place": "Brussels, Belgium",
 "lat": 50.85,
 "lon": 4.35,
 "cat": "central-banks",
-"imp": 2,
+"imp": 1,
 "date": "2026-12-15",
 "source": "Economic Times",
 "url": "https://economictimes.indiatimes.com/news/economy/foreign-trade/india-and-eu-fail-to-conclude-investment-pact-ahead-of-trade-deal-signing-in-brussels/articleshow/136760738.cms"
 },
 {
-"id": 29,
-"title": "What is happening to UK prices?",
-"summary": "UK inflation rose in September, pushed up by higher petrol and diesel prices.",
-"place": "United Kingdom",
-"lat": 50.81,
-"lon": -0.13,
-"cat": "macro",
-"imp": 2,
-"date": "2026-12-16",
-"source": "BBC Business",
-"url": "https://www.bbc.co.uk/news/articles/c17rgd8e9gjo?at_medium=RSS&at_campaign=rss"
-},
-{
-"id": 30,
-"title": "Is Christmas more expensive this year?",
-"summary": "Is Christmas more expensive this year? One stallholder at this Canterbury Christmas Market said her costs have \"gone up dramatically”. The UK inflation rate stays at 3.6% in the year to November, the Office for National Statistics has said.",
-"place": "United Kingdom",
-"lat": 51.51,
-"lon": 0.22,
-"cat": "markets",
-"imp": 1,
-"date": "2026-12-16",
-"source": "BBC Business",
-"url": "https://www.bbc.co.uk/news/videos/ckregy49d7nzo?at_medium=RSS&at_campaign=rss"
-},
-{
-"id": 31,
+"id": 35,
 "title": "US trade deal: What does the interim agreement mean for India? 8 key points explained",
 "summary": "",
 "place": "India",
@@ -420,20 +472,85 @@
 "url": "https://economictimes.indiatimes.com/news/economy/foreign-trade/us-trade-deal-what-does-the-interim-agreement-mean-for-india-8-key-points-explained/videoshow/136755880.cms"
 },
 {
-"id": 32,
-"title": "Goldman Sachs Predicts Global Energy Investment Boom After Hormuz Crisis",
-"summary": "Global energy investment in oil and gas supply and infrastructure is set to jump as both exporters and importers seek to mitigate supply risks following the Strait of Hormuz disruption, according to Goldman Sachs. As producers and buyers seek diversification of export outlets and greater energy secu",
-"place": "Strait of Hormuz",
-"lat": 26.55,
-"lon": 56.4,
+"id": 36,
+"title": "India-US trade deal 'protects' farmers, sows seeds for bigger export gains",
+"summary": "India made its proposed USD 500 billion purchase of American products over five years conditional on availability, technical feasibility, and commercial terms, whereas Washington called it a firm commitment. The purchases, covering energy, aircraft, GPUs, and coal, follow PM Modi-Trump talks at the ",
+"place": "India",
+"lat": 28.96,
+"lon": 77.91,
+"cat": "trade",
+"imp": 1,
+"date": "2026-12-15",
+"source": "Economic Times",
+"url": "https://economictimes.indiatimes.com/news/economy/agriculture/india-us-trade-deal-protects-farmers-sows-seeds-for-bigger-export-gains/articleshow/136744417.cms"
+},
+{
+"id": 37,
+"title": "US Chamber, industry bodies hail India trade deal, seek comprehensive pact",
+"summary": "Major US industry bodies, including the US Chamber of Commerce and the US-India Strategic Partnership Forum (USISPF), have welcomed the interim trade agreement between India and the United States, calling it an important step towards a comprehensive bilateral trade pact.",
+"place": "India",
+"lat": 27.91,
+"lon": 77.91,
+"cat": "trade",
+"imp": 1,
+"date": "2026-12-15",
+"source": "Economic Times",
+"url": "https://economictimes.indiatimes.com/news/economy/foreign-trade/us-chamber-industry-bodies-hail-india-trade-deal-seek-comprehensive-pact/articleshow/136745703.cms"
+},
+{
+"id": 38,
+"title": "Trump Warns Against Pushing Jensen Huang’s Chip Genius to China - Bloomberg",
+"summary": "Trump Warns Against Pushing Jensen Huang’s Chip Genius to China Bloomberg Trump on Nvidia and Jensen Huang: 'I don't want to preside over a depression' Yahoo Finance Trump says he spoke to Xi about allegations against Nvidia CEO Jensen Huang CNBC G20 World Leaders Summit in Florida: Day 2 Live Cover",
+"place": "China",
+"lat": 39.55,
+"lon": 116.75,
+"cat": "macro",
+"imp": 1,
+"date": "2026-12-16",
+"source": "Google News Business",
+"url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPM1N5OVU0SWJXRDlkZkdvdWxfdVVoNU0wTXBDcnNNdUJIY0JXOUZidDdKVUliZ2V1UGdxb1g2SzlVcERxaFk5R1pobVctbFl1V0JHVWZUcF9ibjBYYWNPQXN1ZEtkQVg4Y0hRZ3k5UGt2NVpoSlVyZmZuSVl4Z3p0T25uZ05YTnZSV0FsMGg5a1pMQllrS0hZdmNHUkFxeG40Z0w4anRLQU95RUJWWHhEdjAyWDc?oc=5"
+},
+{
+"id": 39,
+"title": "What is happening to UK prices?",
+"summary": "UK inflation rose in September, pushed up by higher petrol and diesel prices.",
+"place": "United Kingdom",
+"lat": 50.81,
+"lon": -0.13,
+"cat": "macro",
+"imp": 1,
+"date": "2026-12-16",
+"source": "BBC Business",
+"url": "https://www.bbc.co.uk/news/articles/c17rgd8e9gjo?at_medium=RSS&at_campaign=rss"
+},
+{
+"id": 40,
+"title": "Why China’s $4bn Push Into the World’s Largest Gas Field Isn’t Paying Off",
+"summary": "Given Qatar’s status as a ‘Major Non-NATO Ally’, news last week that China’s Offshore Oil Engineering Company (COOEC) has started construction of two offshore compression platforms for the emirate’s flagship liquefied natural gas (LNG) North Field Production Sustainability (NFPS) programme, as part ",
+"place": "China",
+"lat": 40.6,
+"lon": 116.75,
 "cat": "energy",
 "imp": 1,
 "date": "2026-12-16",
 "source": "OilPrice",
-"url": "https://oilprice.com/Latest-Energy-News/World-News/1-Goldman-Sachs-Predicts-Global-Energy-Investment-Boom-After-Hormuz-Crisis.html"
+"url": "https://oilprice.com/Energy/Natural-Gas/Why-Chinas-4bn-Push-Into-the-Worlds-Largest-Gas-Field-Isnt-Paying-Off.html"
 },
 {
-"id": 33,
+"id": 41,
+"title": "Is Christmas more expensive this year?",
+"summary": "Is Christmas more expensive this year? One stallholder at this Canterbury Christmas Market said her costs have \"gone up dramatically”. The UK inflation rate stays at 3.6% in the year to November, the Office for National Statistics has said.",
+"place": "United Kingdom",
+"lat": 51.51,
+"lon": 0.22,
+"cat": "markets",
+"imp": 1,
+"date": "2026-12-16",
+"source": "BBC Business",
+"url": "https://www.bbc.co.uk/news/videos/ckregy49d7nzo?at_medium=RSS&at_campaign=rss"
+},
+{
+"id": 42,
 "title": "Geopolitics eclipses costs as top 2027 worry for Hong Kong, Singapore businesses: survey",
 "summary": "Geopolitical risks remain the top concern for businesses in Hong Kong and Singapore heading into 2027, with many already feeling the impact of rising costs this year, according to a new survey. A combined 46 per cent of businesses cited geopolitical issues – including US tariffs, US-China tensions a",
 "place": "Hong Kong",
@@ -446,59 +563,20 @@
 "url": "https://www.scmp.com/business/companies/article/3378267/geopolitics-eclipses-costs-top-2027-worry-hong-kong-singapore-businesses-survey"
 },
 {
-"id": 34,
-"title": "$500bn US trade deal to meet India's 'needs,' not burden it: minister",
-"summary": "",
-"place": "India",
-"lat": 28.96,
-"lon": 77.91,
-"cat": "trade",
+"id": 43,
+"title": "New York AG probes Nvidia board on CEO’s affair",
+"summary": "AG Letitia James is investigating what Nvidia's board and leaders knew about Jensen Huang's extramarital affairs.",
+"place": "New York, US",
+"lat": 41.41,
+"lon": -73.66,
+"cat": "macro",
 "imp": 1,
 "date": "2026-12-16",
-"source": "Nikkei Asia",
-"url": "https://asia.nikkei.com/economy/trade-war/trump-tariffs/500bn-us-trade-deal-to-meet-india-s-needs-not-burden-it-minister"
+"source": "Al Jazeera Economy",
+"url": "https://www.aljazeera.com/economy/2026/12/16/new-york-ag-probes-nvidia-board-on-ceos-affair?traffic_source=rss"
 },
 {
-"id": 35,
-"title": "India-US trade deal 'protects' farmers, sows seeds for bigger export gains",
-"summary": "India made its proposed USD 500 billion purchase of American products over five years conditional on availability, technical feasibility, and commercial terms, whereas Washington called it a firm commitment. The purchases, covering energy, aircraft, GPUs, and coal, follow PM Modi-Trump talks at the ",
-"place": "India",
-"lat": 27.91,
-"lon": 77.91,
-"cat": "trade",
-"imp": 1,
-"date": "2026-12-15",
-"source": "Economic Times",
-"url": "https://economictimes.indiatimes.com/news/economy/agriculture/india-us-trade-deal-protects-farmers-sows-seeds-for-bigger-export-gains/articleshow/136744417.cms"
-},
-{
-"id": 36,
-"title": "US Chamber, industry bodies hail India trade deal, seek comprehensive pact",
-"summary": "Major US industry bodies, including the US Chamber of Commerce and the US-India Strategic Partnership Forum (USISPF), have welcomed the interim trade agreement between India and the United States, calling it an important step towards a comprehensive bilateral trade pact.",
-"place": "India",
-"lat": 28.61,
-"lon": 78.26,
-"cat": "trade",
-"imp": 1,
-"date": "2026-12-15",
-"source": "Economic Times",
-"url": "https://economictimes.indiatimes.com/news/economy/foreign-trade/us-chamber-industry-bodies-hail-india-trade-deal-seek-comprehensive-pact/articleshow/136745703.cms"
-},
-{
-"id": 37,
-"title": "Inside the Commerce Dept. as it fast-tracked Nvidia while delaying others - The Washington Post",
-"summary": "Inside the Commerce Dept. as it fast-tracked Nvidia while delaying others The Washington Post The Jensen Huang Scandal Was Years in the Making—and Couldn’t Have Happened Without Trump WIRED Commerce officials say Nvidia CEO Jensen Huang's clout with Trump slowed export control probes involving China",
-"place": "Washington, US",
-"lat": 38.2,
-"lon": -77.04,
-"cat": "trade",
-"imp": 1,
-"date": "2026-12-16",
-"source": "Google News Business",
-"url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNOXdGcmRKNHFIcjFaUUxTdHFtOG03WEdzV1cyeElRWGw3YXhzMzMwZmtJRExVSWxDVGRhTlJ0dnhjclVKUmU0QXNSUjFkS2JvaTRKeVB3ZG93VXBHMVY2LUFJbXAyQ2lERnY2VHhBYjh3eThxaDZvZ1oyckxBVGhEZjhXb3VUc29XUXNDblF1WkJpTXlHbmJ3bGViTEJLWHp3dEhBeEUyYzE5WVU2SExRYWV3X1pEaGxG?oc=5"
-},
-{
-"id": 38,
+"id": 44,
 "title": "Argentina's Shale Boom Leaves Its Refineries Short of Heavy Crude",
 "summary": "For the first time since 2018, Argentina's state-run YPF is considering importing crude oil, because Vaca Muerta's record shale output is light oil and the heavy crude its refineries were built to run is dwindling. YPF is looking at heavy, low-sulfur crude to replace the domestic Escalante grade, wh",
 "place": "Argentina",
@@ -511,7 +589,7 @@
 "url": "https://oilprice.com/Latest-Energy-News/World-News/Argentinas-Shale-Boom-Leaves-Its-Refineries-Short-of-Heavy-Crude.html"
 },
 {
-"id": 39,
+"id": 45,
 "title": "Families of Sailors Killed in the Strait of Hormuz Face Hurdles to Bring Them Home",
 "summary": "Hammad Obaida was one of at least 31 civilian sailors killed in attacks on ships. His family worked for three months to get his remains sent home.",
 "place": "Strait of Hormuz",
@@ -524,20 +602,7 @@
 "url": "https://www.nytimes.com/2026/12/16/business/iran-war-strait-hormuz-ship-sailors-dead.html"
 },
 {
-"id": 40,
-"title": "New York attorney general investigating Nvidia's Jensen Huang over affair with alleged Chinese asset: Sources - ABC News - Breaking News, Latest News and Videos",
-"summary": "New York attorney general investigating Nvidia's Jensen Huang over affair with alleged Chinese asset: Sources ABC News - Breaking News, Latest News and Videos Exclusive | New York Attorney General Probes Nvidia Over Huang’s Affairs, Megaspeed Dealings WSJ Letitia James Is Investigating Nvidia Where ",
-"place": "New York, US",
-"lat": 40.36,
-"lon": -73.66,
-"cat": "energy",
-"imp": 1,
-"date": "2026-12-16",
-"source": "Google News Business",
-"url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPODIxXzRwcll3WTgtYjYtV0xiSlEyTVpwcWt1aElBTVZNNkNlTllNTEEwdDFiTDdzQWgzdjduZU83dTdhR01Xb0ZiTl90Q2ZIUk5oTVM1dUdfX2Q4RlpocEkwcTRnaFhlSjdEYU5vUzRqX1pPbUtRMVU5ejhaRXdMbnlla0ZfeTlEeWxVNURvMUhyM1FkQUNva0FBekFBRG85NTRrStIBqgFBVV95cUxQS1hNQ1BNd1NqdUR1UGhXck5DOVRoSEFhUENPcnhIbU5XV3pHdkxtMTJTZFlGUlJYbi0xZFFzY0ZUQjdRNXBjXy1VcTlhaXNDZ1hFT083RFRMZ2F5TnB1WTVET3Z2dlZ0WjVUS0dQaWJHQkZqeG90YV8wcTRmbTdaSGhKM1pDclJ2UjZHUkNOYWFwN0kxZy1kSzJYMjFSbjBjWURfWUFGWk5ndw?oc=5"
-},
-{
-"id": 41,
+"id": 46,
 "title": "US Oil Inventory Rise Falters",
 "summary": "Crude oil inventories in the United States saw a decrease of 2.1 million barrels during the week ending December 11, according to new data from the U.S. Energy Information Administration (EIA) released on Wednesday. The decrease brings commercial stockpiles to 422.5 million barrels, according to gov",
 "place": "United States",
@@ -550,24 +615,11 @@
 "url": "https://oilprice.com/Energy/Crude-Oil/US-Oil-Inventory-Rise-Falters.html"
 },
 {
-"id": 42,
-"title": "Electronic Arts Will Merge With Saudi-Owned Savvy Games Group To Form Savvy Entertainment - Game Informer",
-"summary": "Electronic Arts Will Merge With Saudi-Owned Savvy Games Group To Form Savvy Entertainment Game Informer Electronic Arts-Savvy Games Merger Under New Company, Andrew Wilson CEO Variety Saudi wealth fund PIF combines EA, Savvy to create video game giant Reuters Saudi’s PIF to Unite EA and Savvy to Cre",
-"place": "Saudi Arabia",
-"lat": 24.71,
-"lon": 46.68,
-"cat": "deals",
-"imp": 1,
-"date": "2026-12-16",
-"source": "Google News Business",
-"url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQOVB0Z3hlY0hxZXFIdFVrbWhVS2podmozRUJscWtFOHExRFl6WjJVNlQyTE9pYlVORTBvZU96MTQ1VzVFaTRFYmtJZDYzUGNjNlBHRU5Da1hhcDFKSHlycTB3VVM1cllENmxlaW5EWkZ6QUpjVlFKS2FmQXRaNjdRQXRVRnJIVFM0OXZCQ1FYSG9jYlFkbGVMUlVMcnZCaFEzclR2MGNVSmM4Q0dWdUEtZQ?oc=5"
-},
-{
-"id": 43,
+"id": 47,
 "title": "India’s Crude Oil Imports Slump 16% to Three-Month Low",
 "summary": "India’s crude oil imports slumped by 16% in November from October, government data showed on Wednesday, as high October crude prices deterred purchases. Total crude oil imports in India dropped to 19.65 million tons, or about 4.8 million barrels per day (bpd) last month, down from the record high of",
 "place": "India",
-"lat": 28.26,
+"lat": 28.61,
 "lon": 78.26,
 "cat": "energy",
 "imp": 1,
@@ -576,24 +628,24 @@
 "url": "https://oilprice.com/Latest-Energy-News/World-News/Indias-Crude-Oil-Imports-Slump-16-to-Three-Month-Low.html"
 },
 {
-"id": 44,
-"title": "Europe's Gas Price Drops Below €70 for First Time Since September",
-"summary": "Amid record LNG flows into European terminals, Europe’s benchmark natural gas tumbled by 3.6% early on Wednesday in Amsterdam, extending a week-long decline and sending prices to the lowest level in nearly three months. The front-month price at the Dutch Title Transfer Facility (TTF), the benchmark ",
-"place": "Europe",
-"lat": 50.46,
-"lon": 8.68,
-"cat": "energy",
+"id": 48,
+"title": "Chinese electronics chairman quits after US Nvidia chip indictment",
+"summary": "",
+"place": "China",
+"lat": 39.9,
+"lon": 117.1,
+"cat": "macro",
 "imp": 1,
-"date": "2026-12-16",
-"source": "OilPrice",
-"url": "https://oilprice.com/Latest-Energy-News/World-News/Europes-Gas-Price-Drops-Below-70-for-First-Time-Since-September.html"
+"date": "2026-12-17",
+"source": "Nikkei Asia",
+"url": "https://asia.nikkei.com/business/tech/semiconductors/chinese-electronics-chairman-quits-after-us-nvidia-chip-indictment"
 },
 {
-"id": 45,
+"id": 49,
 "title": "‘India charged us a lot’: Trump’s tariff remark comes after India-US trade agreement",
 "summary": "",
 "place": "India",
-"lat": 29.31,
+"lat": 28.26,
 "lon": 78.26,
 "cat": "trade",
 "imp": 1,
@@ -602,51 +654,38 @@
 "url": "https://economictimes.indiatimes.com/news/economy/foreign-trade/india-charged-us-a-lot-trumps-tariff-remark-comes-after-india-us-trade-agreement/videoshow/136774801.cms"
 },
 {
-"id": 46,
+"id": 50,
 "title": "If Wall Street Is Right, Nvidia Stock Will Be Worth This Much in 2027 - The Motley Fool",
-"summary": "If Wall Street Is Right, Nvidia Stock Will Be Worth This Much in 2027 The Motley Fool Jensen Huang's Net Worth Has Taken a Walloping Business Insider Jensen Huang Has Now Lost $100 Billion In Nvidia’s 50% Plummet From Pre-Scandal High Forbes Nvidia: Once-In-A-Decade Opportunity (NASDAQ:NVDA) Seeking",
+"summary": "If Wall Street Is Right, Nvidia Stock Will Be Worth This Much in 2027 The Motley Fool See more headlines & perspectives on Google News",
 "place": "New York, US",
-"lat": 41.41,
-"lon": -73.66,
-"cat": "shipping",
+"lat": 40.71,
+"lon": -73.31,
+"cat": "markets",
 "imp": 1,
 "date": "2026-12-16",
 "source": "Google News Business",
 "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNYUY2LVFqb0dhcF9reDM1WTk1TFlma1FkU2tuWHhKb25BS3BYZEpxSmdyTzI4TmlCeHltZFhDRUhXS0RCQTJZMkVBcVplOHk0NzllSGpJalFBUUlRb3pxVTc4X1doOXFTYmtfUVRuY2FySVhzcXpsc3ZOcklsTzYtSzFUb1BvajRERkh5SlZKZlRKLXhHTWpsMzIxNGFodnZKaWFTX1RZWTVoUXJDQ1N4dA?oc=5"
 },
 {
-"id": 47,
-"title": "High LNG Prices Keep Asia Hooked on Coal",
-"summary": "The spike in LNG prices following the Middle East conflict has prompted Asian countries to boost production and consumption of thermal coal this year, and the trend will likely continue as gas prices remain nearly double compared to last year’s levels. China’s coal production has been essentially fl",
-"place": "China",
-"lat": 40.6,
-"lon": 116.75,
-"cat": "energy",
+"id": 51,
+"title": "Congress let a hemp ban take effect. Now businesses are paying the price - The Hill",
+"summary": "Congress let a hemp ban take effect. Now businesses are paying the price The Hill How the new US hemp ban will affect access to THC gummies and drinks Medical News Today Hemp industry warns NC bill threatens billions in revenue, thousands in jobs Queen City News Georgia will not enforce federal hemp",
+"place": "United States",
+"lat": 39.6,
+"lon": -76.69,
+"cat": "macro",
 "imp": 1,
 "date": "2026-12-16",
-"source": "OilPrice",
-"url": "https://oilprice.com/Latest-Energy-News/World-News/High-LNG-Prices-Keeps-Asia-Hooked-on-Coal.html"
+"source": "Google News Business",
+"url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBiRzNDSFltTHJkMy1BWHZaekJtWktiYUdfamYyLVMzX1hPMTQzT0RwOFp6bmpyMEphNVVkS1g0MTB1YVIxTmpLSmRPQWJjYVBnWUpjbG82c1FrQS1FV2YybC1WNFpjSlk4RVN1WldtdEhEQXFGb3o2NnRfUQ?oc=5"
 },
 {
-"id": 48,
-"title": "NYT: Jensen Huang admits to sex with more foreign nationals, risks perjury",
-"summary": "PRESS REVIEW – Wednesday, December 16: The New York Times reveals that Nvidia founder Jensen Huang has admitted to affairs with other foreign nationals, which he denied in previous hearings, putting him at risk of perjury. We also look at reactions in Germany after the far-right government of Saxony",
-"place": "New York, US",
-"lat": 40.71,
-"lon": -73.31,
-"cat": "policy",
-"imp": 1,
-"date": "2026-12-16",
-"source": "France 24 Business",
-"url": "https://www.france24.com/en/tv-shows/press-review/20261216-nyt-jensen-huang-admits-to-sex-with-more-foreign-nationals-risks-perjury"
-},
-{
-"id": 49,
+"id": 52,
 "title": "The geopolitical stakes of a skills gap",
 "summary": "India’s AI autonomy depends on workers combining expertise with critical thinking, analysis, innovation and judgement. India ranks 40th among 98 countries, while its human-skills course enrolment growth trails comparable global rates. Although AI training enrolments are rising, employers report shor",
 "place": "India",
-"lat": 28.61,
-"lon": 78.61,
+"lat": 29.31,
+"lon": 78.26,
 "cat": "shipping",
 "imp": 1,
 "date": "2026-12-16",
@@ -654,20 +693,7 @@
 "url": "https://economictimes.indiatimes.com/news/economy/policy/the-geopolitical-stakes-of-a-skills-gap/articleshow/136781810.cms"
 },
 {
-"id": 50,
-"title": "Chinese electronics chairman quits after US Nvidia chip indictment",
-"summary": "",
-"place": "China",
-"lat": 39.9,
-"lon": 117.1,
-"cat": "macro",
-"imp": 1,
-"date": "2026-12-16",
-"source": "Nikkei Asia",
-"url": "https://asia.nikkei.com/business/tech/semiconductors/chinese-electronics-chairman-quits-after-us-nvidia-chip-indictment"
-},
-{
-"id": 51,
+"id": 53,
 "title": "Citadel Securities CEO joins calls for justice over slain Chinese chef",
 "summary": "Financial leaders from Wall Street to the cryptocurrency industry have rallied behind Jacky Liang Jiecai, the Chinese immigrant chef whose fatal beating on a New York City subway has galvanised Chinese-Americans to demand a safer city. The latest financial executive to speak out is Peng Zhao, CEO of",
 "place": "China",
@@ -680,7 +706,7 @@
 "url": "https://www.scmp.com/business/banking-finance/article/3378250/citadel-securities-ceo-joins-wall-street-crypto-calls-justice-over-slain-chinese-chef"
 },
 {
-"id": 52,
+"id": 54,
 "title": "Short-dated gilts: why savvy UK savers are flocking to government bonds",
 "summary": "People with a lot of money in traditional deposit accounts can use bonds to pay less tax on their interest High inflation and the prospect of a new savings tax in the UK are creating a dilemma for people with a lot of cash in traditional deposit accounts: where can they look for the best returns? Th",
 "place": "United Kingdom",
@@ -693,7 +719,7 @@
 "url": "https://www.theguardian.com/money/2026/dec/15/short-dated-gilts-uk-savers-government-bonds-pay-less-tax-interest"
 },
 {
-"id": 53,
+"id": 55,
 "title": "Japan's JX Advanced Metals wants to escape copper price trap with chip investment",
 "summary": "",
 "place": "Japan",
@@ -701,12 +727,12 @@
 "lon": 139.75,
 "cat": "commodities",
 "imp": 1,
-"date": "2026-12-16",
+"date": "2026-12-17",
 "source": "Nikkei Asia",
 "url": "https://asia.nikkei.com/business/companies/japan-s-jx-advanced-metals-wants-to-escape-copper-price-trap-with-chip-investment"
 },
 {
-"id": 54,
+"id": 56,
 "title": "Ningbo joins trillion-yuan export club as China’s trade machine defies Western pushback",
 "summary": "Ningbo has become the fourth Chinese city to surpass 1 trillion yuan (US$150 billion) in exports this year, underscoring how China’s export machine continues to drive national growth even as it risks fresh pushback amid fraught trade ties with the West. In a historic first for the city south of Shan",
 "place": "China",
@@ -719,7 +745,7 @@
 "url": "https://www.scmp.com/economy/china-economy/article/3378108/ningbo-joins-trillion-yuan-export-club-chinas-trade-machine-defies-western-pushback"
 },
 {
-"id": 55,
+"id": 57,
 "title": "Hong Kong stocks near 3-week low on AI investment angst and slow China economy",
 "summary": "Hong Kong stocks retreated on Tuesday, with the benchmark gauge hovering around a three-week low, as Oracle’s quarterly results underscored concerns about the durability of artificial-intelligence infrastructure investments and the latest data from China showed growth remained sluggish. The Hang Sen",
 "place": "Hong Kong",
@@ -732,11 +758,11 @@
 "url": "https://www.scmp.com/business/china-business/article/3378091/hong-kong-stocks-near-3-week-low-ai-investment-angst-and-slow-china-economy"
 },
 {
-"id": 56,
+"id": 58,
 "title": "Budget 2027: Where India's economy stands as Sitharaman gets ready for her 10th consecutive Budget",
 "summary": "",
 "place": "India",
-"lat": 28.96,
+"lat": 28.61,
 "lon": 78.61,
 "cat": "policy",
 "imp": 1,
@@ -745,11 +771,11 @@
 "url": "https://economictimes.indiatimes.com/news/economy/indicators/budget-2027-where-indias-economy-stands-as-sitharaman-gets-ready-for-her-10th-consecutive-budget/freeform/136748368/"
 },
 {
-"id": 57,
+"id": 59,
 "title": "India-US trade pact: Key milestones leading to its conclusion",
 "summary": "India and the United States announced the substantial conclusion of an interim bilateral trade agreement on December 14. Talks began in 2025 after leaders set a goal to double bilateral trade to $500 billion by 2030. Negotiations faced tariffs, market-access differences, and US investigations, while",
 "place": "India",
-"lat": 27.91,
+"lat": 28.96,
 "lon": 78.61,
 "cat": "trade",
 "imp": 1,
@@ -758,7 +784,7 @@
 "url": "https://economictimes.indiatimes.com/news/economy/foreign-trade/chronology-of-events-leading-to-substantial-conclusion-of-india-us-interim-trade-pact/articleshow/136745995.cms"
 },
 {
-"id": 58,
+"id": 60,
 "title": "Federal Reserve Board issues enforcement actions with former employee of BancFirst, former employee of Bank of Hawaii, and former employee of Frost Bank",
 "summary": "Federal Reserve Board issues enforcement actions with former employee of BancFirst, former employee of Bank of Hawaii, and former employee of Frost Bank",
 "place": "Washington, US (Fed)",
@@ -771,7 +797,7 @@
 "url": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261211a.htm"
 },
 {
-"id": 59,
+"id": 61,
 "title": "Agencies issue final rules to modernize the regulatory capital framework and maintain the strength of the banking system",
 "summary": "Agencies issue final rules to modernize the regulatory capital framework and maintain the strength of the banking system",
 "place": "Washington, US (Fed)",
@@ -784,7 +810,7 @@
 "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261210a.htm"
 },
 {
-"id": 60,
+"id": 62,
 "title": "ECB selects design for new euro banknotes",
 "summary": "",
 "place": "Frankfurt, Germany (ECB)",
@@ -797,7 +823,7 @@
 "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261214~b573aaf2f2.en.html"
 },
 {
-"id": 61,
+"id": 63,
 "title": "Index-linked Treasury Stock",
 "summary": "Index-linked treasury stocks are gilts issued by the UK Government. They pay out twice a year, with the amount indexed to the Retail Prices Index.",
 "place": "London, UK (BoE)",
@@ -810,7 +836,7 @@
 "url": "https://www.bankofengland.co.uk/news/2026/december/index-linked-treasury-stock-dec-2026"
 },
 {
-"id": 62,
+"id": 64,
 "title": "Announcement of the publication of the Governor's interview transcript",
 "summary": "Statement from the Bank of England",
 "place": "London, UK (BoE)",
@@ -823,7 +849,7 @@
 "url": "https://www.bankofengland.co.uk/news/2026/december/statement-announcing-governors-interview"
 },
 {
-"id": 63,
+"id": 65,
 "title": "New rules ensure safeguards for insurers’ use of funded reinsurance",
 "summary": "The Prudential Regulation Authority (PRA) has today finalised new rules designed to support the safe, long-term use of funded reinsurance, by better reflecting its risks on UK life insurers’ balance sheets.",
 "place": "London, UK (BoE)",
@@ -836,11 +862,24 @@
 "url": "https://www.bankofengland.co.uk/news/2026/december/new-rules-ensure-safeguards-for-insurers-use-of-funded-reinsurance"
 },
 {
-"id": 64,
-"title": "BOJ Current Account Balances by Sector (Nov.)",
+"id": 66,
+"title": "Flow of Funds Accounts (3rd Quarter 2026, Preliminary Figures)",
 "summary": "",
 "place": "Tokyo, Japan (BoJ)",
 "lat": 35.686,
+"lon": 139.772,
+"cat": "central-banks",
+"imp": 1,
+"date": "2026-12-17",
+"source": "Bank of Japan",
+"url": "http://www.boj.or.jp/en/statistics/sj/sj.htm"
+},
+{
+"id": 67,
+"title": "BOJ Current Account Balances by Sector (Nov.)",
+"summary": "",
+"place": "Tokyo, Japan (BoJ)",
+"lat": 36.036,
 "lon": 139.772,
 "cat": "central-banks",
 "imp": 1,
@@ -849,11 +888,11 @@
 "url": "http://www.boj.or.jp/en/statistics/boj/other/cabs/cabs.xlsx"
 },
 {
-"id": 65,
+"id": 68,
 "title": "Tankan (Dec.): Comprehensive Data Set",
 "summary": "",
 "place": "Tokyo, Japan (BoJ)",
-"lat": 36.036,
+"lat": 34.986,
 "lon": 139.772,
 "cat": "central-banks",
 "imp": 1,
@@ -862,20 +901,7 @@
 "url": "http://www.boj.or.jp/en/statistics/tk/tankan12b.htm"
 },
 {
-"id": 66,
-"title": "Bank of Japan Accounts (December 10)",
-"summary": "",
-"place": "Tokyo, Japan (BoJ)",
-"lat": 34.986,
-"lon": 139.772,
-"cat": "central-banks",
-"imp": 1,
-"date": "2026-12-14",
-"source": "Bank of Japan",
-"url": "http://www.boj.or.jp/en/statistics/boj/other/acmai/release/2026/ac261210.htm"
-},
-{
-"id": 67,
+"id": 69,
 "title": "Conversion/Switch of Government of India Dated Securities",
 "summary": "Government of India undertakes conversion/switch operations with market participants as well as with the Reserve Bank with the objective of smoothening its liability profile as well as for market development. As part of these operations, Government has undertaken conversion/switch transactions with ",
 "place": "Mumbai, India (RBI)",
@@ -888,7 +914,7 @@
 "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64206"
 },
 {
-"id": 68,
+"id": 70,
 "title": "Money Market Operations as on December 15, 2026",
 "summary": "(Amount in ₹ crore, Rate in Per cent) MONEY MARKETS @ --> Money Markets @ Volume (One Leg) Weighted Average Rate Range A. Overnight Segment (I+II+III+IV) 7,42,939.55 6.07 4.75-6.75 I. Call Money 15,626.87 6.04 4.80-6.35 II. Triparty Repo 5,19,705.00 6.08 5.86-6.70 III. Market Repo 1,97,952.08 6.03 4",
 "place": "Mumbai, India (RBI)",
@@ -901,7 +927,7 @@
 "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64202"
 },
 {
-"id": 69,
+"id": 71,
 "title": "RBI Issues Amendment Directions on ‘Branch Authorisation’",
 "summary": "The Reserve Bank had reviewed the Business Correspondent framework for banks and had issued the draft Reserve Bank of India (Branch Authorisation) Amendment Directions on April 06, 2026 , for seeking feedback from stakeholders. 2. Feedback received on the above draft Directions has been examined and",
 "place": "Mumbai, India (RBI)",
@@ -914,7 +940,7 @@
 "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64201"
 },
 {
-"id": 70,
+"id": 72,
 "title": "Trade Policy Review: United States of America",
 "summary": "The sixteenth review of the trade policies and practices of the United States of America takes place on 16 and 18 December 2026. The basis for the review is a report by the WTO Secretariat and a report by the Government of the United States of America.",
 "place": "Geneva, Switzerland (WTO)",
@@ -927,7 +953,7 @@
 "url": "https://www.wto.org/english/tratop_e/tpr_e/tpr_usa_16dec26_e.htm"
 },
 {
-"id": 71,
+"id": 73,
 "title": "Norway commits NOK 20 million to promote safe trade, food security in developing countries",
 "summary": "Norway is committing NOK 20 million (approximately CHF 1.7 million) to the Standards and Trade Development Facility (STDF) for the period 2026-2030 through the Norwegian Agency for Development Cooperation (Norad). The multi-year funding will help developing and least-developed countries strengthen t",
 "place": "Geneva, Switzerland (WTO)",
@@ -940,7 +966,7 @@
 "url": "https://www.wto.org/english/news_e/news26_e/pres_14dec26_585_e.htm"
 },
 {
-"id": 72,
+"id": 74,
 "title": "Members address WTO reform, ongoing negotiations at year-end General Council",
 "summary": "WTO members reviewed progress on WTO reform and ongoing negotiations at the final General Council meeting of 2026, held on 11 and 14-15 December. Members broadly supported moving towards more focused, results-oriented reform discussions in 2027, while acknowledging differences over priorities and ap",
 "place": "Geneva, Switzerland (WTO)",
@@ -953,7 +979,7 @@
 "url": "https://www.wto.org/english/news_e/news26_e/gc_11dec26_586_e.htm"
 },
 {
-"id": 73,
+"id": 75,
 "title": "SEC Charges Investment Adviser RTW with Repeat Beneficial Ownership Reporting Violations During Contested Director Election",
 "summary": "The Securities and Exchange Commission today announced settled charges against RTW Investments LP, a registered investment adviser, for failing to disclose significant beneficial ownership positions in Masimo Corporation that it acquired for the purpose…",
 "place": "Washington, US (SEC)",
@@ -966,7 +992,7 @@
 "url": "https://www.sec.gov/newsroom/press-releases/2026-134-sec-charges-investment-adviser-rtw-repeat-beneficial-ownership-reporting-violations-during-contested"
 },
 {
-"id": 74,
+"id": 76,
 "title": "SEC Hosts Examinations Summit With CFTC, FINRA and NFA",
 "summary": "As part of ongoing harmonization efforts, today senior officials from the Securities and Exchange Commission (SEC) and the Commodity Futures Trading Commission (CFTC) participated in a summit with officials from the Financial Industry Regulatory…",
 "place": "Washington, US (SEC)",
@@ -979,7 +1005,7 @@
 "url": "https://www.sec.gov/newsroom/press-releases/2026-133-sec-hosts-examinations-summit-cftc-finra-nfa"
 },
 {
-"id": 75,
+"id": 77,
 "title": "SEC Approves 2027 PCAOB Budget and Accounting Support Fee",
 "summary": "The Securities and Exchange Commission today approved the 2027 budget for the Public Company Accounting Oversight Board (PCAOB) and the related accounting support fee.The 2027 PCAOB budget totals $349.9 million. The 2027 budget reflects a 3.4% ($12.2…",
 "place": "Washington, US (SEC)",
@@ -992,7 +1018,7 @@
 "url": "https://www.sec.gov/newsroom/press-releases/2026-132-sec-approves-2027-pcaob-budget-accounting-support-fee"
 },
 {
-"id": 76,
+"id": 78,
 "title": "Millions urged to take steps to receive £100 Household Energy Payment from government they are entitled to this winter",
 "summary": "Households across the country will receive a letter from the Chancellor with guidance on how to receive their Household Energy Payment.",
 "place": "London, UK (Treasury)",
@@ -1005,7 +1031,7 @@
 "url": "https://www.gov.uk/government/news/millions-urged-to-take-steps-to-receive-100-household-energy-payment-from-government-they-are-entitled-to-this-winter"
 },
 {
-"id": 77,
+"id": 79,
 "title": "New UK-India mayoral partnership for West Midlands to bring investment and growth",
 "summary": "First ever partnership between The West Midlands and Gujarat announced during Chancellor’s visit as devolution plays key role in international diplomacy.",
 "place": "London, UK (Treasury)",
@@ -1018,7 +1044,7 @@
 "url": "https://www.gov.uk/government/news/new-uk-india-mayoral-partnership-for-west-midlands-to-bring-investment-and-growth"
 },
 {
-"id": 78,
+"id": 80,
 "title": "Chancellor India deal to bring UK thousands of jobs and millions in investment",
 "summary": "Thousands of jobs will be created and millions invested into the UK economy thanks to a to a landmark deal with India, the Chancellor has announced.",
 "place": "London, UK (Treasury)",
@@ -1031,11 +1057,37 @@
 "url": "https://www.gov.uk/government/news/chancellor-india-deal-to-bring-uk-thousands-of-jobs-and-millions-in-investment--2"
 },
 {
-"id": 79,
+"id": 81,
+"title": "Statement by President von der Leyen with President Costa and Taoiseach Martin following the European Council meeting of December 2026",
+"summary": "European Commission Statement Brussels, 17 Dec 2026 Indeed, tonight our discussion focused on two of Europe's most pressing issues: securing a free and sovereign Ukraine and strengthening Europe's competitiveness...",
+"place": "Brussels, Belgium (EU)",
+"lat": 50.844,
+"lon": 4.382,
+"cat": "government",
+"imp": 1,
+"date": "2026-12-16",
+"source": "European Commission",
+"url": "https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2865"
+},
+{
+"id": 82,
+"title": "EU priorities for 2027: competitiveness, resilience and affordability",
+"summary": "European Commission Joint press release Brussels, 16 Dec 2026 The Presidents of the EU institutions signed a new Joint Declaration today on their shared legislative priorities: strengthening Europe's competitiveness, security, and social model by end of 2027.",
+"place": "Brussels, Belgium (EU)",
+"lat": 51.194,
+"lon": 4.382,
+"cat": "government",
+"imp": 1,
+"date": "2026-12-16",
+"source": "European Commission",
+"url": "https://ec.europa.eu/commission/presscorner/detail/en/jp_26_2864"
+},
+{
+"id": 83,
 "title": "Statement by President von der Leyen with President Costa and Indian Prime Minister Modi",
 "summary": "European Commission Statement Brussels, 16 Dec 2026 Prime Minister, dear Narendra, António and me, we are truly honoured to welcome you here, at the heart of the European Union. We have just witnessed the signing...",
 "place": "Brussels, Belgium (EU)",
-"lat": 50.844,
+"lat": 50.144,
 "lon": 4.382,
 "cat": "government",
 "imp": 1,
@@ -1044,33 +1096,7 @@
 "url": "https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2861"
 },
 {
-"id": 80,
-"title": "President von der Leyen participates in the G20 Summit in Miami strengthening the EU's geopolitical position",
-"summary": "European Commission News Brussels, 16 Dec 2026 Commission President Ursula von der Leyen was in Miami between Sunday 13 and Tuesday 15 December to participate in the G20 Summit hosted by US President Donald...",
-"place": "Brussels, Belgium (EU)",
-"lat": 51.194,
-"lon": 4.382,
-"cat": "government",
-"imp": 1,
-"date": "2026-12-16",
-"source": "European Commission",
-"url": "https://ec.europa.eu/commission/presscorner/detail/en/ac_26_2856"
-},
-{
-"id": 81,
-"title": "Daily News 16 / 12 / 2026",
-"summary": "European Commission Daily news Brussels, 16 Dec 2026 Commission adopts its December infringement procedures To help citizens and businesses benefit fully from the European Union's legislation, the Commission maint...",
-"place": "Brussels, Belgium (EU)",
-"lat": 50.144,
-"lon": 4.382,
-"cat": "government",
-"imp": 1,
-"date": "2026-12-16",
-"source": "European Commission",
-"url": "https://ec.europa.eu/commission/presscorner/detail/en/mex_26_2853"
-},
-{
-"id": 82,
+"id": 84,
 "title": "Streamlining Mortgage Servicing for Borrowers Experiencing Payment Difficulties; Regulation X",
 "summary": "Rule: The Consumer Financial Protection Bureau (Bureau or CFPB) is amending Regulation X to streamline the loss mitigation review process. This final rule amends Regulation X in five ways. First, it expands the circumstances under which servicers may evaluate incomplete loss mitigation applications.",
 "place": "Washington, US (Federal Register)",
@@ -1083,7 +1109,7 @@
 "url": "https://www.federalregister.gov/documents/2026/12/14/2026-25387/streamlining-mortgage-servicing-for-borrowers-experiencing-payment-difficulties-regulation-x"
 },
 {
-"id": 83,
+"id": 85,
 "title": "Proposed Rule: Child Nutrition Programs: Aligning Program Requirements With the 2025-2030 Dietary Guidelines for Americans",
 "summary": "Proposed Rule: This rulemaking proposes changes to align Child Nutrition Program requirements with the goals of the Dietary Guidelines for Americans, 2025-2030. Several provisions emphasize providing more whole foods, promoting protein foods, limiting highly processed foods, and simplifying Program ",
 "place": "Washington, US (Federal Register)",
@@ -1096,7 +1122,7 @@
 "url": "https://www.federalregister.gov/documents/2026/12/04/2026-24643/proposed-rule-child-nutrition-programs-aligning-program-requirements-with-the-2025-2030-dietary"
 },
 {
-"id": 84,
+"id": 86,
 "title": "Locatable Minerals",
 "summary": "Proposed Rule: The U.S. Department of Agriculture, Forest Service (Agency) is reopening the comment period for the proposed rule, \"Locatable Minerals,\" which published in the Federal Register on February 20, 2026 (91 FR 8316). The proposed rule would revise regulations governing occupancy and use of",
 "place": "Washington, US (Federal Register)",
@@ -1109,7 +1135,7 @@
 "url": "https://www.federalregister.gov/documents/2026/11/27/2026-24129/locatable-minerals"
 },
 {
-"id": 85,
+"id": 87,
 "title": "Restructuring the Governance and Funding Model of the Consolidated Audit Trail",
 "summary": "Proposed Rule: Although the consolidated audit trail (the \"CAT\") continues to be a necessary regulatory tool, its decentralized governance has presented certain challenges to administering the CAT. To address those shortcomings, the Securities and Exchange Commission (the \"Commission\" or the \"SEC\") ",
 "place": "Washington, US (Federal Register)",
@@ -1122,7 +1148,7 @@
 "url": "https://www.federalregister.gov/documents/2026/11/24/2026-23951/restructuring-the-governance-and-funding-model-of-the-consolidated-audit-trail"
 },
 {
-"id": 86,
+"id": 88,
 "title": "Horse Protection Amendments; Extension of Postponement of Regulations",
 "summary": "Rule: On May 8, 2024, we published a final rule amending the horse protection regulations. The final rule was initially scheduled to go into effect on February 1, 2025, except for Sec. 11.19, which was effective on June 7, 2024. On January 28, 2025, we published a postponement of the effective date ",
 "place": "Washington, US (Federal Register)",
@@ -1135,7 +1161,7 @@
 "url": "https://www.federalregister.gov/documents/2026/11/23/2026-23818/horse-protection-amendments-extension-of-postponement-of-regulations"
 },
 {
-"id": 87,
+"id": 89,
 "title": "Supplemental Nutrition Assistance Program: Reforming Categorical Eligibility",
 "summary": "Proposed Rule: Under section 5(a) of the Food and Nutrition Act of 2008, households in which each member receives benefits under a State program funded by Temporary Assistance for Needy Families (TANF) are categorically eligible for the Supplemental Nutrition Assistance Program (SNAP). Current SNAP ",
 "place": "Washington, US (Federal Register)",
