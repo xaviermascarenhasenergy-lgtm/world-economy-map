@@ -1,20 +1,20 @@
 {
-"updated": "2026-12-26T01:18:13Z",
+"updated": "2026-12-26T10:15:43Z",
 "mode": "live",
 "note": "Auto-updated from 23 free news and official feeds and placed by keyword matching, so some pins land on a capital rather than the exact spot.",
 "items": [
 {
 "id": 0,
-"title": "China warns of global economic chaos over US chip law",
-"summary": "Trump has acknowledged that the legislation would \"likely cause a large-scale trade war, and worse\".",
+"title": "Trump says this US institution is America’s ‘biggest problem’ — not China - AL.com",
+"summary": "Trump says this US institution is America’s ‘biggest problem’ — not China AL.com Trump Says the Fed’s Rate Hikes Are a Bigger Problem Than China Yahoo Finance Trump blasts Federal Reserve in bizarre late-night Truth Social rant The Independent Stock Market Today: Dow Jones, S&P 500 Futures Rise Afte",
 "place": "China",
 "lat": 39.9,
 "lon": 116.4,
-"cat": "trade",
+"cat": "central-banks",
 "imp": 3,
-"date": "2026-12-25",
-"source": "BBC Business",
-"url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss"
+"date": "2026-12-24",
+"source": "Google News Business",
+"url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPWTFPaVNPb1JhclZnS2YtTVpwek1qb0l4LXlHZXdsSW1QY1JaQkRhZDF6WjVhbDdkRGE0bFI3dzNPWENjX2NaNDZUY2ZtdmtVUEwyTGZvRkZBNWtBaU9UdW85bHJTN0lQMnVFdjAySUZBbDh5MmxLWGVhLXhqUW9ZMjRiVkVZUWx2UEdsZGxPZThZaEQzN2FmY2w4VDNXNDJPOFRGZVZxUEtDVlpNNmc?oc=5"
 },
 {
 "id": 1,
@@ -31,32 +31,19 @@
 },
 {
 "id": 2,
-"title": "China’s Central Bank Flags Bond-Market Risks After Yields Slide - Bloomberg.com",
-"summary": "China’s Central Bank Flags Bond-Market Risks After Yields Slide Bloomberg.com China's central bank vows to maintain financial market stability Reuters China's PBOC Monetary Policy Committee Meeting First Flags \"Reserve Requirement Ratio\" and \"Market Stabilization Mechanism,\" Fueling Rate-Cut Expecta",
+"title": "China warns of global economic chaos over US chip law",
+"summary": "Trump has acknowledged that the legislation would \"likely cause a large-scale trade war, and worse\".",
 "place": "China",
 "lat": 39.2,
 "lon": 116.4,
-"cat": "central-banks",
-"imp": 3,
-"date": "2026-12-25",
-"source": "Google News Business",
-"url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPaUFZSVlUeHZteHI0MW9vcDlLVGRab2toLVdzQXhCTVQxOGlNTEFlYVU5cnpwU1ZFVkwwbnhmMjh1ZFRTVGQwc0k5czAtZnNzLWpWalZjT1lUbFN0VE1DaThHcnhNTkl6ODJLVDRvOUZ4eGVxSkNkZlFEM2xGQXo5OXdEcDVhVm54SW51N1lpd2VPWnNJWVJnNFgyRnZWb1gxa0F0eE5OY3d2T1Q5T1ZqcDB3dFM?oc=5"
-},
-{
-"id": 3,
-"title": "China warns of \"chaos\" if Trump signs chip exports bill - Axios",
-"summary": "China warns of \"chaos\" if Trump signs chip exports bill Axios Trump to sign bill restricting China's access to AI chips; Beijing threatens retaliation Reuters Trump says he’ll sign bill restricting export of advanced chips CNN China Says US Chip Curbs Will Backfire, Spurring Breakthroughs Bloomberg.",
-"place": "China",
-"lat": 39.9,
-"lon": 116.75,
 "cat": "trade",
 "imp": 3,
 "date": "2026-12-25",
-"source": "Google News Business",
-"url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1CM2VfZmJUbWxETl9LY0Z5TlI1UDlxX3RjYlltR0pPb09RMmNETV9EcFliZTJWZ016ZFNJLS1UM0cwbWtQMFZzVFc5YzBUREMybjhLdVVIdGp3M1BqRExPVVdOelVxYmVYRWtN?oc=5"
+"source": "BBC Business",
+"url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss"
 },
 {
-"id": 4,
+"id": 3,
 "title": "Price Increases Kept Pressure on U.S. Consumers in November",
 "summary": "The Personal Consumption Expenditures index, the Federal Reserve’s preferred inflation gauge, showed a 3.8 percent increase in consumer prices from a year earlier.",
 "place": "United States",
@@ -69,48 +56,35 @@
 "url": "https://www.nytimes.com/2026/12/23/business/economy/inflation-pce-interest-rates.html"
 },
 {
-"id": 5,
-"title": "Trump rails against Fed in late night post before sharing pic with Hollywood icon - The Independent",
-"summary": "Trump rails against Fed in late night post before sharing pic with Hollywood icon The Independent Trump says this US institution is America’s ‘biggest problem’ — not China AL.com Trump Says the Fed’s Rate Hikes Are a Bigger Problem Than China Yahoo Finance Trump blasts Federal Reserve in bizarre lat",
-"place": "Washington, US",
-"lat": 38.89,
-"lon": -77.04,
+"id": 4,
+"title": "China’s Central Bank Flags Bond-Market Risks After Yields Slide - Bloomberg.com",
+"summary": "China’s Central Bank Flags Bond-Market Risks After Yields Slide Bloomberg.com China's central bank vows to maintain financial market stability Reuters China's record-low bond yields are stoking worries of a Japan-style stagnation CNBC China's central bank to keep 'moderately loose' policy Forex Fact",
+"place": "China",
+"lat": 39.9,
+"lon": 116.75,
 "cat": "central-banks",
 "imp": 3,
-"date": "2026-12-24",
+"date": "2026-12-25",
 "source": "Google News Business",
-"url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQVU9OWkxtV0NFZGFmOTJFWnFwcVlCWTEzMUY5YUpCc2RKRThoYUJpS3RIM0F6MkpCQzBNZzd6WVR2S1poQldCR3NWT1NPSlhsb3N5SFJoYWc1Tm5MVDl5ekI1NEtKT2kxeHI1aXltdFJzZEpoVXNOX1BwVmZ3ZDhpdmR0bnlrNjJnb1BpamVwbXBvenhRdmxGZWY5emNuN04yd3Z5ZmNZR2FRLWxjT2V5MjgwVTVGZkU?oc=5"
+"url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPaUFZSVlUeHZteHI0MW9vcDlLVGRab2toLVdzQXhCTVQxOGlNTEFlYVU5cnpwU1ZFVkwwbnhmMjh1ZFRTVGQwc0k5czAtZnNzLWpWalZjT1lUbFN0VE1DaThHcnhNTkl6ODJLVDRvOUZ4eGVxSkNkZlFEM2xGQXo5OXdEcDVhVm54SW51N1lpd2VPWnNJWVJnNFgyRnZWb1gxa0F0eE5OY3d2T1Q5T1ZqcDB3dFM?oc=5"
+},
+{
+"id": 5,
+"title": "India-US trade deal: What India held on to",
+"summary": "India’s interim trade deal with the US is presented as a way to expand market access for exporters while keeping sensitive areas such as agriculture, data localisation and energy policy protected. It also argues that the $500 billion purchase figure is an intention rather than a binding commitment, ",
+"place": "India",
+"lat": 28.61,
+"lon": 77.21,
+"cat": "trade",
+"imp": 3,
+"date": "2026-12-26",
+"source": "Economic Times",
+"url": "https://economictimes.indiatimes.com/news/economy/foreign-trade/india-us-trade-deal-what-india-held-on-to/articleshow/137053854.cms"
 },
 {
 "id": 6,
-"title": "Supply chain ‘chaos’: China warns US against signing export bill",
-"summary": "Beijing says the US export control bill risks creating chaos in international industrial and supply chains.",
-"place": "China",
-"lat": 39.55,
-"lon": 116.75,
-"cat": "trade",
-"imp": 3,
-"date": "2026-12-25",
-"source": "Al Jazeera Economy",
-"url": "https://www.aljazeera.com/economy/2026/12/25/supply-chain-chaos-china-warns-us-against-signing-export-bill?traffic_source=rss"
-},
-{
-"id": 7,
-"title": "Core inflation in Japan's capital hits 1-1/2 year high, cements case for more BOJ hikes - Reuters",
-"summary": "Core inflation in Japan's capital hits 1-1/2 year high, cements case for more BOJ hikes Reuters Tokyo Inflation Exceeds 3%, Keeping BOJ on Track for Hikes Bloomberg.com Stagflation Worsens, Producing Talk of 2% Overnight Interest Rates Japan Economy Watch Japan is open on 25 December 2026, Tokyo CPI",
-"place": "Japan",
-"lat": 35.68,
-"lon": 139.75,
-"cat": "central-banks",
-"imp": 3,
-"date": "2026-12-24",
-"source": "Google News Business",
-"url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQSEJJOVlfaHZPS0tDRkdlWGp1a3NITDVWRGtrUFVJUEhhNVRNUHlpclNvalF4WkdySzdrWDVScjg2M3V1RlVYSlAxSUNkeFZZSFJfOGpLanY5NTltd2FaRlJkOS1Mc29xTjc3WS02VlVPTmx3VVJkWDZqVW9hMnV2eVdCTlhLUVk0REpNSW03NUpTbHZRc2lSd2NxdGlRc01wSGh1dU5nUUlfNDFLNUlvWmF0SjJYRWhQZ3c?oc=5"
-},
-{
-"id": 8,
-"title": "China Uses Spies, Front Companies and Smugglers in Its Hunt for Taiwan’s Chips - The New York Times",
-"summary": "China Uses Spies, Front Companies and Smugglers in Its Hunt for Taiwan’s Chips The New York Times Taiwan’s silicon siege: Raids, blacklists, and the fight over AI chips Jang Tariff Truce Does Not Mean Tech Unlocking: Taiwan Institute of Economic Research Says AI Contract Manufacturing Compliance Cos",
+"title": "Gold to recover in 2027 after savage year-end sell-off, say Wall Street banks - Financial Times",
+"summary": "Gold to recover in 2027 after savage year-end sell-off, say Wall Street banks Financial Times Retail traders see gold as top metal in 2027, Wall Street experts see potential for silver, with platinum and copper under pressure Kitco Banks predict jump in gold price as government deficits rise The Tel",
 "place": "New York, US",
 "lat": 40.71,
 "lon": -74.01,
@@ -118,23 +92,101 @@
 "imp": 3,
 "date": "2026-12-25",
 "source": "Google News Business",
-"url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNbXExaHRoc245STdTLUhlZl9HeUZaZXIzY3FUOFFDNnlqUGp3Yktza1NIQVZjY19fZ2RCVUlLVlJ3cWl6RmZucFFycTMtbFI2blVVUW9qSUh5VzUwOFNnTWttLXJ5LTRuYi1lOGQyU2VQc1RzUHZPbm1oZEVfb0FOZjdjSlZXR2pNMG16bG5xOWJWeW5ndzJR?oc=5"
+"url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPS2V4aGo2SW9JNWNORkhMcElHS09BdlFqZEhIa3NLSWE5SWcwZDlINXV3c2h4YkJvYVBSTXlHbDQyUkF6U3JrU3pYemlldk10OGlGX1k0UVYzbmo4a2t1cXJyaEo2Z3RNOXk0dUlGR1BJY2c2MU1iRzIyYmVtM1Q5U0d5UlU?oc=5"
+},
+{
+"id": 7,
+"title": "U.S. Chip Crackdown Could Buy Time in the A.I. Race With China - The New York Times",
+"summary": "U.S. Chip Crackdown Could Buy Time in the A.I. Race With China The New York Times Chinese AI developers tailor models to domestic chips as US curbs tighten South China Morning Post China’s Scrappy AI Industry Rewires for a World Without Nvidia Chips Bloomberg.com China, Chips and Geopolitics Geopoli",
+"place": "New York, US",
+"lat": 41.06,
+"lon": -74.01,
+"cat": "deals",
+"imp": 3,
+"date": "2026-12-25",
+"source": "Google News Business",
+"url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNUGJCNFBQbEc2YXJLREJTMVpRLUxLQXJBOU5EWjlPN2RaVG9vYUxwbmp5ZTh4bk9jX3NHbDNvdk1LcnRod0VaTF9qMmVjRjM0VXhmSGNLeHBXcXY3S3hXRHNsOTd0dmh3N3F3cS1rbjRLWExvR2xmNWE1anRFc0pERWtrczZfdFlN?oc=5"
+},
+{
+"id": 8,
+"title": "Milei acknowledges recession and softens tone ahead of 2027 campaign",
+"summary": "President Javier Milei acknowledged Argentina's economic difficulties and softened his tone after the toughest year of his term.",
+"place": "Argentina",
+"lat": -34.6,
+"lon": -58.38,
+"cat": "macro",
+"imp": 3,
+"date": "2026-12-26",
+"source": "MercoPress",
+"url": "https://en.mercopress.com/2026/12/26/milei-acknowledges-recession-and-softens-tone-ahead-of-2027-campaign?utm_source=feed&utm_medium=rss&utm_content=economy&utm_campaign=rss"
 },
 {
 "id": 9,
-"title": "Dollar heads for best year since 2022 on Fed rate outlook, yuan gains - Reuters",
-"summary": "Dollar heads for best year since 2022 on Fed rate outlook, yuan gains Reuters Dollar eyes best year since 2022, yuan rises on trade truce CNBC Year-End FX Review: A Major Reversal in Rate Cut Expectations! The U.S. Dollar Stages a Strong Comeback—Is “American Exceptionalism” Making a Return? Moomoo ",
-"place": "United States",
-"lat": 39.25,
-"lon": -77.04,
-"cat": "central-banks",
+"title": "Singapore to Bring Criminal Charges Against Megaspeed",
+"summary": "The data center company at the heart of a scandal involving Nvidia is also under investigation by American authorities over suspected chip smuggling.",
+"place": "Singapore",
+"lat": 1.29,
+"lon": 103.85,
+"cat": "energy",
 "imp": 3,
 "date": "2026-12-24",
-"source": "Google News Business",
-"url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNSTV0bERUNHV5QVIxUUswY01oa2dLVGxHSlVUUHR5VXgzRGZLRTJhbERqM0tCSVJrWjVTY2ZnWXRJZW10UUlyVW1DY1M3M0ZwcmpfNWFZUGlvNU0yMVpTeDV1YmVtQWFCODYyd3pEN2dTdHFVVE13UzZHZi10QTlTaU9rYw?oc=5"
+"source": "NYT Business",
+"url": "https://www.nytimes.com/2026/12/24/business/singapore-megaspeed-nvidia.html"
 },
 {
 "id": 10,
+"title": "Megaspeed is facing criminal charges in Singapore - NBC News",
+"summary": "Megaspeed is facing criminal charges in Singapore NBC News Megaspeed, linked to Nvidia in chip smuggling probe, to face criminal charges in Singapore CBS News Megaspeed International to be charged in Singapore court on Monday Yahoo Finance Singapore appoints inspector as Megaspeed investigation wide",
+"place": "Singapore",
+"lat": 1.64,
+"lon": 103.85,
+"cat": "energy",
+"imp": 3,
+"date": "2026-12-24",
+"source": "Google News Business",
+"url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOOEM0aUVPeFlYMTV1eFVST2kyNEd0QzlDUjluRk5HWmdVT2VFSW1RRVpaUTAtQV9FdEplMV9aZjkwQ0lBdEtrMzNXeTlHVXpiazBOYzRDMkNyWW9yMnpOc1FQQzZ1eGhCeWRnc3l3SXd0YW1zWWpGTUNabkZfZGRCc3lmQkJMa3VBblp5b3ptanBiUVNUUktRS1JsRXFmQ1ZsYWc?oc=5"
+},
+{
+"id": 11,
+"title": "China warns of \"chaos\" if Trump signs chip exports bill - Axios",
+"summary": "China warns of \"chaos\" if Trump signs chip exports bill Axios See more headlines & perspectives on Google News",
+"place": "China",
+"lat": 39.55,
+"lon": 116.75,
+"cat": "trade",
+"imp": 2,
+"date": "2026-12-25",
+"source": "Google News Business",
+"url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1CM2VfZmJUbWxETl9LY0Z5TlI1UDlxX3RjYlltR0pPb09RMmNETV9EcFliZTJWZ016ZFNJLS1UM0cwbWtQMFZzVFc5YzBUREMybjhLdVVIdGp3M1BqRExPVVdOelVxYmVYRWtN?oc=5"
+},
+{
+"id": 12,
+"title": "War and inflation define uncertain future prospects for Iranians",
+"summary": "Job losses, energy crises, and food shortages amplify hardships for Iranians caught in a cycle of economic instability.",
+"place": "Iran",
+"lat": 35.69,
+"lon": 51.39,
+"cat": "macro",
+"imp": 2,
+"date": "2026-12-26",
+"source": "Al Jazeera Economy",
+"url": "https://www.aljazeera.com/news-analysis/2026/12/26/war-and-inflation-define-uncertain-future-prospects-for-iranians?traffic_source=rss"
+},
+{
+"id": 13,
+"title": "India scores 3 trade deals with US, EU and Canada, but what's in store now?",
+"summary": "",
+"place": "Canada",
+"lat": 45.42,
+"lon": -75.7,
+"cat": "trade",
+"imp": 2,
+"date": "2026-12-26",
+"source": "Nikkei Asia",
+"url": "https://asia.nikkei.com/economy/trade/india-scores-3-trade-deals-with-us-eu-and-canada-but-what-s-in-store-now"
+},
+{
+"id": 14,
 "title": "Nvidia AI GPUs blocked from China are showing up on the resale market, with whole servers listed as \"ready to ship\" - TechSpot",
 "summary": "Nvidia AI GPUs blocked from China are showing up on the resale market, with whole servers listed as \"ready to ship\" TechSpot How Super Micro, Nvidia’s Oldest Ally, Became a Back Door For Chinese Chip Smuggling The New York Times Cancelled Nvidia orders spark glut in secondhand AI chip market The Gua",
 "place": "China",
@@ -147,11 +199,24 @@
 "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxObWRNVTlWX1NIU19DS05SU0VoNDVibjM2aTZGZGx0c2dtcWNtSVJjN05QZ1l6elBXMERESGNFeFdKMFdqM3ZPVTgxWTRUUVpUbkF3WHhWLWExbjFNV3l4dzlkWkJlSTlHWlZKQml4SXJ3Z2NJVXdsUDI1cURoT1d4RDBGc0YxdjBjMFY5WFJkVGh4YXB2eXhkLTVn?oc=5"
 },
 {
-"id": 11,
+"id": 15,
+"title": "From AI crash to El Niño: five threats to the global economy in 2027",
+"summary": "The world showed more resilience than expected in 2026, but a range of forces could upset its stability The global economy weathered a tumultuous 2026 better than feared, buoyed up by the AI investment boom. Here, we look at some of the key questions that will determine whether that resilience can c",
+"place": "United States",
+"lat": 39.25,
+"lon": -77.04,
+"cat": "macro",
+"imp": 2,
+"date": "2026-12-26",
+"source": "The Guardian Business",
+"url": "https://www.theguardian.com/business/2026/dec/26/ai-crash-el-nino-threats-global-economy-2027"
+},
+{
+"id": 16,
 "title": "OpenAI’s Altman warns AI has reached a turning point, urges stronger federal oversight - AP News",
 "summary": "OpenAI’s Altman warns AI has reached a turning point, urges stronger federal oversight AP News Sam Altman Wants a Federal Agency to Cap How Smart AI Can Get Yahoo Finance Sam Altman proposes a new federal agency, says AI safety 'requires the attention of the federal government' TechCrunch It’s Hard ",
 "place": "Washington, US",
-"lat": 39.24,
+"lat": 38.89,
 "lon": -77.04,
 "cat": "policy",
 "imp": 2,
@@ -160,20 +225,7 @@
 "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOV1BLM09sNGI0NHVQaktWMGFlMXpjM1FWQnNZeDZud0tkZFZEWnh2WGlMR1piY0tEcVAwN0tpcUk5X0JjbjZJbHkzdUhPSHJsTmNNdTVSNndTOHlyYVpfajJ2VUJHODIyZmpsQk9jTUFPRkI1dF9nRWd5Y0xQbllsdkhqUkhhMHo4RWJ5RGNYQ19CdThWT2lLamdPMFE?oc=5"
 },
 {
-"id": 12,
-"title": "From a KOSPI boom to K-pop AI: How the technology reshaped South Korea in 2026",
-"summary": "South Korea’s AI boom reshaped chip workers’ pay, drew students to semiconductor degrees and brought AI into public services and pop culture.",
-"place": "South Korea",
-"lat": 37.57,
-"lon": 126.98,
-"cat": "macro",
-"imp": 2,
-"date": "2026-12-24",
-"source": "CNBC Economy",
-"url": "https://www.cnbc.com/2026/12/24/south-korea-ai-boom-2026.html"
-},
-{
-"id": 13,
+"id": 17,
 "title": "Why the UK property market’s ‘tale of two halves’ is expected to continue in 2027",
 "summary": "Inflation has stymied sales in southern England as talk of a ‘quiet property crash’ in London splits opinion The “tale of two halves” in the British property market is forecast to carry on into 2027, with prices in northern England and Scotland expected to keep rising – but warnings of a “silent hou",
 "place": "United Kingdom",
@@ -186,7 +238,7 @@
 "url": "https://www.theguardian.com/business/2026/dec/25/why-uk-property-market-north-south-fluctuations-expected-to-continue-in-2027"
 },
 {
-"id": 14,
+"id": 18,
 "title": "Qatar, Sitting on Its Own Massive Reservoir of Gas, Is Buying From America",
 "summary": "Before the war, Qatar shipped virtually all its seaborne natural gas through the Strait of Hormuz. It has been forced into a different strategy.",
 "place": "Qatar",
@@ -199,89 +251,11 @@
 "url": "https://www.nytimes.com/2026/12/25/business/qatar-lng-us-iran-war.html"
 },
 {
-"id": 15,
-"title": "Japan Approves Record Draft Defense Budget with VLS Submarine Plans - Naval News",
-"summary": "Japan Approves Record Draft Defense Budget with VLS Submarine Plans Naval News Japan approves a record $82.8 billion defense budget, ramping up drones and stealth strike AP News Japan's record budget rides tax windfall, but long-term fiscal risks loom Reuters Japan’s Industry Ministry to Get $44 Bil",
-"place": "Japan",
-"lat": 36.03,
-"lon": 139.75,
-"cat": "policy",
-"imp": 2,
-"date": "2026-12-25",
-"source": "Google News Business",
-"url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOWDRuVnpSakdDMXhKdjBjWG9aLXREUm14TlpjLS1FWm5xQ0p3MHVDdlFaOUVFcEkwcnpBOThMYmdOYU1FNkF6MlRfcURiakkxNlRFc3Y2R2RUX21vNmt5WGxWdFFRZHh2SDd0alN3WGNxdEZfOEp3TmJNcTVFZDdpem1YQlZWMDZhdTFXS1FLMk1MenIzTHZNQg?oc=5"
-},
-{
-"id": 16,
-"title": "How is Iran exporting oil despite the US naval blockade?",
-"summary": "US asserts naval blockade halts Iran's crude exports, while Tehran explores unofficial routes and diversifies exports.",
-"place": "Iran",
-"lat": 35.69,
-"lon": 51.39,
-"cat": "energy",
-"imp": 2,
-"date": "2026-12-25",
-"source": "Al Jazeera Economy",
-"url": "https://www.aljazeera.com/news/2026/12/25/how-is-iran-exporting-oil-despite-the-us-naval-blockade?traffic_source=rss"
-},
-{
-"id": 17,
-"title": "China Stocks Erase Rally Sparked by Authorities’ Rare Midday Vow - Bloomberg.com",
-"summary": "China Stocks Erase Rally Sparked by Authorities’ Rare Midday Vow Bloomberg.com Chinese shares close lower Friday chinadailyhk China's A-Share Indexes Close Lower; Shanghai Composite Falls Below 3,560 as Rare Earth Sector Surges Against the Trend BigGo Finance China’s AI Dreams Meet Shanghai’s Stock ",
-"place": "China",
-"lat": 39.9,
-"lon": 117.1,
-"cat": "markets",
-"imp": 2,
-"date": "2026-12-25",
-"source": "Google News Business",
-"url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOQmx6V3owaUtWcHBTYktiZjJZRjc4eGl3dHVCYjQ5U3ZKRXlabTdVcFJGX2d3b0pFdERXTzVVRF9rVXh4d0NZVmtfbXk5aXVpYVJ4c2l3VmMyZVlHb0hKTmhEaEFSRC1vMHlPOVRwbC01eGdUSVlxRGZPVVVKTnRySGdSbjJEdEhVRzN4NmwtT2VZQ21DaTU4UXpWYXk4OEw0WEE2TnhPZEZ2WVJxdll3eG1ud2s?oc=5"
-},
-{
-"id": 18,
-"title": "Singapore to Bring Criminal Charges Against Megaspeed",
-"summary": "The data center company at the heart of a scandal involving Nvidia is also under investigation by American authorities over suspected chip smuggling.",
-"place": "Singapore",
-"lat": 1.29,
-"lon": 103.85,
-"cat": "energy",
-"imp": 2,
-"date": "2026-12-24",
-"source": "NYT Business",
-"url": "https://www.nytimes.com/2026/12/24/business/singapore-megaspeed-nvidia.html"
-},
-{
 "id": 19,
-"title": "UK faces biggest drop in real wages since Liz Truss premiership, economists warn",
-"summary": "Inflation expected to outpace wage growth in 2027, adding to pressure on Andy Burnham to ease cost of living Workers in the UK are facing the biggest drop in real wages since Liz Truss was prime minister, economists have warned, as the cost of living crisis sparked by the Iran war intensifies. Four ",
-"place": "United Kingdom",
-"lat": 51.86,
-"lon": -0.13,
-"cat": "policy",
-"imp": 2,
-"date": "2026-12-24",
-"source": "The Guardian Business",
-"url": "https://www.theguardian.com/money/2026/dec/24/biggest-drop-real-wages-since-liz-truss-economists-warn"
-},
-{
-"id": 20,
-"title": "Denmark’s ‘aggressive’ green targets not holding back economy, says minister",
-"summary": "Lars Aagaard says fears about climate goals proven wrong amid near-record employment, growth and low public debt The pursuit of the world’s “most aggressive” national climate target is not holding back Denmark’s economy, according to the country’s growth minister. Lars Aagaard, the former climate mi",
-"place": "Denmark",
-"lat": 55.68,
-"lon": 12.57,
-"cat": "policy",
-"imp": 2,
-"date": "2026-12-24",
-"source": "The Guardian Business",
-"url": "https://www.theguardian.com/world/2026/dec/24/denmark-aggressive-green-targets-economy-minister-lars-aagaard"
-},
-{
-"id": 21,
 "title": "How Super Micro, Nvidia’s Oldest Ally, Became a Back Door For Chinese Chip Smuggling",
 "summary": "Super Micro has become a liability for Nvidia, pulling it deeper into investigations of $2.5 billion in sales of servers and restricted chips to Chinese buyers.",
 "place": "China",
-"lat": 40.25,
+"lat": 39.9,
 "lon": 117.1,
 "cat": "macro",
 "imp": 2,
@@ -290,111 +264,85 @@
 "url": "https://www.nytimes.com/2026/12/24/technology/nvidia-supermicro-chip-smuggling.html"
 },
 {
-"id": 22,
-"title": "Trump says he will approve crackdown on Chinese access to advanced AI chips",
-"summary": "President said he will not veto Congress-approved bill and decision on military action in Cuba will come in few weeks Donald Trump said on Thursday that he would approve a crackdown on Chinese access to sensitive American chip technology and sign into law new US restrictions on the export of AI chip",
+"id": 20,
+"title": "China Stocks Erase Rally Sparked by Authorities’ Rare Midday Vow - Bloomberg.com",
+"summary": "China Stocks Erase Rally Sparked by Authorities’ Rare Midday Vow Bloomberg.com Chinese shares close lower Friday chinadailyhk China's A-Share Indexes Close Lower; Shanghai Composite Falls Below 3,560 as Rare Earth Sector Surges Against the Trend BigGo Finance China’s AI Dreams Meet Shanghai’s Stock ",
 "place": "China",
-"lat": 39.2,
+"lat": 40.25,
 "lon": 117.1,
-"cat": "trade",
+"cat": "markets",
 "imp": 2,
 "date": "2026-12-25",
-"source": "The Guardian Business",
-"url": "https://www.theguardian.com/us-news/2026/dec/24/trump-china-chip-crackdown-cuba-military"
+"source": "Google News Business",
+"url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOQmx6V3owaUtWcHBTYktiZjJZRjc4eGl3dHVCYjQ5U3ZKRXlabTdVcFJGX2d3b0pFdERXTzVVRF9rVXh4d0NZVmtfbXk5aXVpYVJ4c2l3VmMyZVlHb0hKTmhEaEFSRC1vMHlPOVRwbC01eGdUSVlxRGZPVVVKTnRySGdSbjJEdEhVRzN4NmwtT2VZQ21DaTU4UXpWYXk4OEw0WEE2TnhPZEZ2WVJxdll3eG1ud2s?oc=5"
 },
 {
-"id": 23,
-"title": "The oil crisis is entering a dangerous new phase - UnHerd",
-"summary": "The oil crisis is entering a dangerous new phase UnHerd Oil prices to fall in 2027 as Middle East exports return, Wall Street banks forecast Financial Times A nerve-wracking holiday oil surplus Axios Asia fuel oil faces downside risk in early 2027 as supplies improve Reuters The biggest wildcard in ",
-"place": "United States",
-"lat": 38.2,
-"lon": -77.04,
-"cat": "energy",
+"id": 21,
+"title": "Humanoid's factory robots are about to start 16-hour days in Germany - TechSpot",
+"summary": "Humanoid's factory robots are about to start 16-hour days in Germany TechSpot Europe bets on factory know-how in AI robot race against US, China Reuters How Europe’s auto industry fuels humanoid robot growth Automotive News GRAIL Paper Urges Europe to Scale Frontier Robotics Beyond Pilots Unite.AI W",
+"place": "Germany",
+"lat": 52.52,
+"lon": 13.4,
+"cat": "macro",
+"imp": 2,
+"date": "2026-12-25",
+"source": "Google News Business",
+"url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQbGNmQkMtdEpNY3Y1MWNucWQ0eVd0V0VKLXlXaTJwWDJtYWo3MndmYm5kVVpLa193NWtzWmQ0LVBrLU1vdjRhTmcxOHh2alNtRUhaRzlqUDFQNmxSYU1yTzhzQzU2QzJ3MEhJSE1Ia2FwUUpSbUlYd0JPRm44UWtWY3EzNmdFTjFjY3U4d2lGZEJKX043?oc=5"
+},
+{
+"id": 22,
+"title": "Core inflation in Japan's capital hits 1-1/2 year high, cements case for more BOJ hikes - Reuters",
+"summary": "Core inflation in Japan's capital hits 1-1/2 year high, cements case for more BOJ hikes Reuters Tokyo Inflation Exceeds 3%, Keeping BOJ on Track for Hikes Bloomberg.com Japan is open on 25 December 2026, Tokyo CPI data is due investingLive Stagflation Worsens, Producing Talk of 2% Overnight Interest",
+"place": "Japan",
+"lat": 35.68,
+"lon": 139.75,
+"cat": "macro",
 "imp": 2,
 "date": "2026-12-24",
 "source": "Google News Business",
-"url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNTHYwZ2dxSkZkX0xFWU15YzNwdmZ5WVFCbzZURDRJb0NpMXVNWEU2Tjl3SUJEWUdyQnhIbFJPdGMwdEJBTjNnSFh5QnRzVDVERnRQUGNnWVJsN1N4MU1WcFhhYzA5Vm1XOEFIVF93ZmdmeGNJRlg0bVFyWkZIZm94aEs5QQ?oc=5"
+"url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQSEJJOVlfaHZPS0tDRkdlWGp1a3NITDVWRGtrUFVJUEhhNVRNUHlpclNvalF4WkdySzdrWDVScjg2M3V1RlVYSlAxSUNkeFZZSFJfOGpLanY5NTltd2FaRlJkOS1Mc29xTjc3WS02VlVPTmx3VVJkWDZqVW9hMnV2eVdCTlhLUVk0REpNSW03NUpTbHZRc2lSd2NxdGlRc01wSGh1dU5nUUlfNDFLNUlvWmF0SjJYRWhQZ3c?oc=5"
 },
 {
-"id": 24,
-"title": "China plans to boost spending next year to prop up economy - Reuters",
-"summary": "China plans to boost spending next year to prop up economy Reuters China Pledges Faster Fiscal Spending in 2027 to Bolster Economy Bloomberg.com China to expand fiscal spending in 2027 to bolster growth, improve livelihoods CGTN China to raise pensions for all despite looming retirement wave South C",
-"place": "China",
-"lat": 39.9,
-"lon": 117.45,
-"cat": "macro",
-"imp": 1,
-"date": "2026-12-25",
-"source": "Google News Business",
-"url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNOFZiZlVHelJNUjRra2JfazkwV2l3ZDFNUTdvZWcyMU9LUmxXMWU4NV8tSUJFbGtfdW1CWElDdVhqWkdwZnVqOF8tZUtaWENoUjBQaFJ0ZGFlbnI1NEdwX1BNSXI4eWNORlI1STNJdmJELTBjQnU4N1ozeXYwZ2hMbWtIcVdHXy0yXzcxTWtSSFFIbEhPZ1haVGpOTEZQTTdLcEt3?oc=5"
-},
-{
-"id": 25,
+"id": 23,
 "title": "Oil Gives Back War Premium After Tanker Attacks Spark Rally",
 "summary": "Oil traders put the war premium back into crude this week after attacks on tankers and reported strikes on Saudi energy facilities raised the risk to Middle East supply. By Wednesday, sellers were taking some of it back out after President Donald Trump said the U.S. had no immediate plan for new mil",
 "place": "Saudi Arabia",
 "lat": 24.71,
 "lon": 46.68,
 "cat": "energy",
-"imp": 1,
+"imp": 2,
 "date": "2026-12-24",
 "source": "OilPrice",
 "url": "https://oilprice.com/Energy/Oil-Prices/Oil-Gives-Back-War-Premium-After-Tanker-Attacks-Spark-Rally.html"
 },
 {
-"id": 26,
-"title": "Trump directs administration to explore ways to curb white-collar job offshoring - The Hill",
-"summary": "Trump directs administration to explore ways to curb white-collar job offshoring The Hill India's Nasscom urges Trump's offshoring review to include broader benefits of global tech operations Reuters 2,500 Offices, $100 Billion: Trump's Crackdown Could Hit 30 Lakh Indian Jobs NDTV Trump Targets Krog",
-"place": "India",
-"lat": 28.61,
-"lon": 77.21,
-"cat": "macro",
-"imp": 1,
-"date": "2026-12-25",
-"source": "Google News Business",
-"url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQQjU0NGtvUzhiZzQwYUNrNzhxLU5zN1hsR3ZWdjN5THBSUjRSY09wM0NGR1BrWTlIeWRMRmRnZ1NqVXd4Q2QyUVM5aURQcUpRRWdxRXhPZFdfc0c0SXJtNmdSTE1YYjVpcHV6MmdkcktYbHkyT1MtS0JGdm9jVWxRNDI0cGdZU05qdXo4YldQNHJ4c2t2bHJzbl9Bd09HdWh0c2tKdF9FRdIBrAFBVV95cUxPeVQ2YVdxQ21lUDR6NTJ6aTRoaGhuZFdGYXRsRWtlQTROQzloMjBueGU4dFREZWR3SjZNd0JVZ2lTVVJhcnVPRUlMZUEyMndLWmRLV2Z5WXg0THZ6VzdselM1a1NKT0lHcnZhMnhJSWFkZTE4UlVKdmhXWGtYTC1XckdFV0JuQjZyd0J3YUtvRVVIdkE2c0hHUlhLQk5CZURjcVcySWQ3UEJOWEhl?oc=5"
-},
-{
-"id": 27,
-"title": "India scores 3 trade deals with US, EU and Canada, but what's in store now?",
-"summary": "",
-"place": "Canada",
-"lat": 45.42,
-"lon": -75.7,
-"cat": "trade",
-"imp": 1,
-"date": "2026-12-26",
-"source": "Nikkei Asia",
-"url": "https://asia.nikkei.com/economy/trade/india-scores-3-trade-deals-with-us-eu-and-canada-but-what-s-in-store-now"
-},
-{
-"id": 28,
+"id": 24,
 "title": "Federal Reserve Board announces that its additional capital requirement for the largest and most complex banks will be maintained at 2026 levels through December 31, 2027, until its final rule revising the requirement takes effect",
 "summary": "Federal Reserve Board announces that its additional capital requirement for the largest and most complex banks will be maintained at 2026 levels through December 31, 2027, until its final rule revising the requirement takes effect",
 "place": "Washington, US (Fed)",
 "lat": 38.893,
 "lon": -77.046,
 "cat": "central-banks",
-"imp": 1,
+"imp": 2,
 "date": "2026-12-21",
 "source": "Federal Reserve",
 "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261221a.htm"
 },
 {
-"id": 29,
+"id": 25,
 "title": "ECB updates macroprudential policy strategy for banking sector focusing on build-up of releasable capital buffers",
 "summary": "",
 "place": "Frankfurt, Germany (ECB)",
 "lat": 50.109,
 "lon": 8.703,
 "cat": "central-banks",
-"imp": 1,
+"imp": 2,
 "date": "2026-12-21",
 "source": "European Central Bank",
 "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261221_1~3342f1c4a1.en.html"
 },
 {
-"id": 30,
+"id": 26,
 "title": "Eurosystem position paper outlines concrete proposals related to upcoming reform of EU prudential framework",
 "summary": "",
 "place": "Frankfurt, Germany (ECB)",
@@ -407,7 +355,7 @@
 "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261221~54ea4b183b.en.html"
 },
 {
-"id": 31,
+"id": 27,
 "title": "Philip R. Lane: The December 2026 monetary policy decision",
 "summary": "",
 "place": "Frankfurt, Germany (ECB)",
@@ -420,7 +368,7 @@
 "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261221~52c73f342b.en.pdf"
 },
 {
-"id": 32,
+"id": 28,
 "title": "Minutes of the Meeting of the Court of Directors held on 22 October 2026",
 "summary": "The Bank's Court of Directors acts as a unitary board, setting the organisation's strategy and budget and taking key decisions on resourcing and appointments. Required to meet a minimum seven times per year, it has five executive members from the Bank and up to nine non-executive members.",
 "place": "London, UK (BoE)",
@@ -433,7 +381,7 @@
 "url": "https://www.bankofengland.co.uk/minutes/2026/december/court-minutes-22-october-2026"
 },
 {
-"id": 33,
+"id": 29,
 "title": "Bank of England statement: Persia International Bank Plc",
 "summary": "Statement from the Bank of England",
 "place": "London, UK (BoE)",
@@ -446,7 +394,7 @@
 "url": "https://www.bankofengland.co.uk/news/2026/december/bank-of-england-statement-persia-international-bank-plc"
 },
 {
-"id": 34,
+"id": 30,
 "title": "Minutes of the Money Market Committee meeting – December 2026",
 "summary": "The Money Markets Committee is a forum for market participants and authorities to discuss the UK unsecured deposits and funding market and securities lending and repo markets.",
 "place": "London, UK (BoE)",
@@ -459,7 +407,7 @@
 "url": "https://www.bankofengland.co.uk/minutes/2026/money-markets-committee-minutes-december-2026"
 },
 {
-"id": 35,
+"id": 31,
 "title": "Liquidity Indicators in the JGB Markets (November)",
 "summary": "",
 "place": "Tokyo, Japan (BoJ)",
@@ -472,7 +420,7 @@
 "url": "http://www.boj.or.jp/en/paym/bond/ryudo.pdf"
 },
 {
-"id": 36,
+"id": 32,
 "title": "Minutes of the Twenty-fifth Round of the \"Bond Market Group\" Meetings (December 7-8, 2026)",
 "summary": "",
 "place": "Tokyo, Japan (BoJ)",
@@ -485,7 +433,7 @@
 "url": "http://www.boj.or.jp/en/paym/bond/mbond_list/mbond261224.pdf"
 },
 {
-"id": 37,
+"id": 33,
 "title": "Speech by Governor UEDA at the Meeting of Councillors of Keidanren (AI and Japan's Economy)",
 "summary": "",
 "place": "Tokyo, Japan (BoJ)",
@@ -498,7 +446,7 @@
 "url": "http://www.boj.or.jp/en/about/press/koen_2026/ko261224a.htm"
 },
 {
-"id": 38,
+"id": 34,
 "title": "Reserve Bank of India – Bulletin Weekly Statistical Supplement – Extract",
 "summary": "1. Reserve Bank of India - Liabilities and Assets* (₹ Crore) Item 2025 2026 Variation Dec. 19 Dec. 11 Dec. 18 Week Year 1 2 3 4 5 4 Loans and Advances 4.1 Central Government 0 0 0 0 0 4.2 State Governments 32271 24075 21238 -2837 -11032 * Data are provisional; difference, if any, is due to rounding ",
 "place": "Mumbai, India (RBI)",
@@ -511,7 +459,7 @@
 "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64256"
 },
 {
-"id": 39,
+"id": 35,
 "title": "RBI Bulletin – December 2026",
 "summary": "Today, the Reserve Bank released the December 2026 issue of its monthly Bulletin. The Bulletin includes three speeches, four articles and current statistics. The four articles are: I. State of the Economy; II. Monetary Indicators and Their Information Content for Policy: Evidence from Pre- and Post-",
 "place": "Mumbai, India (RBI)",
@@ -524,7 +472,7 @@
 "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64254"
 },
 {
-"id": 40,
+"id": 36,
 "title": "Reserve Money and Money Supply for the fortnight ended on December 15, 2026",
 "summary": "The Reserve Bank has today released data on Reserve Money and Money Supply for the fortnight ended on December 15, 2026. Ajit Prasad Deputy General Manager (Communications) Press Release: 2026-2027/1774",
 "place": "Mumbai, India (RBI)",
@@ -537,7 +485,7 @@
 "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64252"
 },
 {
-"id": 41,
+"id": 37,
 "title": "Republic of Korea gives CHF 61,500 to WTO Global Trust Fund and Chairs Programme",
 "summary": "The Republic of Korea has contributed just under CHF 61,500 to the WTO to help build trade capacity in developing economies and least-developed countries (LDCs). The contribution consists of CHF 32,902 to the Global Trust Fund and CHF 28,597 to support academic institutions in developing economies t",
 "place": "Geneva, Switzerland (WTO)",
@@ -550,7 +498,7 @@
 "url": "https://www.wto.org/english/news_e/news26_e/tech_22dec26_591_e.htm"
 },
 {
-"id": 42,
+"id": 38,
 "title": "Services domestic regulation disciplines enter into force for the Philippines",
 "summary": "On 22 December, the WTO disciplines on services domestic regulation took legal effect for the Philippines following the completion of a certification procedure concerning improvements to the Philippines' Schedule of Specific Commitments under the General Agreement on Trade in Services (GATS). These ",
 "place": "Geneva, Switzerland (WTO)",
@@ -563,7 +511,7 @@
 "url": "https://www.wto.org/english/news_e/news26_e/jssdr_22dec26_592_e.htm"
 },
 {
-"id": 43,
+"id": 39,
 "title": "WTO and OECD issue updated reference bilateral dataset on trade in services",
 "summary": "The WTO and the Organisation for Economic Co-operation and Development (OECD) have released updated data on bilateral trade in services, covering over 200 economies from 2005 to 2025. The Balanced Trade in Services (BaTIS) dataset, available on the WTO Global Services Trade Data Hub, provides insigh",
 "place": "Geneva, Switzerland (WTO)",
@@ -576,7 +524,7 @@
 "url": "https://www.wto.org/english/news_e/news26_e/serv_21dec26_590_e.htm"
 },
 {
-"id": 44,
+"id": 40,
 "title": "SEC Charges Broad Street Capital Markets, Its CEO, and Head Trader, and SRN Advisors and Its Co-Founders in $68 Million Fraud Scheme",
 "summary": "The Securities and Exchange Commission today charged Holmdel, New Jersey-based Broad Street Capital Markets LLC, its founder and CEO Andrew Adderly, as well as registered Huntingdon Valley, Pennsylvania-based investment adviser SRN Advisors LLC and its…",
 "place": "Washington, US (SEC)",
@@ -589,7 +537,7 @@
 "url": "https://www.sec.gov/newsroom/press-releases/2026-137-sec-charges-broad-street-capital-markets-its-ceo-head-trader-srn-advisors-its-co-founders-68-million"
 },
 {
-"id": 45,
+"id": 41,
 "title": "Bloomberg, LSEG and Tradeweb to support trading in UK digital instrument",
 "summary": "The government has confirmed that Bloomberg and Tradeweb will support trading and pricing of DIGIT, as the UK moves towards issuing the G7’s first digitally native sovereign bond.",
 "place": "London, UK (Treasury)",
@@ -602,7 +550,7 @@
 "url": "https://www.gov.uk/government/news/bloomberg-lseg-and-tradeweb-to-support-trading-in-uk-digital-instrument"
 },
 {
-"id": 46,
+"id": 42,
 "title": "Recommendations for the Prudential Regulation Committee: 2026 response",
 "summary": "Letter from the Governor of the Bank of England to the Chancellor of the Exchequer responding to the Treasury’s November 2024 recommendations to the Prudential Regulation Committee.",
 "place": "London, UK (Treasury)",
@@ -615,7 +563,7 @@
 "url": "https://www.gov.uk/government/publications/recommendations-for-the-prudential-regulation-committee-2026-response"
 },
 {
-"id": 47,
+"id": 43,
 "title": "Statement by President von der Leyen on the violation of the Finnish airspace",
 "summary": "European Commission Statement Brussels, 25 Dec 2026 On Christmas Day, we receive worrying confirmation of yet another violation of European airspace. This time, by a missile charged with explosives, very likely from Russia, flying over Finnish territory.",
 "place": "Brussels, Belgium (EU)",
@@ -628,7 +576,7 @@
 "url": "https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2927"
 },
 {
-"id": 48,
+"id": 44,
 "title": "Statement by the President of the European Commission, the President of the European Council, the President of France, the Chancellor of Germany, the President of the Council of Ministers of Italy, and the Prime Ministers of Poland and the United Kingdom",
 "summary": "European Commission Statement Brussels, 24 Dec 2026 We welcome the holiday ceasefires in Ukraine announced by President Trump from December 24th through December 26th, from December 31st through January 2nd and f...",
 "place": "Brussels, Belgium (EU)",
@@ -641,7 +589,7 @@
 "url": "https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2925"
 },
 {
-"id": 49,
+"id": 45,
 "title": "Daily News 23 / 12 / 2026",
 "summary": "European Commission Daily news Brussels, 23 Dec 2026 Commission disburses more than €38 billion to Bulgaria, Croatia, Greece, Hungary, the Netherlands and Poland under NextGenerationEU * Today, the European Commis...",
 "place": "Brussels, Belgium (EU)",
@@ -654,7 +602,7 @@
 "url": "https://ec.europa.eu/commission/presscorner/detail/en/mex_26_2921"
 },
 {
-"id": 50,
+"id": 46,
 "title": "The Trade-Through Rule and Locked and Crossed Markets Provisions of Regulation NMS",
 "summary": "Rule: The Securities and Exchange Commission (\"Commission\" or \"SEC\") is adopting amendments to Regulation NMS (\"Regulation NMS\") under the Securities Exchange Act of 1934 (\"Exchange Act\") to rescind the trade-through rule for NMS stocks, the provision regarding locking and crossing quotations for NM",
 "place": "Washington, US (Federal Register)",
@@ -667,7 +615,7 @@
 "url": "https://www.federalregister.gov/documents/2026/12/23/2026-26206/the-trade-through-rule-and-locked-and-crossed-markets-provisions-of-regulation-nms"
 },
 {
-"id": 51,
+"id": 47,
 "title": "Rescinding Regulations for Loans for Minority Business Enterprises Seeking DOE Contracts and Assistance",
 "summary": "Rule: The U.S. Department of Energy (DOE) is further extending the effective date of the direct final rule \"Rescinding Regulations for Loans for Minority Business Enterprises Seeking DOE Contracts and Assistance,\" published on May 16, 2025.",
 "place": "Washington, US (Federal Register)",
@@ -680,7 +628,7 @@
 "url": "https://www.federalregister.gov/documents/2026/12/22/2026-26017/rescinding-regulations-for-loans-for-minority-business-enterprises-seeking-doe-contracts-and"
 },
 {
-"id": 52,
+"id": 48,
 "title": "Strengthening Integrity and Reducing Retailer Fraud in the Supplemental Nutrition Assistance Program (SNAP)",
 "summary": "Proposed Rule: This rule proposes to improve SNAP integrity by updating regulations for SNAP retailer eligibility, participation, and compliance through new eligibility criteria for nonfood stores and greater retailer eligibility verification measures at application as well as increased disqualifica",
 "place": "Washington, US (Federal Register)",
@@ -693,7 +641,7 @@
 "url": "https://www.federalregister.gov/documents/2026/12/22/2026-26010/strengthening-integrity-and-reducing-retailer-fraud-in-the-supplemental-nutrition-assistance-program"
 },
 {
-"id": 53,
+"id": 49,
 "title": "Export Administration Regulations: Combined Space Reform (CSR)",
 "summary": "Rule: This interim final rule (IFR) is a deregulatory action to advance the President's directives to strengthen U.S. leadership in space commerce, spur commercial innovation, and streamline federal regulations of the space sector. For example, The National Space Transportation Policy of August 20, ",
 "place": "Washington, US (Federal Register)",
@@ -706,7 +654,7 @@
 "url": "https://www.federalregister.gov/documents/2026/12/21/2026-25903/export-administration-regulations-combined-space-reform-csr"
 },
 {
-"id": 54,
+"id": 50,
 "title": "Child Nutrition Programs: Aligning Program Requirements With the 2025-2030 Dietary Guidelines for Americans",
 "summary": "Proposed Rule: The USDA Food and Nutrition Administration is extending the public comment period for the proposed rule, \"Child Nutrition Programs: Aligning Program Requirements With the 2025-2030 Dietary Guidelines for Americans,\" which was published in the Federal Register on December 4, 2026, at 9",
 "place": "Washington, US (Federal Register)",
@@ -719,7 +667,7 @@
 "url": "https://www.federalregister.gov/documents/2026/12/21/2026-25892/child-nutrition-programs-aligning-program-requirements-with-the-2025-2030-dietary-guidelines-for"
 },
 {
-"id": 55,
+"id": 51,
 "title": "Broker-Dealer Financial Responsibility Rules as Applied to Tokenized Securities and Non-Security Crypto Assets",
 "summary": "Proposed Rule: The Securities and Exchange Commission (\"Commission\" or \"SEC\") proposes to amend the net capital, customer protection, books and records, reporting, notification, and securities count rules for broker-dealers under the Securities Exchange Act of 1934 (\"Exchange Act\"). The Commission i",
 "place": "Washington, US (Federal Register)",
