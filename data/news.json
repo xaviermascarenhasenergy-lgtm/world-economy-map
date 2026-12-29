@@ -1,23 +1,10 @@
 {
-"updated": "2026-12-29T17:22:58Z",
+"updated": "2026-12-29T23:45:27Z",
 "mode": "live",
 "note": "Auto-updated from 23 free news and official feeds and placed by keyword matching, so some pins land on a capital rather than the exact spot.",
 "items": [
 {
 "id": 0,
-"title": "Oil Prices Rise as Fresh Tanker Attacks Rock the Strait of Hormuz",
-"summary": "Crude oil prices moved higher today after two new attacks on tankers in the Strait of Hormuz and a report of an Iranian naval drone that was destroyed by U.S. forces on suspicion of attempting to lay mines in the strait. At the time of writing, Brent crude was trading at $91.21 per barrel, and West ",
-"place": "Strait of Hormuz",
-"lat": 26.55,
-"lon": 56.4,
-"cat": "energy",
-"imp": 3,
-"date": "2026-12-29",
-"source": "OilPrice",
-"url": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Rise-as-Fresh-Tanker-Attacks-Rock-the-Strait-of-Hormuz.html"
-},
-{
-"id": 1,
 "title": "How Megaspeed Became a Conduit for Nvidia Chips to China",
 "summary": "Internal documents show how the Megaspeed executive Alice Huang, with help from Mr. Huang and others, turned her obscure Singaporean company into a conduit for American A.I. chips to China.",
 "place": "China",
@@ -28,6 +15,19 @@
 "date": "2026-12-29",
 "source": "NYT Business",
 "url": "https://www.nytimes.com/2026/12/29/technology/nvidia-jensen-huang-megaspeed-china-ai-chips.html"
+},
+{
+"id": 1,
+"title": "How Megaspeed Became a Conduit for Nvidia Chips to China - The New York Times",
+"summary": "How Megaspeed Became a Conduit for Nvidia Chips to China The New York Times Jensen Huang forced Washington to get serious on China. Here come the consequences CNN Anthony Scaramucci Says US Government Could ‘Keep Pounding’ Nvidia’s Jensen Huang Until He Quits If China Chip Allegations Prove True Yah",
+"place": "New York, US",
+"lat": 40.71,
+"lon": -74.01,
+"cat": "energy",
+"imp": 3,
+"date": "2026-12-29",
+"source": "Google News Business",
+"url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQM3RvREZWSWxUa3czTG81X2N6SVFQQ2VjZ0FveFJxSXVsVjUwWmhhR2lJbFpLSGdoaUw4aHBmZUlTaE5iMkp4ZkV1NjlYQWhuQk13NVZJVk1rN0IxWHp2RnNVMDNWUkNtekJKYjZWdXBDSXkxLTQ2TVNvbEt3X1V3NVZCcXNQYnQ0QXRIaUVvMnJOd05COHJwQ0stbw?oc=5"
 },
 {
 "id": 2,
@@ -44,23 +44,23 @@
 },
 {
 "id": 3,
-"title": "How Megaspeed Became a Conduit for Nvidia Chips to China - The New York Times",
-"summary": "How Megaspeed Became a Conduit for Nvidia Chips to China The New York Times See more headlines & perspectives on Google News",
-"place": "New York, US",
-"lat": 40.71,
-"lon": -74.01,
+"title": "Singapore Charges Megaspeed in Nvidia Chip Diversion Case - The New York Times",
+"summary": "Singapore Charges Megaspeed in Nvidia Chip Diversion Case The New York Times Singapore charges Megaspeed in case linked to Nvidia chip smuggling The Washington Post Singapore Charges Megaspeed Over Transfer of Servers With Nvidia AI Chips WSJ Firm once run by Jensen Huang’s suspected Chinese spy lov",
+"place": "Singapore",
+"lat": 1.29,
+"lon": 103.85,
 "cat": "energy",
 "imp": 3,
-"date": "2026-12-29",
+"date": "2026-12-28",
 "source": "Google News Business",
-"url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQM3RvREZWSWxUa3czTG81X2N6SVFQQ2VjZ0FveFJxSXVsVjUwWmhhR2lJbFpLSGdoaUw4aHBmZUlTaE5iMkp4ZkV1NjlYQWhuQk13NVZJVk1rN0IxWHp2RnNVMDNWUkNtekJKYjZWdXBDSXkxLTQ2TVNvbEt3X1V3NVZCcXNQYnQ0QXRIaUVvMnJOd05COHJwQ0stbw?oc=5"
+"url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNLV9RRmU5cTFFVHhzVDU5RkxFdmFWbEtCdHJZUkgzZUhXVldudHJaOVZHb3BWRjVHb2FWaHBEUVZHQnoxcGtOdmZ4Z21yY2FuT2xLQUpUekNlcEd0NkxITWEteVNJNWI4U250azlEX0tnM1NiX2g0cVZ2N05LRkM0M2VR?oc=5"
 },
 {
 "id": 4,
 "title": "Hormuz Tensions Keep Brent Above $90 Into Year-End",
 "summary": "Persistent drone strikes in the Strait of Hormuz limited Brent’s downside in thin holiday trading as oil markets largely shrugged off Trump’s attack on Cuba. Russia’s LNG Turns East as Europe Shuts the Door to Moscow - The European Union’s ban on Russian liquefied natural gas is taking full effect o",
 "place": "Strait of Hormuz",
-"lat": 26.9,
+"lat": 26.55,
 "lon": 56.4,
 "cat": "energy",
 "imp": 3,
@@ -70,45 +70,6 @@
 },
 {
 "id": 5,
-"title": "Oil prices steady, though Hormuz tanker attacks revive supply concerns - Reuters",
-"summary": "Oil prices steady, though Hormuz tanker attacks revive supply concerns Reuters Oil prices steady, though Hormuz tanker attacks revive some supply concerns CNBC Oil Steadies With US-Iran Deadlock and Attacks on Ships in Focus Bloomberg.com Oil Futures End Mixed Ahead of Holiday Weekend WSJ Crude Oil ",
-"place": "Strait of Hormuz",
-"lat": 25.85,
-"lon": 56.4,
-"cat": "energy",
-"imp": 3,
-"date": "2026-12-29",
-"source": "Google News Business",
-"url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPc2lIcTZLdTJpUDFtQ2JUTlp0LThNbUVjZ094RHE1X2ZmSmJ1LS16ZFNoYkFRZjFIelpYaEpMYmlIVkxsZ2RVLUNuazFSc0FWRDdrYnpTMDBTQ2dSMWFrc3NHY0tSNjNwQ0RLZGdyLXZONkJsV3dHX1NQdU1LSU5Gd2w1SFQyWTdBREs0OVBGX0I0VjJZVFNZYkhyVmljYTZ5ZEE?oc=5"
-},
-{
-"id": 6,
-"title": "Treasury yields rise, leaving 10-year yield above 5%, as investors look ahead to Fed minutes - CNBC",
-"summary": "Treasury yields rise, leaving 10-year yield above 5%, as investors look ahead to Fed minutes CNBC Treasuries Fall as Attack on Cuba Fuels Fiscal, Inflation Fears Bloomberg.com Treasury and European Bond Yields Climb Due to Geopolitical Concerns WSJ Nasdaq Futures Slip as Rising Bond Yields Weigh on ",
-"place": "Europe",
-"lat": 50.11,
-"lon": 8.68,
-"cat": "central-banks",
-"imp": 3,
-"date": "2026-12-29",
-"source": "Google News Business",
-"url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9hYnhlVmdsRzBiYzN1NHpnd3VFRmdscm1wUXBaeFdiVEJQeEhpQlRKN0RkMk5mNkQ0a3RMdEFHcm9GNnhvRXZLd2FFMUxvQ1MyREdDRzlUQzBQdWV6UDM2ZmtOWkZMZDltUkZ4Nk1JMDYxb0HSAXhBVV95cUxNMC03ZG1SeWk2Nkk5ZFlaRHluRnJ4WDVtQzJVX21YMTZVNWR6clFGWVdPSktyQnduYWdnanBzdk5BWkluTTdSWUJ3cUxNMS1TdEppbGdnbVZYTmhsR3JDWU1XNTNXSXpDLXo2WnVadlRWdmE0WW9SY1o?oc=5"
-},
-{
-"id": 7,
-"title": "Singapore Charges Megaspeed in Nvidia Chip Diversion Case",
-"summary": "The city-state is under mounting pressure to demonstrate that it is not a conduit for advanced American technology that Washington is trying to keep out of China’s hands.",
-"place": "Singapore",
-"lat": 1.29,
-"lon": 103.85,
-"cat": "energy",
-"imp": 3,
-"date": "2026-12-28",
-"source": "NYT Business",
-"url": "https://www.nytimes.com/2026/12/28/business/singapore-megaspeed-charges.html"
-},
-{
-"id": 8,
 "title": "China's DeepSeek, Moonshot AI adopt Huawei chips to cut Nvidia reliance",
 "summary": "",
 "place": "China",
@@ -121,61 +82,61 @@
 "url": "https://asia.nikkei.com/business/technology/artificial-intelligence/china-s-deepseek-moonshot-ai-adopt-huawei-chips-to-cut-nvidia-reliance"
 },
 {
-"id": 9,
-"title": "Singapore charges Megaspeed over Nvidia chip transfers - Financial Times",
-"summary": "Singapore charges Megaspeed over Nvidia chip transfers Financial Times Singapore charges Megaspeed in case linked to Nvidia chip smuggling The Washington Post Firm once run by Jensen Huang’s suspected Chinese spy lover faces charges in alleged $162M server scheme New York Post Singapore hits Megaspe",
+"id": 6,
+"title": "U.S. stock futures slide: Cuba bombing hurts airline shares as Trump rails against lack of international support - Fortune",
+"summary": "U.S. stock futures slide: Cuba bombing hurts airline shares as Trump rails against lack of international support Fortune Stock market today: Dow, S&P 500, Nasdaq decline as Micron leads chip stocks lower, Treasury yields rise Yahoo Finance Markets shrug off U.S. strike on Cuba CNBC US Stock Futures ",
+"place": "United States",
+"lat": 38.9,
+"lon": -77.04,
+"cat": "shipping",
+"imp": 3,
+"date": "2026-12-29",
+"source": "Google News Business",
+"url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNZGFPWnI1RUVJdFh6RjJlek01QkNPQkx5LUFPRll2Y3Q1NDRjc0hhVk55aG1CV1A3TmFicnRTcjludVNycjh6dG1IZmhYd1RPUlJkY3d2QXlrdm9PLUNTYS1WZjR0dG1SeEU0emJYWW1UOVYwaU9jbW9GQjFoaGNaWnpSbXc?oc=5"
+},
+{
+"id": 7,
+"title": "Analysts Question Cuba's Threat to U.S. Oil and LNG Exports",
+"summary": "The U.S. strikes on Cuba this Monday prompted a brief spike in oil prices due to the potential for escalation. According to President Trump himself, the strikes aimed at eliminating Cuban drone capabilities without presenting proof of those. According to U.S. Ambassador to the UN Mike Waltz, Cuba pr",
+"place": "United States",
+"lat": 39.25,
+"lon": -77.04,
+"cat": "energy",
+"imp": 3,
+"date": "2026-12-29",
+"source": "OilPrice",
+"url": "https://oilprice.com/Energy/Crude-Oil/Analysts-Question-Cubas-Threat-to-US-Oil-and-LNG-Exports.html"
+},
+{
+"id": 8,
+"title": "Singapore Charges Megaspeed in Nvidia Chip Diversion Case",
+"summary": "The city-state is under mounting pressure to demonstrate that it is not a conduit for advanced American technology that Washington is trying to keep out of China’s hands.",
 "place": "Singapore",
 "lat": 1.64,
 "lon": 103.85,
 "cat": "energy",
 "imp": 3,
 "date": "2026-12-28",
-"source": "Google News Business",
-"url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQRDQwRWx1YjQyNjA0MmN4Y2JBbmtiWl9aam9PZzlCOUg1Rjc1NzNpS3M0U1VYTEVWV2s4cDdjUXRHclUtOG96N1NGVjAwNFJTRmcwYkVXNmREb0t2Y1A2cFF5SFB4eHI1d0VDa2hxR3Q0RFFLdERNNUJVVzN1WVVmWXVQcHc?oc=5"
+"source": "NYT Business",
+"url": "https://www.nytimes.com/2026/12/28/business/singapore-megaspeed-charges.html"
 },
 {
-"id": 10,
+"id": 9,
 "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
 "summary": "The firm is under scrutiny over alleged chip smuggling and an ex-executive's affair with Jensen Huang.",
 "place": "Singapore",
 "lat": 0.59,
 "lon": 103.85,
 "cat": "energy",
-"imp": 2,
+"imp": 3,
 "date": "2026-12-28",
 "source": "BBC Business",
 "url": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss"
 },
 {
-"id": 11,
-"title": "US goods trade deficit hits a record on AI-led imports surge - Reuters",
-"summary": "US goods trade deficit hits a record on AI-led imports surge Reuters U.S. Goods Trade Deficit Hits Record as Gulf Coast Crude Exports Slump Crude Oil Prices Today | OilPrice.com US Merchandise-Trade Deficit Unexpectedly Widens to Record Bloomberg.com The U.S. trade deficit hits a new record Marketpl",
-"place": "United States",
-"lat": 38.9,
-"lon": -77.04,
-"cat": "energy",
-"imp": 2,
-"date": "2026-12-28",
-"source": "Google News Business",
-"url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOSFBCc1J1bS11Y0dWbUNYVmJlYWxaMU1WQkF3WDRxM2RuRG82Ni1qLXM1QUNfb3pVckFXRjROQk8xUkdUNFk4WGNnUjBKVVNBWThxQ3pYc2YyZEJBQWI0N1FVSWttM3EtYjdfd2JBMmNoel9kU3RhOF9ZQ2dCSlB1T0d3SDNFSF9MMG10RjdwWEFzQjJxai0ycUFmRm9raU5TTkE?oc=5"
-},
-{
-"id": 12,
-"title": "UK Jobs Are Being Devoured by AI’s Advance, Recruiter Warns - Bloomberg.com",
-"summary": "UK Jobs Are Being Devoured by AI’s Advance, Recruiter Warns Bloomberg.com UK jobs being ‘devoured’ by AI, says boss of recruitment firm Reed The Guardian AI is ‘devouring’ jobs in one of the world’s biggest economies, and the outlook is utterly bleak Digital Trends Reed discloses near-80% fall in gr",
-"place": "United Kingdom",
-"lat": 51.51,
-"lon": -0.13,
-"cat": "macro",
-"imp": 2,
-"date": "2026-12-29",
-"source": "Google News Business",
-"url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOUWljTFRtZFhDdWFUaHp0VUNzUXN2UGh4WGZnTDBxY1p5V0h1Sm14Nm5iRHpFVWxSMEZrQUh1UzRLbFNPWEh5cWpuYlF4b3RYWFkyYlRWQ2JUbEpNXzlqTkhoVHNGcFg5SThRTF96T0FyamF1TndXdDh4MHJFS0g5Q0dRbWNBN25jckpaUHdrNENiUUYtUzF5MFM0NTJTOVVfRXhBMlh2OVJqdVZWSmc?oc=5"
-},
-{
-"id": 13,
+"id": 10,
 "title": "Trump says Federal Reserve is the 'biggest and most dangerous enemy' of the US - ABC News - Breaking News, Latest News and Videos",
-"summary": "Trump says Federal Reserve is the 'biggest and most dangerous enemy' of the US ABC News - Breaking News, Latest News and Videos Trump says Fed a bigger enemy to US than China, Russia The Hill Will Trump Bomb the Federal Reserve? Paul Krugman | Substack The Federal Reserve is the 'most dangerous enem",
+"summary": "Trump says Federal Reserve is the 'biggest and most dangerous enemy' of the US ABC News - Breaking News, Latest News and Videos Trump says Fed a bigger enemy to US than China, Russia The Hill Will Trump Bomb the Federal Reserve? Paul Krugman | Substack Despite launching a ‘precision strike’ on Cuba ",
 "place": "Washington, US",
 "lat": 38.89,
 "lon": -77.04,
@@ -186,20 +147,7 @@
 "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPSW9VWDRaVjBWaTlZeVZTd0tEaFJvaXVmdkI4X2hRenlaQzYzTHR2Z2IyYU5RaFN4N1RxanZmRUtUMkpGSzlVVXp1V2ZYV2syVXZJTEtZSFZVT0NYd3BWN2VlUGRLN2xqb3VyVGZ0ekhhR0Vha2tBTkNONUFYQnBfZHI4T2U2NzhWTkNkeW5rcW1wNFI2QVNhVmpUODHSAaIBQVVfeXFMTXprS1FCQUxHV0w4c2hjUkpvN2pDb0Q0UG93eVVSTEVPdDVMMG50OWQ1VC1GRVZWYk1mMlQyeUdKS0dVYm9kS3JZZVdoT20wVGpRUTZoUnJneFJYVV9yQ2hHUGFoQnJRek9fSHN0SlhZY3NWM1VoNEVRY0dNMmxiNE9OcFFjcndZWm82Y3dXbDVlOTJlUjh3N193THRRZzFtcTV3?oc=5"
 },
 {
-"id": 14,
-"title": "Record-high gas prices, AI and inflation: the 2026 US economy in six charts",
-"summary": "Economic data from 2026 shows why the US economy has felt unstable for many during a rollercoaster year It was a rollercoaster year for the US economy: war in the Middle East, record-high gas prices, the two largest share sales in history riding off a boom in AI spending and a sweeping midterm elect",
-"place": "United States",
-"lat": 39.25,
-"lon": -77.04,
-"cat": "energy",
-"imp": 2,
-"date": "2026-12-29",
-"source": "The Guardian Business",
-"url": "https://www.theguardian.com/business/2026/dec/29/us-economy-in-charts-2026"
-},
-{
-"id": 15,
+"id": 11,
 "title": "Economists peg India's FY27 GDP growth at 7.5%, see inflation averaging 5.3%: Ficci survey",
 "summary": "Ficci's survey projects 7.5 per cent economic growth and 5.3 per cent inflation this fiscal year. Industry and services are forecast to lead growth, while agriculture may expand by 2.5 per cent. Economists expect inflation to rise before easing, with the repo rate reaching 6.25 per cent by March 202",
 "place": "India",
@@ -212,46 +160,124 @@
 "url": "https://economictimes.indiatimes.com/news/economy/finance/indias-fy27-gdp-growth-seen-at-75-inflation-at-53-ficci-survey/articleshow/137105324.cms"
 },
 {
-"id": 16,
-"title": "Iraq Trucks Crude to Syria as Hormuz Attacks Mount",
-"summary": "Iraq exported two crude oil cargoes from Syria in two months as Baghdad looks to reduce its dependence on the Strait of Hormuz with varied alternative routes, including trucking crude to a Syrian port for export. One Aframax tanker, the Minerva Pelagia, departed from the Syrian port of Tartus earlie",
-"place": "Strait of Hormuz",
-"lat": 26.55,
-"lon": 56.75,
+"id": 12,
+"title": "Record-high gas prices, AI and inflation: the 2026 US economy in six charts",
+"summary": "Economic data from 2026 shows why the US economy has felt unstable for many during a rollercoaster year It was a rollercoaster year for the US economy: war in the Middle East, record-high gas prices, the two largest share sales in history riding off a boom in AI spending and a sweeping midterm elect",
+"place": "United States",
+"lat": 38.2,
+"lon": -77.04,
 "cat": "energy",
-"imp": 2,
-"date": "2026-12-29",
-"source": "OilPrice",
-"url": "https://oilprice.com/Latest-Energy-News/World-News/Iraq-Trucks-Crude-to-Syria-as-Hormuz-Attacks-Mount.html"
-},
-{
-"id": 17,
-"title": "UK jobs being ‘devoured’ by AI, says boss of recruitment firm Reed",
-"summary": "Company reports near 80% drop in number of graduate jobs advertised on its website over past four years Jobs in the UK are being “devoured” by artificial intelligence as the technology upends the labour market, the boss of Britain’s biggest recruitment company has said. James Reed , the chief execut",
-"place": "United Kingdom",
-"lat": 51.86,
-"lon": -0.13,
-"cat": "shipping",
 "imp": 2,
 "date": "2026-12-29",
 "source": "The Guardian Business",
-"url": "https://www.theguardian.com/technology/2026/dec/29/uk-jobs-being-devoured-by-ai-says-boss-of-recruitment-firm-reed"
+"url": "https://www.theguardian.com/business/2026/dec/29/us-economy-in-charts-2026"
+},
+{
+"id": 13,
+"title": "The 2026 U.S. economy is a tale of haves and have-nots - Deseret News",
+"summary": "The 2026 U.S. economy is a tale of haves and have-nots Deseret News Record-high gas prices, AI and inflation: the 2026 US economy in six charts The Guardian Opinion | What lasting impacts did 2026 have on the economy? These five stand out. The Washington Post Ten charts that defined the global econo",
+"place": "United States",
+"lat": 38.9,
+"lon": -76.69,
+"cat": "energy",
+"imp": 2,
+"date": "2026-12-29",
+"source": "Google News Business",
+"url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQcUZpelI3T1pORGg1TmRPU1ZONlhjLWxUYzMzdnNBQ2NCM1B4bzgyQ0IxZXZlYkg0d3l2UDJfRS1QMkg3NDNxbVBQWHBMM3pXcTZQelcxYTdhYXFIUjgwamNSMjNGVDRIczdRX2NiWGY0RGl3UEFteG53UVlYZjJPMFJsRXFlOXdYU0R6bGlrTkZ6bGVwVlllOG05eUtVV09hUUVEb0tqWjlDQVFiSUFaNzZEYTFxWGp3ZGZhUG1oNmJRWWEwWXQ0T3Z1VWRBVURDTTZRdDVtLXhkUQ?oc=5"
+},
+{
+"id": 14,
+"title": "10-year Treasury yield tops 5.06% as investors look ahead to Fed minutes - CNBC",
+"summary": "10-year Treasury yield tops 5.06% as investors look ahead to Fed minutes CNBC Treasuries Fall as Attack on Cuba Fuels Fiscal, Inflation Fears Bloomberg Treasury and European Yields Rise on Improved Risk Sentiment, Oil Gains WSJ U.S. 7-year notes draw weakest demand in years at the final 2026 coupon ",
+"place": "Europe",
+"lat": 50.11,
+"lon": 8.68,
+"cat": "central-banks",
+"imp": 2,
+"date": "2026-12-29",
+"source": "Google News Business",
+"url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9hYnhlVmdsRzBiYzN1NHpnd3VFRmdscm1wUXBaeFdiVEJQeEhpQlRKN0RkMk5mNkQ0a3RMdEFHcm9GNnhvRXZLd2FFMUxvQ1MyREdDRzlUQzBQdWV6UDM2ZmtOWkZMZDltUkZ4Nk1JMDYxb0HSAXhBVV95cUxNMC03ZG1SeWk2Nkk5ZFlaRHluRnJ4WDVtQzJVX21YMTZVNWR6clFGWVdPSktyQnduYWdnanBzdk5BWkluTTdSWUJ3cUxNMS1TdEppbGdnbVZYTmhsR3JDWU1XNTNXSXpDLXo2WnVadlRWdmE0WW9SY1o?oc=5"
+},
+{
+"id": 15,
+"title": "What Comes Next for Cuba After the U.S. Strikes on Havana?",
+"summary": "Washington has spent all year choking off Cuba's fuel, and over the past couple of weeks things really started heating up. The U.S. rolled out new sanctions, including on companies bringing solar panels to the island, then on Christmas Eve President Donald Trump was calling Cuba a failed nation, and",
+"place": "United States",
+"lat": 38.55,
+"lon": -76.69,
+"cat": "trade",
+"imp": 2,
+"date": "2026-12-29",
+"source": "OilPrice",
+"url": "https://oilprice.com/Geopolitics/International/What-Comes-Next-for-Cuba-After-the-US-Strikes-on-Havana.html"
+},
+{
+"id": 16,
+"title": "Stocks little changed in US, Europe a day after Cuba strike - Reuters",
+"summary": "Stocks little changed in US, Europe a day after Cuba strike Reuters European Stocks Close in on Record High as AI Sentiment Improves Bloomberg European shares mixed despite Cuba caution, Fed cues Investing.com STOXX 600 closes flat but marks longest winning streak in 19 months The Lufkin Daily News ",
+"place": "Europe",
+"lat": 50.46,
+"lon": 8.68,
+"cat": "central-banks",
+"imp": 2,
+"date": "2026-12-29",
+"source": "Google News Business",
+"url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQVzdtTGxvbzF3R25xM0d0MUgwSGgwNVdhYkcxQU1tdjJvN3pMMFFzNk5NbEJQUHlYbFI0aGRFMUdCQVJtRGw4eWJqMWNfSW1yTW1ONVl6ZzNQTGZ4ekNhcDdOMWN4RDktRDBvOWZVb293Y21ZQmZtMC1LZGRpdGFWN3VEOA?oc=5"
+},
+{
+"id": 17,
+"title": "Inside Jensen Huang’s lavish five-city affair with alleged Chinese spy — luxury hotels, whiskey and billion-dollar chip deals - New York Post",
+"summary": "Inside Jensen Huang’s lavish five-city affair with alleged Chinese spy — luxury hotels, whiskey and billion-dollar chip deals New York Post Jensen Huang's Affair With Alice Huang Reportedly Helped Open a Pipeline of Chips Worth Billions to Get to China Yahoo JOHNNY NEIHU 2.0: Watch out Jensen, Johnn",
+"place": "New York, US",
+"lat": 41.06,
+"lon": -74.01,
+"cat": "energy",
+"imp": 2,
+"date": "2026-12-29",
+"source": "Google News Business",
+"url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxORGg5dGFTdUNkaTI1TV9aRnJEOTJHRlc4MG1lOFVLY0ZNZ1VpdDFvWHpMaTZ0bGowcmdmVDN4OWhDWDN6SC1OTWxmeE9mbkY4Mnd0ZU9UTVBHMUIxMnpOUGdsQmg5OEZSanVqMFdILTRla0NHaFdoQVJ1TVBIc2lRVEJPMENUeVBHMGRJa3ZBSm0ybVlSLUVVWlRQbkx4d1ZTck83T2JLSEVTZXdLLUd0VGJJZzRqaDkzOG9RczJsY0JWbUIydUdtM1hLeEhDOUw3Smx2VC16ZnE4Tm5rVnBsYXpESkloNWY1ckhZMHMtNFJVSUg0c2UtdmIwV04zSlhaaHBWMlRXcGVvRlVx?oc=5"
 },
 {
 "id": 18,
-"title": "Another Qatari LNG Carrier Hit in the Strait of Hormuz",
-"summary": "A Qatari LNG carrier has become the latest vessel to suffer damage in the Strait of Hormuz, with media reporting that the Bu Samra was hit by multiple unidentified objects, as confirmed by Qatar Gas Transport Company, the Peninsula reported. The company said the tanker was damaged, but the extent of",
-"place": "Strait of Hormuz",
-"lat": 26.2,
-"lon": 56.75,
+"title": "Brent Near $90, Russian Oil Below $50 as Discounts Hit Records",
+"summary": "Some Russian crude is now selling for less than $50 a barrel, despite Brent trading near $90, putting more pressure on Moscow's ability to finance its war in Ukraine. Oil and gas revenues are already headed for their lowest level since 2020. With these low prices, how much longer can Russia maintain",
+"place": "Russia",
+"lat": 55.75,
+"lon": 37.62,
 "cat": "energy",
 "imp": 2,
 "date": "2026-12-29",
 "source": "OilPrice",
-"url": "https://oilprice.com/Latest-Energy-News/World-News/Another-Qatari-LNG-Carrier-Hit-in-the-Strait-of-Hormuz.html"
+"url": "https://oilprice.com/Latest-Energy-News/World-News/Brent-Near-90-Russian-Oil-Below-50-as-Discounts-Hit-Records.html"
 },
 {
 "id": 19,
+"title": "Elon Musk says SpaceX pays 'same price as everyone else' for Nvidia chips - Yahoo Finance",
+"summary": "Elon Musk says SpaceX pays 'same price as everyone else' for Nvidia chips Yahoo Finance SpaceX Isn’t Getting Nvidia Discounts, Musk Says. Why They Could Soon Be Rivals. Barron's Inside Elon Musk’s Relationship With Jensen Huang The New York Times SpaceX CEO Elon Musk Just Delivered Fantastic News fo",
+"place": "New York, US",
+"lat": 40.01,
+"lon": -74.01,
+"cat": "macro",
+"imp": 2,
+"date": "2026-12-29",
+"source": "Google News Business",
+"url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPR3hkNG1kZHdIZHlrd3NXZEpnNm5HWVlSQXZzMjhDUHRXcThDZldDdXZYZUsxc0lHaTlYcUl3cTlBczJQZHlsN3RWUTRtVW5mdEpseGxMZEFZdjJOemszbmhhVExIOS1RZFNMQmdMU1JRSGhIb2ltWTIxVnFrczlLNEtJbXhEeDZIcXkwR3R1NHNRbFZMa2VlSVFleE9VZWhqeGdqSjIzOVVac0tlMXFTOTFaWjI0TXBrTGNoSHhWMWg4X3RlU09RUm9teGxoQXhq?oc=5"
+},
+{
+"id": 20,
+"title": "Hong Kong stocks deepen losses as US strike on Cuba compounds AI chip-curb jitters",
+"summary": "Hong Kong stocks fell and a state buying-driven rebound in mainland Chinese stocks fizzled out on Monday after a US-initiated air strike on Cuba and American legislation aimed at curbing China’s access to artificial intelligence chips came closer to becoming law, heightening geopolitical risks. The ",
+"place": "Hong Kong",
+"lat": 22.32,
+"lon": 114.17,
+"cat": "markets",
+"imp": 2,
+"date": "2026-12-28",
+"source": "SCMP Economy",
+"url": "https://www.scmp.com/business/china-business/article/3379508/us-chip-restrictions-beijing-sink-hong-kong-stocks-and-upend-china-market-rebound"
+},
+{
+"id": 21,
 "title": "Donald Trump threw tariffs, visa hurdles and tantrums at India. Then came the trade deal",
 "summary": "India-US relations witnessed a turbulent 2026, marked by trade tensions, US tariffs, H-1B visa restrictions and anti-India rhetoric before President Donald Trump and Prime Minister Narendra Modi announced substantial progress on an interim trade agreement. The breakthrough offered a reset in bilater",
 "place": "India",
@@ -264,12 +290,25 @@
 "url": "https://economictimes.indiatimes.com/news/economy/foreign-trade/donald-trump-threw-tariffs-visa-hurdles-and-tantrums-at-india-then-came-the-trade-deal/articleshow/137099655.cms"
 },
 {
-"id": 20,
+"id": 22,
+"title": "Cuba Strike Threatens Key U.S. Oil and Gas Shipping Route",
+"summary": "Rising tensions in the waterways around Cuba, which carry a large share of U.S. energy shipments, could increase insurance and freight costs, according to analysts.",
+"place": "United States",
+"lat": 39.6,
+"lon": -76.69,
+"cat": "energy",
+"imp": 2,
+"date": "2026-12-29",
+"source": "NYT Business",
+"url": "https://www.nytimes.com/2026/12/29/business/trump-cuba-strikes-us-oil-gas-shipping.html"
+},
+{
+"id": 23,
 "title": "Why Cuba's economy is collapsing",
 "summary": "Donald Trump's airstrikes on Cuba have drawn international condemnation and threaten to deepen an economic and humanitarian crisis already worsened by US sanctions and fuel shortages.",
 "place": "United States",
-"lat": 38.2,
-"lon": -77.04,
+"lat": 38.9,
+"lon": -76.34,
 "cat": "trade",
 "imp": 2,
 "date": "2026-12-28",
@@ -277,24 +316,11 @@
 "url": "https://www.dw.com/en/why-cuba-s-economy-is-collapsing/a-80303624?maca=en-rss-en-bus-2091-rdf"
 },
 {
-"id": 21,
-"title": "Oil stocks in US strategic petroleum reserve fall to lowest level on record - Reuters",
-"summary": "Oil stocks in US strategic petroleum reserve fall to lowest level on record Reuters U.S. Oil Reserve Sinks to 255.7 Million Barrels, Lowest Since 1982 Crude Oil Prices Today | OilPrice.com Natural Gas and Oil Forecast: US Reserve Hits Record Low, Can WTI Hold $80.23? FXEmpire US strategic crude stoc",
-"place": "United States",
-"lat": 38.9,
-"lon": -76.69,
-"cat": "energy",
-"imp": 2,
-"date": "2026-12-28",
-"source": "Google News Business",
-"url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOMjRVeUpXa2ZEbzI3TkVpWnlYcUd1RlR3OUxKSEE3NE9oSE5FbFVhWGlUOV82aGoyekphcWYxVzFBdU9tMk1jdEU4UENucDJGdEhJTXlmeGZha1M5WWdheDY4ZHZMalA2ODRLQVE5WkREQmtPS3ZHZzdmM0Z4MnRRc0g5QUFFV0t5VXl0bTM1cGpyZ1VTUmxVQ0h1RlVual8zWDk0NmR4RVJpejFBZTBNaVVnS0R1aUtITXc?oc=5"
-},
-{
-"id": 22,
+"id": 24,
 "title": "Chip designer Alkaidsemi jumps 94% on Hong Kong debut as Kunlun New Energy falters",
 "summary": "Hong Kong investors showed a strong appetite for semiconductor-related stocks on Tuesday as two mainland Chinese companies made their trading debuts, with shares of chip designer Alkaidsemi opening at double their offering price. Alkaidsemi, a fabless semiconductor designer, closed at HK$51.30, up 9",
 "place": "Hong Kong",
-"lat": 22.32,
+"lat": 22.67,
 "lon": 114.17,
 "cat": "markets",
 "imp": 2,
@@ -303,46 +329,7 @@
 "url": "https://www.scmp.com/business/markets/article/3379611/chip-designer-alkaidsemi-doubles-hong-kong-debut-kunlun-new-energy-reverses-gains"
 },
 {
-"id": 23,
-"title": "Trump snubs AI chip curbs, calls Taiwan part of China: What’s behind it?",
-"summary": "China has warned of retaliation and Taiwan has hit back, as new US chip rules are set to take effect on January 1 .",
-"place": "Taiwan",
-"lat": 25.03,
-"lon": 121.56,
-"cat": "macro",
-"imp": 2,
-"date": "2026-12-29",
-"source": "Al Jazeera Economy",
-"url": "https://www.aljazeera.com/news/2026/12/29/trump-snubs-ai-chip-curbs-calls-taiwan-part-of-china-whats-behind-it?traffic_source=rss"
-},
-{
-"id": 24,
-"title": "Will inflation come down in 2027? Why Americans and Wall Street don't agree: Chart of the Day - Yahoo Finance",
-"summary": "Will inflation come down in 2027? Why Americans and Wall Street don't agree: Chart of the Day Yahoo Finance See more headlines & perspectives on Google News",
-"place": "New York, US",
-"lat": 41.06,
-"lon": -74.01,
-"cat": "macro",
-"imp": 2,
-"date": "2026-12-29",
-"source": "Google News Business",
-"url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOYlhnNTUwZXBzQVd2SVlBZzNIaS1XZEJ5RHJfMGxBSWUyVjVyR1JDZG01dmJmRlZrcTZQUVNfUVNpOXk0clFzQ1EyQTQ4d3FRZVVkZ1FtQTFrN0w3TnFRVWt0Vkdha0QxQ3c0TWNSSlFMSW1admpfMjlLY0VYZTdIdXpxYXgtSTVsTWRNdnpZYkpaaW9zOHVpMlJvVkswT2RQRkF4SzFmX0xwek15cTVNNDVQX21DOWpaSjdMOW1aUjhaTkdGeHVSNVNWZTFhV3hUX2hNRGlBWlN2T19XUnZZeA?oc=5"
-},
-{
 "id": 25,
-"title": "US removes CXMT from Pentagon's list of Chinese military companies, notice shows - Reuters",
-"summary": "US removes CXMT from Pentagon's list of Chinese military companies, notice shows Reuters US Removes Chinese Memory Linchpin CXMT from Pentagon Blacklist Yahoo Finance Micron Stock Is Down 39% Since June. Are Cheap Chinese Chips A Reason To Sell? Trefis US hands China major AI win by removing chipmak",
-"place": "China",
-"lat": 39.2,
-"lon": 116.4,
-"cat": "markets",
-"imp": 2,
-"date": "2026-12-29",
-"source": "Google News Business",
-"url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOUXFnSzlNNDFHM3p1WWEzd28tNlFRQndXX1ItT0YyRHlvTWk2dzhFWTRLN0RnaGRESk9QX0NQbUxwUU0xem83VE52R2JXQkNieWpiQk1CdEVjY0VibVhtbl9pMURVS1NaYXYzT2tESlNnQm92dDJuSGEyUFI2aWFpSmx4b1NqRkVDMHhTMUk0S3lDTkZYRnMyV1F2ajZpUkVfT2hQazVnMFZrd2E3aHZxVjBlSnJmbUF2?oc=5"
-},
-{
-"id": 26,
 "title": "From a Kospi boom to K-pop AI: How the technology reshaped South Korea in 2026",
 "summary": "South Korea’s AI boom reshaped chip workers’ pay, drew students to semiconductor degrees and brought AI into public services and pop culture.",
 "place": "South Korea",
@@ -355,50 +342,89 @@
 "url": "https://www.cnbc.com/2026/12/24/south-korea-ai-boom-2026.html"
 },
 {
+"id": 26,
+"title": "AI is ‘devouring’ jobs in one of the world’s biggest economies, and the outlook is utterly bleak - Digital Trends",
+"summary": "AI is ‘devouring’ jobs in one of the world’s biggest economies, and the outlook is utterly bleak Digital Trends UK jobs being ‘devoured’ by AI, says boss of recruitment firm Reed The Guardian UK Jobs Are Being Devoured by AI’s Advance, Recruiter Warns Bloomberg.com Reed discloses near-80% fall in gr",
+"place": "United Kingdom",
+"lat": 51.51,
+"lon": -0.13,
+"cat": "macro",
+"imp": 2,
+"date": "2026-12-29",
+"source": "Google News Business",
+"url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOSVFKWnVoYXJSS3BkNk4td3p3b2xrcTNRYXd5dC1nTzVSM1NYVDh1OHpFRjVkZE5QdzFrR3p3UGtuODB6XzF4M3VJa0NxTHhqeXV2STJxdlNaSzFYdnplZm0tcmtoVFhGdm8ydWlyWTl1TnhJY29aY1JGVXhDdlVScG90SXJRX2NoaEZjRHExVHFLN1dZcE0wSlplM0h3MlBtRnZUdGJyYXJJUDVvUVJraUZOWUxQQm1adnhHRF81MWxpNlB6ZGV3VVJqYVhLUQ?oc=5"
+},
+{
 "id": 27,
+"title": "API Sees US Crude Inventories Surging",
+"summary": "The American Petroleum Institute (API) estimated that crude oil inventories in the United States jumped by 8.5 million barrels in the week ending December 25. In the week prior, US crude oil inventories rose 2.484 million barrels. Commercial crude oil inventories excluding the SPR have lost almost 3",
+"place": "United States",
+"lat": 39.25,
+"lon": -76.34,
+"cat": "energy",
+"imp": 2,
+"date": "2026-12-29",
+"source": "OilPrice",
+"url": "https://oilprice.com/Latest-Energy-News/World-News/API-See-US-Crude-Inventories-Surging.html"
+},
+{
+"id": 28,
+"title": "Wars Cost Energy Importers $680 Billion in Extra Fuel Costs",
+"summary": "Energy importers have paid $680 billion more on buying crude oil, natural gas, and fuels this year as the Iran war and the crippled Russian refining capacity hiked benchmark oil and gas prices to 2022 highs and fuel prices to record highs in many countries. The energy price spike this year, triggere",
+"place": "Russia",
+"lat": 56.1,
+"lon": 37.62,
+"cat": "energy",
+"imp": 2,
+"date": "2026-12-29",
+"source": "OilPrice",
+"url": "https://oilprice.com/Energy/Energy-General/Wars-Cost-Energy-Importers-680-Billion-in-Extra-Fuel-Costs.html"
+},
+{
+"id": 29,
+"title": "Colombia Turns to More Imported LNG as Domestic Production Falls",
+"summary": "Frontera Energy and Excelerate Energy finalized agreements Tuesday to bring a floating LNG import vessel to Colombia's Puerto Bahía terminal, with commercial operations expected to begin in February 2027. Colombia is increasingly turning to imported natural gas as its own production declines, with a",
+"place": "Colombia",
+"lat": 4.71,
+"lon": -74.07,
+"cat": "energy",
+"imp": 2,
+"date": "2026-12-29",
+"source": "OilPrice",
+"url": "https://oilprice.com/Latest-Energy-News/World-News/Colombia-Turns-to-More-Imported-LNG-as-Domestic-Production-Falls.html"
+},
+{
+"id": 30,
 "title": "Dangote Refinery Increasingly Relies on Domestic Nigerian Crude",
 "summary": "The Dangote refinery in Nigeria, Africa’s newest and largest by capacity, is increasingly relying on domestically sourced crude oil, the latest data by the Nigerian Midstream and Downstream Petroleum Regulatory Authority (NMDPRA) showed. Crude oil receipts by all active domestic refineries inched do",
 "place": "Nigeria",
 "lat": 9.08,
 "lon": 7.4,
 "cat": "energy",
-"imp": 2,
+"imp": 1,
 "date": "2026-12-29",
 "source": "OilPrice",
 "url": "https://oilprice.com/Latest-Energy-News/World-News/Dangote-Refinery-Increasingly-Relies-on-Domestic-Nigerian-Crude.html"
 },
 {
-"id": 28,
+"id": 31,
 "title": "London has had biggest exodus of residents among global capitals, says OECD",
 "summary": "Economists call for Andy Burnham to back city’s revival after net loss of 1.8 million people to other parts of UK London has experienced the largest exodus of residents among capital cities in the industrialised world since 2006, the Organisation for Economic Co-operation and Development has found. ",
 "place": "London, UK",
 "lat": 51.51,
 "lon": -0.13,
 "cat": "macro",
-"imp": 2,
+"imp": 1,
 "date": "2026-12-29",
 "source": "The Guardian Business",
 "url": "https://www.theguardian.com/business/2026/dec/28/london-exodus-of-residents-oecd-andy-burnham"
 },
 {
-"id": 29,
-"title": "Nvidia Stock Hobbles Into New Year on Perfect Storm of Bad Omens - Barron's",
-"summary": "Nvidia Stock Hobbles Into New Year on Perfect Storm of Bad Omens Barron's Asian stocks sink as Trump to allow US chip bill to become law Yahoo Finance Shares fall in Japan and China after US stocks finish a second straight winning week AP News Asian Stocks Fall as U.S. Chip-Export Curbs Loom WSJ Asi",
-"place": "China",
-"lat": 39.9,
-"lon": 116.75,
-"cat": "trade",
-"imp": 2,
-"date": "2026-12-28",
-"source": "Google News Business",
-"url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNc3V5Z1N6b2VCTVNOYzZQclpKcEdOUWcxQXdzR1c5cFRUSWVRUWx4TzNILXdMOU1uWkp4aXhuVFBkNDh2Z2hqNHNfd09QY0hkdS1wYTBXN0xjMFNmbVhCRFhtMGhZV0pMTEZCeVBwV1c1U3FobWpYMEFBdDAxUXc0VnNQbXBEZw?oc=5"
-},
-{
-"id": 30,
+"id": 32,
 "title": "Europe needs cohesion and courage to tackle China’s economic threat and avoid further tilt to right | George Magnus",
 "summary": "Unfair Chinese import competition is undermining European businesses and jobs – and creating malaise in communities The consequences of cheap and often unfair Chinese import competition are undermining European businesses, jobs and communities and contributing to a malaise that has brought the right",
 "place": "Europe",
-"lat": 50.46,
+"lat": 49.41,
 "lon": 8.68,
 "cat": "trade",
 "imp": 1,
@@ -407,12 +433,12 @@
 "url": "https://www.theguardian.com/business/2026/dec/29/europe-needs-cohesion-and-courage-to-tackle-chinas-economic-threat-and-avoid-further-tilt-to-right"
 },
 {
-"id": 31,
+"id": 33,
 "title": "Poundstretcher puts administrators on notice, with 3,000 jobs at risk",
 "summary": "Directors of retailer, owned by US private equity firm Fortress, file notice of intention after failing to find buyer Do you work for Poundstretcher? Tell us how you’re affected by the retailer’s uncertain future Poundstretcher says it intends to appoint administrators, putting about 3,000 high stre",
 "place": "United States",
-"lat": 38.55,
-"lon": -76.69,
+"lat": 38.2,
+"lon": -76.34,
 "cat": "macro",
 "imp": 1,
 "date": "2026-12-29",
@@ -420,11 +446,11 @@
 "url": "https://www.theguardian.com/business/2026/dec/29/poundstretcher-puts-administrators-on-notice-with-3000-jobs-at-risk"
 },
 {
-"id": 32,
+"id": 34,
 "title": "Why politicians chasing economic growth is a lie | Radical Thinking – podcast",
 "summary": "What if someone told you the truth about the economy? For years, governments have tried spending more, spending less, cutting red tape, Brexit, levelling up – and still failed to increase growth per person in the UK. So what’s the lesson from the great British fairytale? On this episode of Radical T",
 "place": "United Kingdom",
-"lat": 50.81,
+"lat": 51.86,
 "lon": -0.13,
 "cat": "policy",
 "imp": 1,
@@ -433,12 +459,12 @@
 "url": "https://www.theguardian.com/australia-news/audio/2026/dec/30/why-politicians-chasing-economic-growth-is-a-lie-radical-thinking-full-story-podcast"
 },
 {
-"id": 33,
+"id": 35,
 "title": "Sanjeev Gupta was once seen as steel’s saviour. Now his empire is collapsing",
 "summary": "The once-ebullient businessman is struggling to keep control of his global metals operation as litigation and debts pile up The first steelworks that Sanjeev Gupta bought in the UK was in Newport, south Wales. In 2015, VIPs gathered at a champagne reception at his nearby mansion to celebrate the sta",
 "place": "United Kingdom",
-"lat": 51.51,
-"lon": 0.22,
+"lat": 50.81,
+"lon": -0.13,
 "cat": "shipping",
 "imp": 1,
 "date": "2026-12-29",
@@ -446,8 +472,21 @@
 "url": "https://www.theguardian.com/business/2026/dec/29/sanjeev-gupta-steel-saviour-empire-collapsing"
 },
 {
-"id": 34,
-"title": "‘Ozempic cigarettes’: women are picking up skinny cigs - for the look",
+"id": 36,
+"title": "China reportedly scoops up U.S. soybeans, nears 25-million-ton purchase target - CNBC",
+"summary": "China reportedly scoops up U.S. soybeans, nears 25-million-ton purchase target CNBC Grains Plunge as US Chip Curbs Risk China Trade Retaliation Bloomberg 3 Big Things Today, Dec. 28, 2026 Successful Farming Grain, Cotton Futures Hit Hard as Trump Says U.S. Ag Trade with China Is ‘Dead’ Barchart.com ",
+"place": "China",
+"lat": 39.2,
+"lon": 116.4,
+"cat": "trade",
+"imp": 1,
+"date": "2026-12-29",
+"source": "Google News Business",
+"url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNcXZDaDBKQ2pDS3JRZFN6QkpQUEN0dHBKN0hEOGY2VE9hcFdNUzJDNllXWVRpajBvY19pZ1U0aVVjaXRQUTFHWldkMFNVMl9HR2E4SUVZTDVoRnpVc0JwUVNCdWpRZm9sLXpNdDk4eEN5alJjYkhTejRDdkhhcERHbVR1amV0Y21FWTRpRXA2NS1QN1ZBVXRJV1Q5TXdGOEpuNkxOTVdsZ0JwalRIYXdVaWJR0gG3AUFVX3lxTE5YQWtiZW5vNHJUY0otTjRRMkhSR0hHWEtMQXdOeGpsWW5oeW9aLTNjRUZpZHkxMVc0RGtBMTFrdi1rNzFTTTV0d3pQQkdTTUxSS1RTSTFvQnRqQkRycFlsbE1VMTNkMmRzbmJDS09jWTcxczNkc3hwNlFmZVNlU0ZwRG14M3FZUUQ4bGxFSmxzZGRycFZmTGMwZWZWdm1lc0JjVlNSLUh5M1A5eVZIQUEwbmRoOFZ6bw?oc=5"
+},
+{
+"id": 37,
+"title": "‘Ozempic cigarettes’: women are picking up skinny cigs – for the look",
 "summary": "In a thin-worshipping era, women are romanticizing smoking as a symbol of girly transgressiveness This summer, Madi Marotta went to Greece and fell in love with a less healthful aspect of the Mediterranean diet: cigarettes for breakfast. Lunch and dinner, too. But not just any cigarette. Marotta, a ",
 "place": "Greece",
 "lat": 37.98,
@@ -459,76 +498,11 @@
 "url": "https://www.theguardian.com/lifeandstyle/2026/dec/29/skinny-cigarettes-women"
 },
 {
-"id": 35,
-"title": "U.S. stock futures slide: Cuba bombing hurts airline shares as Trump rails against lack of international support - Fortune",
-"summary": "U.S. stock futures slide: Cuba bombing hurts airline shares as Trump rails against lack of international support Fortune Markets shrug off U.S. strike on Cuba CNBC Oil Futures Little Changed As Market Weighs Iran, Cuba Events WSJ Wall Street muted as AI trade jitters, rising yields sap risk appetite",
-"place": "United States",
-"lat": 39.6,
-"lon": -76.69,
-"cat": "energy",
-"imp": 1,
-"date": "2026-12-29",
-"source": "Google News Business",
-"url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNZGFPWnI1RUVJdFh6RjJlek01QkNPQkx5LUFPRll2Y3Q1NDRjc0hhVk55aG1CV1A3TmFicnRTcjludVNycjh6dG1IZmhYd1RPUlJkY3d2QXlrdm9PLUNTYS1WZjR0dG1SeEU0emJYWW1UOVYwaU9jbW9GQjFoaGNaWnpSbXc?oc=5"
-},
-{
-"id": 36,
-"title": "Wu Qing’s 2027 challenge: keeping China stocks afloat after state rescue",
-"summary": "China’s top stock market regulator is in for a tough 2027, analysts say, as sustaining equities and restoring investor confidence have emerged as key challenges against a backdrop of state-backed support and uneven economic growth. All eyes will be on Wu Qing, who took over as chairman of the China ",
-"place": "China",
-"lat": 39.55,
-"lon": 116.75,
-"cat": "shipping",
-"imp": 1,
-"date": "2026-12-28",
-"source": "SCMP Economy",
-"url": "https://www.scmp.com/business/china-business/article/3378319/wu-qings-2027-challenge-keeping-china-stocks-afloat-after-state-rescue"
-},
-{
-"id": 37,
-"title": "Why Iraq Won't Leave OPEC in 2027",
-"summary": "Iraq was turned down by Saudi Arabia when it asked for a bigger quota, came out of November's OPEC+ meeting without one, and was reported a day later to be considering a walkout, which its own oil ministry denied. Baghdad is bluffing, however. It pumped 280,000 barrels per day over its limit in Nove",
-"place": "Vienna, Austria",
-"lat": 48.21,
-"lon": 16.37,
-"cat": "energy",
-"imp": 1,
-"date": "2026-12-28",
-"source": "OilPrice",
-"url": "https://oilprice.com/Energy/Crude-Oil/Why-Iraq-Wont-Leave-OPEC-in-2027.html"
-},
-{
 "id": 38,
-"title": "Argentina Set to Resume Oil Imports Despite Record Production",
-"summary": "An Argentinian refinery will receive a 350,000-barrel cargo of Brazilian Sergipano heavy crude in February in what appears to be a restart of heavy oil imports amid declining domestic production, Bloomberg has reported, citing unnamed sources. The cargo was purchased by Mercuria, which acquired the ",
-"place": "Argentina",
-"lat": -34.6,
-"lon": -58.38,
-"cat": "energy",
-"imp": 1,
-"date": "2026-12-29",
-"source": "OilPrice",
-"url": "https://oilprice.com/Latest-Energy-News/World-News/Argentina-Set-to-Resume-Oil-Imports-Despite-Record-Production.html"
-},
-{
-"id": 39,
-"title": "EXCLUSIVE: China scoops up US soybeans, nears 25-million-ton purchase target - Reuters",
-"summary": "EXCLUSIVE: China scoops up US soybeans, nears 25-million-ton purchase target Reuters China reportedly scoops up U.S. soybeans, nears 25-million-ton purchase target CNBC Grains Plunge as US Chip Curbs Risk China Trade Retaliation Bloomberg.com 3 Big Things Today, Dec. 28, 2026 Successful Farming Peri",
-"place": "China",
-"lat": 40.6,
-"lon": 116.75,
-"cat": "trade",
-"imp": 1,
-"date": "2026-12-29",
-"source": "Google News Business",
-"url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQR19lUGFMZXFhdHN6QUZsOVktUnBDNmx3Z0JsakRCNFlTenZHY01XWGJjMG1Hbms1QlQxWkxDU0p1ZzJnQU9kWm43SnZJdU5WYS1jX080R1psb0d1M2hhU1RuUXVOaGtsT2FmZUJXTm5LNDE3Z1NHSEJlQTYxaW1GSXJUYjIwLUdYVlVnaWo2UVNkRV9KVWpickN3MENYQ1gyTkJiR3BHM1dhRHVwa2duamlEbU1sSU9CZ1lIRVlaNWFpdw?oc=5"
-},
-{
-"id": 40,
 "title": "Hong Kong to target tech firms, Southeast Asian companies for listings in 2027: minister",
 "summary": "Hong Kong will seek ways to attract stock market listings from specialised technology companies and Southeast Asian firms in 2027 to strengthen the city’s leading role as a fundraising centre, Secretary for Financial Services and the Treasury Christopher Hui Ching-yu said on Monday. The city will al",
 "place": "Hong Kong",
-"lat": 22.67,
+"lat": 21.62,
 "lon": 114.17,
 "cat": "markets",
 "imp": 1,
@@ -537,7 +511,46 @@
 "url": "https://www.scmp.com/business/banking-finance/article/3379539/hong-kong-target-tech-firms-southeast-asian-companies-listings-2027-minister"
 },
 {
+"id": 39,
+"title": "Wu Qing’s 2027 challenge: keeping China stocks afloat after state rescue",
+"summary": "China’s top stock market regulator is in for a tough 2027, analysts say, as sustaining equities and restoring investor confidence have emerged as key challenges against a backdrop of state-backed support and uneven economic growth. All eyes will be on Wu Qing, who took over as chairman of the China ",
+"place": "China",
+"lat": 39.9,
+"lon": 116.75,
+"cat": "shipping",
+"imp": 1,
+"date": "2026-12-28",
+"source": "SCMP Economy",
+"url": "https://www.scmp.com/business/china-business/article/3378319/wu-qings-2027-challenge-keeping-china-stocks-afloat-after-state-rescue"
+},
+{
+"id": 40,
+"title": "UK jobs being ‘devoured’ by AI, says boss of recruitment firm Reed",
+"summary": "Company reports near 80% drop in number of graduate jobs advertised on its website over past four years Jobs in the UK are being “devoured” by artificial intelligence as the technology upends the labour market, the boss of Britain’s biggest recruitment company has said. James Reed , the chief execut",
+"place": "United Kingdom",
+"lat": 51.51,
+"lon": 0.22,
+"cat": "shipping",
+"imp": 1,
+"date": "2026-12-29",
+"source": "The Guardian Business",
+"url": "https://www.theguardian.com/technology/2026/dec/29/uk-jobs-being-devoured-by-ai-says-boss-of-recruitment-firm-reed"
+},
+{
 "id": 41,
+"title": "5 key questions the market faces in 2027 - Axios",
+"summary": "5 key questions the market faces in 2027 Axios Will the stock market crash at last in 2027? The Economist Rally or Roller Coaster? What Could Make or Break Markets in 2027. The New York Times The bull market looks strong, but an earnings shock could send stocks tumbling Yahoo Finance The Single Bigg",
+"place": "New York, US",
+"lat": 40.71,
+"lon": -73.66,
+"cat": "markets",
+"imp": 1,
+"date": "2026-12-29",
+"source": "Google News Business",
+"url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBSX0NiUmVneUZJQ00zSWVfclVURlB5dlBuU21DMlkxVUJKRi12YjdVV1FlZ2FWVUhYX2xnSFEtQzgxcXJWRmJqOTJ2b2k5UXlQT3JpQlZCd2xPM19FNUNPSVpGMUdPVHVuS2c0eA?oc=5"
+},
+{
+"id": 42,
 "title": "Policies put electronics sector in top gear in 2026, exports to cross $60 bn by FY27-end",
 "summary": "India's electronics exports reached 45.59 billion dollars during April-November 2026, supporting expectations of exceeding 60 billion this fiscal year. Government increased component incentives and approved semiconductor programmes, while states introduced policies and manufacturing projects began p",
 "place": "India",
@@ -550,30 +563,17 @@
 "url": "https://economictimes.indiatimes.com/news/economy/foreign-trade/policies-put-electronics-sector-in-top-gear-in-2026-exports-to-cross-60-bn-by-fy27-end/articleshow/137131652.cms"
 },
 {
-"id": 42,
+"id": 43,
 "title": "Ex-Trump Adviser's Firm Seeks Control of Canadian Mining Co. With Stake in Cuba's Cobalt Industry - GV Wire",
-"summary": "Ex-Trump Adviser's Firm Seeks Control of Canadian Mining Co. With Stake in Cuba's Cobalt Industry GV Wire Key mineral exports from Cuba Reuters What Cuba Has That Venezuela Doesn’t as Trump Launches Strikes Newsweek Penn State expert questions cobalt as motive for U.S. strikes on Cuba WGAL Cuba Hold",
+"summary": "Ex-Trump Adviser's Firm Seeks Control of Canadian Mining Co. With Stake in Cuba's Cobalt Industry GV Wire Did China’s mineral dominance play a role in Trump’s Cuba strikes? South China Morning Post Canadian miner with Trump-linked investor seeks to restart operations in Cuba Financial Times Cuba Hol",
 "place": "Canada",
 "lat": 45.42,
 "lon": -75.7,
-"cat": "trade",
+"cat": "commodities",
 "imp": 1,
 "date": "2026-12-28",
 "source": "Google News Business",
 "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOTEtydVJJUWVRV2RTWHNTR1NSN2FlUUo3bUN6Ny1LZTRhdjlPVTRMSGhMcnFzdXRfRzhyVlRWRGpMODVtbU5iaUVtaFBPUU84QVZlOWU3bXc5RzhKN1lqWjJDSHVZcWNxQjYwRGUtd2V3Tlg5UDZLOWhneEIxTHNUMGl2Ti1TUDN4WXdqUnpNN182b1JtdGw2THZaQ1lxeVdGdlNHMzkwQy1DSFB0Q19CMFA5TmRiSW9XNXFHR0J0dDVmVW8?oc=5"
-},
-{
-"id": 43,
-"title": "Hong Kong stocks deepen losses as US strike on Cuba compounds AI chip-curb jitters",
-"summary": "Hong Kong stocks fell and a state buying-driven rebound in mainland Chinese stocks fizzled out on Monday after a US-initiated air strike on Cuba and American legislation aimed at curbing China’s access to artificial intelligence chips came closer to becoming law, heightening geopolitical risks. The ",
-"place": "Hong Kong",
-"lat": 21.62,
-"lon": 114.17,
-"cat": "markets",
-"imp": 1,
-"date": "2026-12-28",
-"source": "SCMP Economy",
-"url": "https://www.scmp.com/business/china-business/article/3379508/us-chip-restrictions-beijing-sink-hong-kong-stocks-and-upend-china-market-rebound"
 },
 {
 "id": 44,
@@ -593,8 +593,8 @@
 "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
 "summary": "Donald Trump said the bill would damage the US relationship with China, but that he would still allow it to move forward without his signature.",
 "place": "China",
-"lat": 39.9,
-"lon": 117.1,
+"lat": 39.55,
+"lon": 116.75,
 "cat": "trade",
 "imp": 1,
 "date": "2026-12-28",
@@ -606,8 +606,8 @@
 "title": "China's Moore Threads unveil new chips for AI model training",
 "summary": "",
 "place": "China",
-"lat": 40.25,
-"lon": 117.1,
+"lat": 40.6,
+"lon": 116.75,
 "cat": "macro",
 "imp": 1,
 "date": "2026-12-29",
@@ -616,6 +616,19 @@
 },
 {
 "id": 47,
+"title": "Agencies release annual asset-size thresholds under Community Reinvestment Act regulations",
+"summary": "Agencies release annual asset-size thresholds under Community Reinvestment Act regulations",
+"place": "Washington, US (Fed)",
+"lat": 38.893,
+"lon": -77.046,
+"cat": "central-banks",
+"imp": 1,
+"date": "2026-12-29",
+"source": "Federal Reserve",
+"url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261229a.htm"
+},
+{
+"id": 48,
 "title": "Minutes of the Standards Advisory Panel - November 2026",
 "summary": "The latest meeting of the Standards Advisory Panel (SAP)",
 "place": "London, UK (BoE)",
@@ -628,7 +641,7 @@
 "url": "https://www.bankofengland.co.uk/minutes/2026/november/standards-advisory-panel-november-2026"
 },
 {
-"id": 48,
+"id": 49,
 "title": "Minutes of the Meeting of the Court of Directors held on 22 October 2026",
 "summary": "The Bank's Court of Directors acts as a unitary board, setting the organisation's strategy and budget and taking key decisions on resourcing and appointments. Required to meet a minimum seven times per year, it has five executive members from the Bank and up to nine non-executive members.",
 "place": "London, UK (BoE)",
@@ -641,7 +654,7 @@
 "url": "https://www.bankofengland.co.uk/minutes/2026/december/court-minutes-22-october-2026"
 },
 {
-"id": 49,
+"id": 50,
 "title": "Average Contract Interest Rates on Loans and Discounts (Nov.)",
 "summary": "",
 "place": "Tokyo, Japan (BoJ)",
@@ -654,7 +667,7 @@
 "url": "http://www.boj.or.jp/en/statistics/dl/loan/yaku/yaku2611.pdf"
 },
 {
-"id": 50,
+"id": 51,
 "title": "Summary of Opinions at the Monetary Policy Meeting on December 17 and 18, 2026",
 "summary": "",
 "place": "Tokyo, Japan (BoJ)",
@@ -667,7 +680,7 @@
 "url": "http://www.boj.or.jp/en/mopo/mpmsche_minu/opinion_2026/opi261218.pdf"
 },
 {
-"id": 51,
+"id": 52,
 "title": "Liquidity Indicators in the JGB Markets (November)",
 "summary": "",
 "place": "Tokyo, Japan (BoJ)",
@@ -680,7 +693,7 @@
 "url": "http://www.boj.or.jp/en/paym/bond/ryudo.pdf"
 },
 {
-"id": 52,
+"id": 53,
 "title": "RBI imposes monetary penalty on Shri Chatrapati Shivaji Maharaj Sahakari Bank Niyamith, Gulbarga, Karnataka",
 "summary": "The Reserve Bank of India (RBI) has, by an order dated December 24, 2026, imposed a monetary penalty of ₹15 lakh (Rupees Fifteen lakh only) on Shri Chatrapati Shivaji Maharaj Sahakari Bank Niyamith, Gulbarga, Karnataka (the bank) for contravention of provisions of Section 31 read with Section 56 of ",
 "place": "Mumbai, India (RBI)",
@@ -693,7 +706,7 @@
 "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64282"
 },
 {
-"id": 53,
+"id": 54,
 "title": "RBI imposes monetary penalty on Sree Harihareshwara Urban Co-operative Bank Limited, Harihar, Karnataka",
 "summary": "The Reserve Bank of India (RBI) has, by an order dated December 24, 2026, imposed a monetary penalty of ₹10 lakh (Rupees Ten lakh only) on Sree Harihareshwara Urban Co-operative Bank Limited, Harihar, Karnataka (the bank) for contravention of provisions of Section 31 read with Section 56 of the Bank",
 "place": "Mumbai, India (RBI)",
@@ -706,7 +719,7 @@
 "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64281"
 },
 {
-"id": 54,
+"id": 55,
 "title": "RBI imposes monetary penalty on Aroodh Jyoti Pattana Sahakara Bank Niyamitha, Athani, Karnataka",
 "summary": "The Reserve Bank of India (RBI) has, by an order dated December 24, 2026, imposed a monetary penalty of ₹5 lakh (Rupees Five lakh only) on Aroodh Jyoti Pattana Sahakara Bank Niyamitha, Athani, Karnataka (the bank) for contravention of provisions of Section 31 read with Section 56 of the Banking Regu",
 "place": "Mumbai, India (RBI)",
@@ -719,7 +732,7 @@
 "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64280"
 },
 {
-"id": 55,
+"id": 56,
 "title": "Statement by President von der Leyen on Cuba",
 "summary": "European Commission Statement Brussels, 28 Dec 2026 We are actively monitoring the situation in Cuba after the US military strikes. We call for maximum restraint, rapid de-escalation and respect for international...",
 "place": "Brussels, Belgium (EU)",
@@ -732,7 +745,7 @@
 "url": "https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2928"
 },
 {
-"id": 56,
+"id": 57,
 "title": "Commission disburses more than €33 billion in final payments to Italy, Romania and Slovakia, closing a landmark chapter in Europe's recovery and transformation",
 "summary": "European Commission Press release Brussels, 28 Dec 2026 Today, the European Commission disbursed €33 billion in final payments under the Recovery and Resilience Facility (RRF) to Italy, Romania and Slovakia, bringing this landmark instrument to a close.",
 "place": "Brussels, Belgium (EU)",
@@ -745,7 +758,7 @@
 "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2892"
 },
 {
-"id": 57,
+"id": 58,
 "title": "Statement by President von der Leyen on the violation of the Finnish airspace",
 "summary": "European Commission Statement Brussels, 25 Dec 2026 On Christmas Day, we receive worrying confirmation of yet another violation of European airspace. This time, by a missile charged with explosives, very likely from Russia, flying over Finnish territory.",
 "place": "Brussels, Belgium (EU)",
@@ -758,7 +771,7 @@
 "url": "https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2927"
 },
 {
-"id": 58,
+"id": 59,
 "title": "The Trade-Through Rule and Locked and Crossed Markets Provisions of Regulation NMS",
 "summary": "Rule: The Securities and Exchange Commission (\"Commission\" or \"SEC\") is adopting amendments to Regulation NMS (\"Regulation NMS\") under the Securities Exchange Act of 1934 (\"Exchange Act\") to rescind the trade-through rule for NMS stocks, the provision regarding locking and crossing quotations for NM",
 "place": "Washington, US (Federal Register)",
@@ -771,7 +784,7 @@
 "url": "https://www.federalregister.gov/documents/2026/12/23/2026-26206/the-trade-through-rule-and-locked-and-crossed-markets-provisions-of-regulation-nms"
 },
 {
-"id": 59,
+"id": 60,
 "title": "Rescinding Regulations for Loans for Minority Business Enterprises Seeking DOE Contracts and Assistance",
 "summary": "Rule: The U.S. Department of Energy (DOE) is further extending the effective date of the direct final rule \"Rescinding Regulations for Loans for Minority Business Enterprises Seeking DOE Contracts and Assistance,\" published on May 16, 2025.",
 "place": "Washington, US (Federal Register)",
@@ -784,7 +797,7 @@
 "url": "https://www.federalregister.gov/documents/2026/12/22/2026-26017/rescinding-regulations-for-loans-for-minority-business-enterprises-seeking-doe-contracts-and"
 },
 {
-"id": 60,
+"id": 61,
 "title": "Strengthening Integrity and Reducing Retailer Fraud in the Supplemental Nutrition Assistance Program (SNAP)",
 "summary": "Proposed Rule: This rule proposes to improve SNAP integrity by updating regulations for SNAP retailer eligibility, participation, and compliance through new eligibility criteria for nonfood stores and greater retailer eligibility verification measures at application as well as increased disqualifica",
 "place": "Washington, US (Federal Register)",
@@ -797,7 +810,7 @@
 "url": "https://www.federalregister.gov/documents/2026/12/22/2026-26010/strengthening-integrity-and-reducing-retailer-fraud-in-the-supplemental-nutrition-assistance-program"
 },
 {
-"id": 61,
+"id": 62,
 "title": "Export Administration Regulations: Combined Space Reform (CSR)",
 "summary": "Rule: This interim final rule (IFR) is a deregulatory action to advance the President's directives to strengthen U.S. leadership in space commerce, spur commercial innovation, and streamline federal regulations of the space sector. For example, The National Space Transportation Policy of August 20, ",
 "place": "Washington, US (Federal Register)",
@@ -810,7 +823,7 @@
 "url": "https://www.federalregister.gov/documents/2026/12/21/2026-25903/export-administration-regulations-combined-space-reform-csr"
 },
 {
-"id": 62,
+"id": 63,
 "title": "Child Nutrition Programs: Aligning Program Requirements With the 2025-2030 Dietary Guidelines for Americans",
 "summary": "Proposed Rule: The USDA Food and Nutrition Administration is extending the public comment period for the proposed rule, \"Child Nutrition Programs: Aligning Program Requirements With the 2025-2030 Dietary Guidelines for Americans,\" which was published in the Federal Register on December 4, 2026, at 9",
 "place": "Washington, US (Federal Register)",
@@ -823,7 +836,7 @@
 "url": "https://www.federalregister.gov/documents/2026/12/21/2026-25892/child-nutrition-programs-aligning-program-requirements-with-the-2025-2030-dietary-guidelines-for"
 },
 {
-"id": 63,
+"id": 64,
 "title": "Broker-Dealer Financial Responsibility Rules as Applied to Tokenized Securities and Non-Security Crypto Assets",
 "summary": "Proposed Rule: The Securities and Exchange Commission (\"Commission\" or \"SEC\") proposes to amend the net capital, customer protection, books and records, reporting, notification, and securities count rules for broker-dealers under the Securities Exchange Act of 1934 (\"Exchange Act\"). The Commission i",
 "place": "Washington, US (Federal Register)",
