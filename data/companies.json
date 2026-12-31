@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-30T13:13:06Z",
+"updated": "2026-12-31T13:33:06Z",
 "source": "Wikidata (CC0); currency converted at open.er-api.com rates",
 "items": {
 "TSMC": {
@@ -9,13 +9,13 @@
 "revenue": {
 "v": 1587415037000.0,
 "cur": "TWD",
-"usd": 48027211481,
+"usd": 47940808280,
 "year": 2021
 },
 "netIncome": {
 "v": 597073134000.0,
 "cur": "TWD",
-"usd": 18064436211,
+"usd": 18031937445,
 "year": 2021
 },
 "mcap": {
@@ -71,13 +71,13 @@
 "revenue": {
 "v": 333605938000000.0,
 "cur": "KRW",
-"usd": 250578740020,
+"usd": 250101026721,
 "year": 2025
 },
 "netIncome": {
 "v": 45206805000000.0,
 "cur": "KRW",
-"usd": 33955823164,
+"usd": 33891088429,
 "year": 2025
 },
 "employees": {
@@ -96,13 +96,13 @@
 "revenue": {
 "v": 97146675000000.0,
 "cur": "KRW",
-"usd": 72968999187,
+"usd": 72829888178,
 "year": 2025
 },
 "netIncome": {
 "v": 42947902000000.0,
 "cur": "KRW",
-"usd": 32259111556,
+"usd": 32197611500,
 "year": 2025
 },
 "employees": {
@@ -270,13 +270,13 @@
 "revenue": {
 "v": 32667300000.0,
 "cur": "EUR",
-"usd": 34793606905,
+"usd": 34637957305,
 "year": 2025
 },
 "netIncome": {
 "v": 9609400000.0,
 "cur": "EUR",
-"usd": 10234873595,
+"usd": 10189087771,
 "year": 2025
 },
 "employees": {
@@ -329,7 +329,7 @@
 "revenue": {
 "v": 11060000000.0,
 "cur": "EUR",
-"usd": 11779892809,
+"usd": 11727195324,
 "year": 2021
 },
 "employees": {
@@ -684,16 +684,16 @@
 "label": "Salesforce",
 "desc": "American cloud-based software company",
 "revenue": {
-"v": 37895000000.0,
+"v": 41525000000.0,
 "cur": "USD",
-"usd": 37895000000,
-"year": 2024
+"usd": 41525000000,
+"year": 2025
 },
 "netIncome": {
-"v": 6197000000.0,
+"v": 7457000000.0,
 "cur": "USD",
-"usd": 6197000000,
-"year": 2024
+"usd": 7457000000,
+"year": 2025
 },
 "employees": {
 "v": 35000,
@@ -711,13 +711,13 @@
 "revenue": {
 "v": 31207000000.0,
 "cur": "EUR",
-"usd": 33238256320,
+"usd": 33089564599,
 "year": 2023
 },
 "netIncome": {
 "v": 6139000000.0,
 "cur": "EUR",
-"usd": 6538586072,
+"usd": 6509335632,
 "year": 2023
 },
 "employees": {
@@ -736,13 +736,13 @@
 "revenue": {
 "v": 312694000000.0,
 "cur": "CNY",
-"usd": 46795095505,
+"usd": 46842707947,
 "year": 2018
 },
 "netIncome": {
 "v": 1556300000.0,
 "cur": "CNY",
-"usd": 232902477,
+"usd": 233139447,
 "year": 2017
 },
 "employees": {
@@ -761,13 +761,13 @@
 "revenue": {
 "v": 717289000000.0,
 "cur": "CNY",
-"usd": 107343304506,
+"usd": 107452522724,
 "year": 2021
 },
 "netIncome": {
 "v": 143284000000.0,
 "cur": "CNY",
-"usd": 21442651488,
+"usd": 21464468667,
 "year": 2021
 },
 "mcap": {
@@ -843,13 +843,13 @@
 "revenue": {
 "v": 4804891000.0,
 "cur": "EUR",
-"usd": 5117640230,
+"usd": 5094746407,
 "year": 2023
 },
 "netIncome": {
 "v": 693398000.0,
 "cur": "EUR",
-"usd": 738531113,
+"usd": 735227286,
 "year": 2023
 },
 "ticker": "DASTY",
@@ -901,7 +901,7 @@
 "netIncome": {
 "v": 151357164000.0,
 "cur": "TWD",
-"usd": 4579308092,
+"usd": 4571069703,
 "year": 2016
 },
 "employees": {
@@ -1010,13 +1010,13 @@
 "revenue": {
 "v": 721202000000.0,
 "cur": "CNY",
-"usd": 107928890443,
+"usd": 108038704474,
 "year": 2018
 },
 "netIncome": {
 "v": 37052000000.0,
 "cur": "CNY",
-"usd": 5544883748,
+"usd": 5550525481,
 "year": 2016
 },
 "employees": {
@@ -1033,13 +1033,13 @@
 "revenue": {
 "v": 11260037000000.0,
 "cur": "JPY",
-"usd": 69216082920,
+"usd": 69309129056,
 "year": 2024
 },
 "netIncome": {
 "v": 1159887000000.0,
 "cur": "JPY",
-"usd": 7129890849,
+"usd": 7139475454,
 "year": 2024
 },
 "mcap": {
@@ -1052,8 +1052,8 @@
 "v": 112300,
 "year": 2025
 },
-"ticker": "6758",
-"exchange": "Tokyo Stock Exchange",
+"ticker": "SONY",
+"exchange": "New York Stock Exchange",
 "website": "https://www.sony.com/en/",
 "wiki": "https://en.wikipedia.org/wiki/Sony"
 },
@@ -1095,13 +1095,13 @@
 "revenue": {
 "v": 77769000000.0,
 "cur": "EUR",
-"usd": 82830965994,
+"usd": 82460420716,
 "year": 2023
 },
 "netIncome": {
 "v": 7949000000.0,
 "cur": "EUR",
-"usd": 8466398548,
+"usd": 8428524017,
 "year": 2023
 },
 "mcap": {
@@ -1300,7 +1300,7 @@
 "mcap": {
 "v": 122700000000.0,
 "cur": "EUR",
-"usd": 130686514259,
+"usd": 130101886636,
 "year": 2025
 },
 "employees": {
@@ -1344,13 +1344,13 @@
 "revenue": {
 "v": 1725428000000.0,
 "cur": "CNY",
-"usd": 258212719292,
+"usd": 258475442086,
 "year": 2015
 },
 "netIncome": {
 "v": 42098000000.0,
 "cur": "CNY",
-"usd": 6300024722,
+"usd": 6306434787,
 "year": 2015
 },
 "employees": {
@@ -1369,7 +1369,7 @@
 "revenue": {
 "v": 2742779810000.0,
 "cur": "CNY",
-"usd": 410460844010,
+"usd": 410878474172,
 "year": 2018
 },
 "employees": {
@@ -1441,19 +1441,19 @@
 "revenue": {
 "v": 8164000000000.0,
 "cur": "RUB",
-"usd": 99490784861,
+"usd": 98836252760,
 "year": 2025
 },
 "netIncome": {
 "v": 544000000000.0,
 "cur": "RUB",
-"usd": 6629469251,
+"usd": 6585855157,
 "year": 2025
 },
 "mcap": {
 "v": 4080000000000.0,
 "cur": "RUB",
-"usd": 49721019382,
+"usd": 49393913677,
 "year": null
 },
 "employees": {
@@ -1472,19 +1472,19 @@
 "revenue": {
 "v": 9770671000000.0,
 "cur": "RUB",
-"usd": 119070520138,
+"usd": 118287176456,
 "year": 2025
 },
 "netIncome": {
 "v": 1348397000000.0,
 "cur": "RUB",
-"usd": 16432272885,
+"usd": 16324167897,
 "year": 2025
 },
 "mcap": {
 "v": 3100000000000.0,
 "cur": "RUB",
-"usd": 37778225511,
+"usd": 37529689313,
 "year": 2017
 },
 "employees": {
@@ -1503,13 +1503,13 @@
 "revenue": {
 "v": 29189000000.0,
 "cur": "CHF",
-"usd": 33665501770,
+"usd": 33606856540,
 "year": 2022
 },
 "netIncome": {
 "v": 3308000000.0,
 "cur": "CHF",
-"usd": 3815323576,
+"usd": 3808677291,
 "year": 2022
 },
 "website": "http://www.holcim.com",
@@ -1522,7 +1522,7 @@
 "revenue": {
 "v": 17605900000.0,
 "cur": "EUR",
-"usd": 18751863907,
+"usd": 18667977228,
 "year": 2020
 },
 "employees": {
@@ -1650,19 +1650,19 @@
 "revenue": {
 "v": 309064000000.0,
 "cur": "DKK",
-"usd": 44087544011,
+"usd": 43823716539,
 "year": 2025
 },
 "netIncome": {
 "v": 102434000000.0,
 "cur": "DKK",
-"usd": 14612065731,
+"usd": 14524624608,
 "year": 2025
 },
 "mcap": {
 "v": 1240000000000.0,
 "cur": "DKK",
-"usd": 176884252366,
+"usd": 175825746476,
 "year": 2026
 },
 "employees": {
@@ -1856,13 +1856,13 @@
 "revenue": {
 "v": 43070000000.0,
 "cur": "EUR",
-"usd": 45873416212,
+"usd": 45668200957,
 "year": 2023
 },
 "netIncome": {
 "v": 5400000000.0,
 "cur": "EUR",
-"usd": 5751484735,
+"usd": 5725755402,
 "year": 2023
 },
 "employees": {
@@ -1894,13 +1894,13 @@
 "revenue": {
 "v": 47637000000.0,
 "cur": "EUR",
-"usd": 50737681172,
+"usd": 50510705572,
 "year": 2023
 },
 "netIncome": {
 "v": -2941000000.0,
 "cur": "EUR",
-"usd": -3132429001,
+"usd": -3118416044,
 "year": 2023
 },
 "employees": {
@@ -1917,7 +1917,7 @@
 "label": "Takeda Pharmaceutical Company",
 "desc": "Japanese pharmaceutical company",
 "ticker": "4502",
-"exchange": "Tokyo Stock Exchange",
+"exchange": "Fukuoka Stock Exchange",
 "website": "http://www.takeda.co.jp/",
 "wiki": "https://en.wikipedia.org/wiki/Takeda_Pharmaceutical_Company"
 },
@@ -2114,13 +2114,13 @@
 "revenue": {
 "v": 23078000000.0,
 "cur": "GBP",
-"usd": 29447718114,
+"usd": 29328748095,
 "year": 2023
 },
 "netIncome": {
 "v": 1940000000.0,
 "cur": "GBP",
-"usd": 2475455982,
+"usd": 2465455035,
 "year": 2023
 },
 "employees": {
@@ -2139,13 +2139,13 @@
 "revenue": {
 "v": 73420000000.0,
 "cur": "EUR",
-"usd": 78198890602,
+"usd": 77849066967,
 "year": 2025
 },
 "netIncome": {
 "v": 5221000000.0,
 "cur": "EUR",
-"usd": 5560833667,
+"usd": 5535957214,
 "year": 2025
 },
 "employees": {
@@ -2164,19 +2164,19 @@
 "revenue": {
 "v": 22136400000.0,
 "cur": "EUR",
-"usd": 23577253091,
+"usd": 23471779978,
 "year": 2025
 },
 "netIncome": {
 "v": 1674500000.0,
 "cur": "EUR",
-"usd": 1783492813,
+"usd": 1775514337,
 "year": 2025
 },
 "mcap": {
 "v": 46769000000.0,
 "cur": "EUR",
-"usd": 49813183255,
+"usd": 49590343407,
 "year": 2025
 },
 "employees": {
@@ -2195,13 +2195,13 @@
 "revenue": {
 "v": 23651000000.0,
 "cur": "EUR",
-"usd": 25190438050,
+"usd": 25077748336,
 "year": 2023
 },
 "netIncome": {
 "v": 3444000000.0,
 "cur": "EUR",
-"usd": 3668169153,
+"usd": 3651759556,
 "year": 2023
 },
 "ticker": "SAF",
@@ -2216,13 +2216,13 @@
 "revenue": {
 "v": 7176000000.0,
 "cur": "EUR",
-"usd": 7643084159,
+"usd": 7608892734,
 "year": 2023
 },
 "netIncome": {
 "v": 535000000.0,
 "cur": "EUR",
-"usd": 569823025,
+"usd": 567273915,
 "year": 2023
 },
 "employees": {
@@ -2241,13 +2241,13 @@
 "revenue": {
 "v": 19503000000.0,
 "cur": "EUR",
-"usd": 20772445702,
+"usd": 20679519927,
 "year": 2025
 },
 "netIncome": {
 "v": 1334000000.0,
 "cur": "EUR",
-"usd": 1420829748,
+"usd": 1414473649,
 "year": 2025
 },
 "employees": {
@@ -2291,7 +2291,7 @@
 "mcap": {
 "v": 29085365000.0,
 "cur": "ILS",
-"usd": 8767158819,
+"usd": 8737907231,
 "year": 2022
 },
 "employees": {
@@ -2316,7 +2316,7 @@
 "netIncome": {
 "v": 588000000.0,
 "cur": "ILS",
-"usd": 177239976,
+"usd": 176648615,
 "year": 2023
 },
 "employees": {
@@ -2356,7 +2356,7 @@
 "year": null
 },
 "ticker": "7011",
-"exchange": "Tokyo Stock Exchange",
+"exchange": "Fukuoka Stock Exchange",
 "website": "https://www.mhi.com",
 "wiki": "https://en.wikipedia.org/wiki/Mitsubishi_Heavy_Industries"
 },
@@ -2420,13 +2420,13 @@
 "revenue": {
 "v": 1589000000000.0,
 "cur": "RUB",
-"usd": 19364387205,
+"usd": 19236992361,
 "year": 2017
 },
 "netIncome": {
 "v": 88000000000.0,
 "cur": "RUB",
-"usd": 1072414144,
+"usd": 1065358922,
 "year": 2016
 },
 "employees": {
@@ -2455,7 +2455,7 @@
 "mcap": {
 "v": 106091040200.0,
 "cur": "AUD",
-"usd": 68993282959,
+"usd": 68677786071,
 "year": 2021
 },
 "employees": {
@@ -2474,7 +2474,7 @@
 "mcap": {
 "v": 33004833765.0,
 "cur": "AUD",
-"usd": 21463752553,
+"usd": 21365601736,
 "year": 2021
 },
 "ticker": "RIO",
@@ -2567,8 +2567,8 @@
 "v": 359542,
 "year": 2020
 },
-"ticker": "7203",
-"exchange": "Tokyo Stock Exchange",
+"ticker": "TYT",
+"exchange": "London Stock Exchange",
 "website": "https://global.toyota",
 "wiki": "https://en.wikipedia.org/wiki/Toyota"
 },
@@ -2579,19 +2579,19 @@
 "revenue": {
 "v": 321913000000.0,
 "cur": "EUR",
-"usd": 342866241767,
+"usd": 341332425695,
 "year": 2025
 },
 "netIncome": {
 "v": 6904000000.0,
 "cur": "EUR",
-"usd": 7353379743,
+"usd": 7320484314,
 "year": 2025
 },
 "mcap": {
 "v": 112800000000.0,
 "cur": "EUR",
-"usd": 120142125578,
+"usd": 119604668399,
 "year": 2021
 },
 "employees": {
@@ -2641,13 +2641,13 @@
 "revenue": {
 "v": 602315354000.0,
 "cur": "CNY",
-"usd": 90137337187,
+"usd": 90229048909,
 "year": 2023
 },
 "netIncome": {
 "v": 31344070000.0,
 "cur": "CNY",
-"usd": 4690684021,
+"usd": 4695456635,
 "year": 2023
 },
 "employees": {
@@ -2727,7 +2727,7 @@
 "revenue": {
 "v": 281836600000.0,
 "cur": "CNY",
-"usd": 42177242332,
+"usd": 42220156263,
 "year": 2018
 },
 "website": "http://www.coscoshipping.com",
@@ -2895,13 +2895,13 @@
 "revenue": {
 "v": 800075000000.0,
 "cur": "CNY",
-"usd": 119732345474,
+"usd": 119854169126,
 "year": 2020
 },
 "netIncome": {
 "v": 317685000000.0,
 "cur": "CNY",
-"usd": 47542005652,
+"usd": 47590378051,
 "year": 2020
 },
 "employees": {
@@ -2951,15 +2951,15 @@
 "netIncome": {
 "v": 793238000000.0,
 "cur": "JPY",
-"usd": 4876078754,
+"usd": 4882633593,
 "year": 2016
 },
 "employees": {
 "v": 104900,
 "year": 2016
 },
-"ticker": "8306.T",
-"exchange": "Tokyo Stock Exchange",
+"ticker": "MTU",
+"exchange": "New York Stock Exchange",
 "website": "http://www.mufg.jp/",
 "wiki": "https://en.wikipedia.org/wiki/MUFG"
 },
@@ -3050,7 +3050,7 @@
 "revenue": {
 "v": 471119900000.0,
 "cur": "CNY",
-"usd": 70503753556,
+"usd": 70575488764,
 "year": 2018
 },
 "website": "https://www.cofco.com/en",
@@ -3072,19 +3072,19 @@
 "revenue": {
 "v": 89490000000.0,
 "cur": "CHF",
-"usd": 103214421646,
+"usd": 103034622350,
 "year": 2025
 },
 "netIncome": {
 "v": 9033000000.0,
 "cur": "CHF",
-"usd": 10418324625,
+"usd": 10400175927,
 "year": 2025
 },
 "mcap": {
 "v": 237363000000.0,
 "cur": "CHF",
-"usd": 273765613647,
+"usd": 273288714548,
 "year": 2018
 },
 "employees": {
@@ -3168,13 +3168,13 @@
 "revenue": {
 "v": 60073000000.0,
 "cur": "EUR",
-"usd": 63983137499,
+"usd": 63696908198,
 "year": 2022
 },
 "netIncome": {
 "v": 7642000000.0,
 "cur": "EUR",
-"usd": 8139415990,
+"usd": 8103004219,
 "year": 2022
 },
 "mcap": {
@@ -3199,13 +3199,13 @@
 "revenue": {
 "v": 108000000.0,
 "cur": "NOK",
-"usd": 10808192,
+"usd": 10788689,
 "year": 2015
 },
 "netIncome": {
 "v": 14128000000.0,
 "cur": "NOK",
-"usd": 1413871573,
+"usd": 1411320372,
 "year": 2023
 },
 "employees": {
@@ -3293,7 +3293,7 @@
 "revenue": {
 "v": 175400000000.0,
 "cur": "EUR",
-"usd": 186816744915,
+"usd": 185981018061,
 "year": 2024
 },
 "employees": {
@@ -3310,19 +3310,19 @@
 "revenue": {
 "v": 94132000000.0,
 "cur": "EUR",
-"usd": 100259029831,
+"usd": 99810519909,
 "year": 2023
 },
 "netIncome": {
 "v": 1659000000.0,
 "cur": "EUR",
-"usd": 1766983921,
+"usd": 1759079299,
 "year": 2023
 },
 "mcap": {
 "v": 10203000000.0,
 "cur": "EUR",
-"usd": 10867110880,
+"usd": 10818496735,
 "year": 2018
 },
 "employees": {
@@ -3341,13 +3341,13 @@
 "revenue": {
 "v": 2560254240000.0,
 "cur": "CNY",
-"usd": 383145636554,
+"usd": 383535474407,
 "year": 2018
 },
 "netIncome": {
 "v": 56509982428.0,
 "cur": "CNY",
-"usd": 8456798099,
+"usd": 8465402608,
 "year": 2018
 },
 "employees": {
@@ -3465,7 +3465,7 @@
 "mcap": {
 "v": 21950000000.0,
 "cur": "EUR",
-"usd": 23378720359,
+"usd": 23274135384,
 "year": 2022
 },
 "employees": {
@@ -3516,7 +3516,7 @@
 "revenue": {
 "v": 162663579000000.0,
 "cur": "KRW",
-"usd": 122180183354,
+"usd": 121947254183,
 "year": 2023
 },
 "ticker": "005380",
@@ -3531,13 +3531,13 @@
 "revenue": {
 "v": 153508000000.0,
 "cur": "EUR",
-"usd": 163499799763,
+"usd": 162768381530,
 "year": 2025
 },
 "netIncome": {
 "v": -22332000000.0,
 "cur": "EUR",
-"usd": -23785584649,
+"usd": -23679179563,
 "year": 2025
 },
 "mcap": {
